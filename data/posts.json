@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T13:59:35.159Z",
+ "updatedAt": "2026-12-04T13:59:52.502Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6864,6 +6864,22 @@
    "notes": ""
   },
   {
+   "id": "pmx91vp1osi2ut",
+   "date": "2026-12-04",
+   "endDate": "",
+   "channel": "Events",
+   "title": "amd",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-04T13:59:49.220Z"
+  },
+  {
    "id": "pmx91fee2zhj2i",
    "date": "2026-12-17",
    "endDate": "",
@@ -6881,6 +6897,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmx91vp1osi2ut",
+   "title": "amd",
+   "date": "2026-12-04",
+   "channel": "Events",
+   "id": "amx91vxrq0",
+   "at": "2026-12-04T13:59:52.502Z",
+   "by": "Dinoop"
+  },
   {
    "action": "added",
    "changes": [],
