@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T07:00:55.779Z",
+ "updatedAt": "2026-12-04T13:59:35.159Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -385,34 +385,6 @@
    "notes": ""
   },
   {
-   "id": "p1tnu3hfppzp",
-   "date": "",
-   "endDate": "",
-   "month": "2025-05",
-   "channel": "Social Media",
-   "title": "FBD Shipment Announcement",
-   "type": "Press Release",
-   "topics": [],
-   "status": "planned",
-   "link": "",
-   "notes": ""
-  },
-  {
-   "id": "p2cc9v957suq",
-   "date": "",
-   "endDate": "",
-   "month": "2025-05",
-   "channel": "Social Media",
-   "title": "YouTube Video: Altera Interview",
-   "type": "Video",
-   "topics": [
-    "Altera Agilex"
-   ],
-   "status": "planned",
-   "link": "",
-   "notes": ""
-  },
-  {
    "id": "p1pkglg7inj",
    "date": "",
    "endDate": "",
@@ -437,6 +409,34 @@
    "type": "Case Study",
    "topics": [
     "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tnu3hfppzp",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "FBD Shipment Announcement",
+   "type": "Press Release",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cc9v957suq",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "YouTube Video: Altera Interview",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
    ],
    "status": "planned",
    "link": "",
@@ -852,19 +852,6 @@
    "notes": ""
   },
   {
-   "id": "p240atw31kd1",
-   "date": "",
-   "endDate": "",
-   "month": "2025-06",
-   "channel": "Social Media",
-   "title": "FBD Shipment Announcement",
-   "type": "Press Release",
-   "topics": [],
-   "status": "planned",
-   "link": "",
-   "notes": ""
-  },
-  {
    "id": "p1rsqcz2s015",
    "date": "",
    "endDate": "",
@@ -875,6 +862,19 @@
    "topics": [
     "NXP i.MX"
    ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p240atw31kd1",
+   "date": "",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "FBD Shipment Announcement",
+   "type": "Press Release",
+   "topics": [],
    "status": "planned",
    "link": "",
    "notes": ""
@@ -2278,21 +2278,6 @@
    "notes": ""
   },
   {
-   "id": "p1alcrtro7j",
-   "date": "2025-10-30",
-   "endDate": "",
-   "month": "2025-10",
-   "channel": "Long Videos",
-   "title": "SmartNIC Apllication related Video (Genaric)",
-   "type": "Video",
-   "topics": [
-    "SmartNIC & Networking"
-   ],
-   "status": "planned",
-   "link": "",
-   "notes": ""
-  },
-  {
    "id": "p1a4rojr47kz",
    "date": "2025-10-30",
    "endDate": "",
@@ -2302,6 +2287,21 @@
    "type": "Email",
    "topics": [
     "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1alcrtro7j",
+   "date": "2025-10-30",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "SmartNIC Apllication related Video (Genaric)",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
    ],
    "status": "planned",
    "link": "",
@@ -6107,19 +6107,6 @@
    "notes": ""
   },
   {
-   "id": "p6bc37j972j",
-   "date": "2026-10-01",
-   "endDate": "",
-   "month": "2026-09",
-   "channel": "Social Media",
-   "title": "This Week Short Video Posting in Linked in also",
-   "type": "Video",
-   "topics": [],
-   "status": "planned",
-   "link": "",
-   "notes": ""
-  },
-  {
    "id": "p1q9ecxe2ewn",
    "date": "2026-10-01",
    "endDate": "",
@@ -6131,6 +6118,19 @@
     "AMD Zynq MPSoC"
    ],
    "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p6bc37j972j",
+   "date": "2026-10-01",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "This Week Short Video Posting in Linked in also",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
    "link": "",
    "notes": ""
   },
@@ -6862,6 +6862,35 @@
    "status": "published",
    "link": "",
    "notes": ""
+  },
+  {
+   "id": "pmx91fee2zhj2i",
+   "date": "2026-12-17",
+   "endDate": "",
+   "channel": "Events",
+   "title": "AMD Versal",
+   "type": "Article",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-04T13:47:13.667Z"
+  }
+ ],
+ "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmx91fee2zhj2i",
+   "title": "AMD Versal",
+   "date": "2026-12-17",
+   "channel": "Events",
+   "id": "amx91vkdy0",
+   "at": "2026-12-04T13:59:35.158Z",
+   "by": "Dinoop"
   }
  ]
 }
