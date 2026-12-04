@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media Plan Calendar · iWave Global</title>
+  <meta name="description" content="Plan, track and export the iWave Global media plan calendar.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // apply saved theme before paint
+    try { const t = JSON.parse(localStorage.getItem('mpc.v1.settings') || '{}').theme; if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="iWave Global" class="brand-logo">
+      <div class="brand-text">
+        <h1>Media Plan Calendar</h1>
+        <span class="brand-sub">Form No: <span id="formNoLabel">iG-QMSFR-MK-01-R1.0-MP</span></span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="syncPill" class="sync-pill" type="button" title="Data status">
+        <span class="sync-dot"></span><span id="syncText">Loading…</span>
+      </button>
+      <button class="btn btn-primary" id="btnNew" type="button"><span aria-hidden="true">＋</span> New post</button>
+      <button class="btn" id="btnExport" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" /></svg> Export Excel</button>
+      <div class="menu-wrap">
+        <button class="btn btn-icon" id="btnMenu" type="button" aria-haspopup="true" aria-expanded="false" title="More">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+        </button>
+        <div class="menu" id="menu" role="menu" hidden>
+          <button role="menuitem" data-action="import-excel">Import Excel workbook…</button>
+          <button role="menuitem" data-action="import-json">Import backup (JSON)…</button>
+          <button role="menuitem" data-action="export-json">Download backup (JSON)</button>
+          <hr>
+          <button role="menuitem" data-action="github">GitHub sync settings…</button>
+          <button role="menuitem" data-action="reload">Reload shared data</button>
+          <button role="menuitem" data-action="discard">Discard my unsaved changes</button>
+          <hr>
+          <button role="menuitem" data-action="theme">Toggle dark mode</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab" data-view="dashboard" aria-selected="true">Dashboard</button>
+    <button role="tab" class="tab" data-view="calendar" aria-selected="false">Calendar</button>
+    <button role="tab" class="tab" data-view="list" aria-selected="false">All posts</button>
+  </nav>
+
+  <section class="filters" aria-label="Filters">
+    <button type="button" class="btn btn-sm filters-toggle" id="btnFilters" aria-expanded="false">Filters</button>
+    <div class="filter-row">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="fSearch" placeholder="Search titles, notes, links…" autocomplete="off">
+      </label>
+      <div class="field period-field" id="periodField">
+        <span class="field-label">Period</span>
+        <select id="fFrom" aria-label="From month"></select>
+        <span class="muted">→</span>
+        <select id="fTo" aria-label="To month"></select>
+        <div class="presets">
+          <button type="button" data-preset="month">This month</button>
+          <button type="button" data-preset="quarter">Last 3 mo</button>
+          <button type="button" data-preset="year">This year</button>
+          <button type="button" data-preset="all">All</button>
+        </div>
+      </div>
+      <select id="fType" aria-label="Content type"><option value="">All content types</option></select>
+      <select id="fTopic" aria-label="Topic"><option value="">All topics</option></select>
+      <select id="fLink" aria-label="Post link">
+        <option value="any">Any link status</option>
+        <option value="has">Has post link</option>
+        <option value="missing">Missing link</option>
+      </select>
+    </div>
+    <div class="filter-row">
+      <div class="chips" id="fChannels" aria-label="Channels"></div>
+      <span class="divider"></span>
+      <div class="chips" id="fStatuses" aria-label="Status"></div>
+      <span class="divider"></span>
+      <button type="button" class="btn-link" id="btnClear">Clear filters</button>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+  </section>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <main>
+    <!-- DASHBOARD -->
+    <section class="view" id="view-dashboard">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid-2">
+        <article class="card span-2">
+          <header class="card-head">
+            <div><h2>Posts per month</h2><p class="card-sub">By channel · click a bar to open that month</p></div>
+            <div class="legend" id="legendChannels"></div>
+          </header>
+          <div class="chart-box tall"><canvas id="chartMonthly" role="img" aria-label="Posts per month by channel"></canvas></div>
+        </article>
+        <article class="card">
+          <header class="card-head">
+            <div><h2>Delivery status by month</h2><p class="card-sub">Published vs pending vs planned</p></div>
+            <div class="legend" id="legendStatus"></div>
+          </header>
+          <div class="chart-box"><canvas id="chartStatus" role="img" aria-label="Status by month"></canvas></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><div><h2>Content mix</h2><p class="card-sub">Posts by content type · click to filter</p></div></header>
+          <div class="chart-box"><canvas id="chartTypes" role="img" aria-label="Posts by content type"></canvas></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><div><h2>Topics &amp; product lines</h2><p class="card-sub">Auto-tagged from titles · click to filter</p></div></header>
+          <div class="chart-box"><canvas id="chartTopics" role="img" aria-label="Posts by topic"></canvas></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><div><h2>Needs attention</h2><p class="card-sub">Overdue pending posts and published posts without a link</p></div></header>
+          <div class="attn" id="attention"></div>
+        </article>
+        <article class="card span-2">
+          <header class="card-head"><div><h2>Coming up</h2><p class="card-sub">Next 14 days (all filters except period)</p></div></header>
+          <div class="upcoming" id="upcoming"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section class="view" id="view-calendar" hidden>
+      <div class="cal-toolbar">
+        <div class="cal-nav">
+          <button class="btn btn-icon" id="calPrev" title="Previous month" aria-label="Previous month">‹</button>
+          <h2 id="calTitle">Month</h2>
+          <button class="btn btn-icon" id="calNext" title="Next month" aria-label="Next month">›</button>
+          <button class="btn btn-sm" id="calToday">Today</button>
+        </div>
+        <div class="cal-stats" id="calStats"></div>
+        <div class="seg" role="radiogroup" aria-label="Layout">
+          <button type="button" data-layout="month" aria-pressed="true">Month</button>
+          <button type="button" data-layout="planner" aria-pressed="false">Planner (Excel layout)</button>
+        </div>
+      </div>
+      <p class="hint">Tip: click a day to add a post, click a post to edit it, drag posts to move them to another day<span class="planner-only"> or channel</span>.</p>
+      <div id="calendar"></div>
+    </section>
+
+    <!-- LIST -->
+    <section class="view" id="view-list" hidden>
+      <div class="table-wrap">
+        <table class="posts-table" id="postsTable">
+          <thead>
+            <tr>
+              <th data-sort="date" class="sortable">Date</th>
+              <th data-sort="channel" class="sortable">Channel</th>
+              <th data-sort="type" class="sortable">Type</th>
+              <th data-sort="title" class="sortable">Title</th>
+              <th data-sort="status" class="sortable">Status</th>
+              <th>Post link</th>
+              <th aria-label="Actions"></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p class="empty" id="listEmpty" hidden>No posts match these filters.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Media Plan Calendar · data in <code>data/posts.json</code></span>
+    <span id="lastUpdated"></span>
+  </footer>
+
+  <!-- POST EDITOR -->
+  <dialog id="postDialog" class="dialog">
+    <form method="dialog" id="postForm">
+      <header class="dialog-head">
+        <h3 id="postDialogTitle">New post</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body form-grid">
+        <label class="full">Title / content
+          <textarea name="title" rows="2" required placeholder="e.g. Versal AI Edge Gen2 SoM – product launch article"></textarea>
+        </label>
+        <label>Date
+          <input type="date" name="date">
+          <small class="muted">Leave empty for an unscheduled idea</small>
+        </label>
+        <label>End date <small class="muted">(multi-day events)</small>
+          <input type="date" name="endDate">
+        </label>
+        <label>Channel
+          <select name="channel"></select>
+        </label>
+        <label>Content type
+          <select name="type"></select>
+        </label>
+        <fieldset class="full">
+          <legend>Status</legend>
+          <div class="seg status-seg" id="statusSeg"></div>
+        </fieldset>
+        <label class="full">Post link
+          <div class="input-group">
+            <input type="url" name="link" placeholder="https://www.linkedin.com/posts/…">
+            <button type="button" class="btn btn-sm" id="btnOpenLink">Open ↗</button>
+          </div>
+          <small class="muted" id="linkHint"></small>
+        </label>
+        <fieldset class="full">
+          <legend>Topics</legend>
+          <div class="chips small" id="topicChips"></div>
+        </fieldset>
+        <label class="full">Notes
+          <textarea name="notes" rows="2" placeholder="Owner, hashtags, assets, remarks…"></textarea>
+        </label>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left">
+          <button type="button" class="btn btn-danger-ghost" id="btnDelete">Delete</button>
+          <button type="button" class="btn btn-ghost" id="btnDuplicate">Duplicate</button>
+          <button type="button" class="btn btn-ghost" id="btnShare" title="Copy a link that opens this post">Copy share link</button>
+        </div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btnSave">Save</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- EXPORT -->
+  <dialog id="exportDialog" class="dialog dialog-sm">
+    <form method="dialog" id="exportForm">
+      <header class="dialog-head">
+        <h3>Export to Excel</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body form-grid">
+        <p class="full muted">Creates one sheet per month in the Media Plan Calendar template (weeks × channels, green = published, red = pending), with clickable post links.</p>
+        <label>From month <select name="from"></select></label>
+        <label>To month <select name="to"></select></label>
+        <label class="full">Form number in header
+          <input type="text" name="formNo">
+        </label>
+        <label class="check full"><input type="checkbox" name="applyFilters" checked> Apply current filters (channel, status, type, topic, search)</label>
+        <label class="check full"><input type="checkbox" name="includeList" checked> Add a “Post List” sheet (one row per post, with links)</label>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left muted" id="exportInfo"></div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Download .xlsx</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- GITHUB -->
+  <dialog id="githubDialog" class="dialog dialog-sm">
+    <form method="dialog" id="githubForm">
+      <header class="dialog-head">
+        <h3>GitHub sync</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body form-grid">
+        <p class="full muted">Everyone who opens the site sees <code>data/posts.json</code> from the repository. Editors can save their changes straight back to the repo with a GitHub token. Without a token, changes stay in this browser only.</p>
+        <label>Owner (user or org) <input name="owner" placeholder="your-github-user"></label>
+        <label>Repository <input name="repo" placeholder="media-plan-calendar"></label>
+        <label>Branch <input name="branch" placeholder="main"></label>
+        <label>Data file path <input name="path" placeholder="data/posts.json"></label>
+        <label class="full">Personal access token
+          <input name="token" type="password" autocomplete="off" placeholder="github_pat_…">
+          <small class="muted">Fine-grained token with <b>Contents: Read and write</b> on this repository only. Stored in this browser only (localStorage), never in the repo.</small>
+        </label>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left"><button type="button" class="btn btn-ghost" id="btnTestGithub">Test connection</button></div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save settings</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- IMPORT -->
+  <dialog id="importDialog" class="dialog dialog-sm">
+    <form method="dialog" id="importForm">
+      <header class="dialog-head">
+        <h3>Import Excel workbook</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body" id="importBody"></div>
+      <footer class="dialog-foot">
+        <div class="left"></div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btnImportApply">Import</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <input type="file" id="fileExcel" accept=".xlsx" hidden>
+  <input type="file" id="fileJson" accept=".json,application/json" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="tooltip" id="tooltip" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/excel-io.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

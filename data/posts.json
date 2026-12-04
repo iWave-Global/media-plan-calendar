@@ -1,0 +1,6867 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-04T07:00:55.779Z",
+ "channels": [
+  "Social Media",
+  "Email Campaign",
+  "Events",
+  "Long Videos",
+  "Short Videos"
+ ],
+ "months": [
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11",
+  "2026-12"
+ ],
+ "posts": [
+  {
+   "id": "p1yvapmrqbju",
+   "date": "2025-04-03",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Event: Japan IT Week",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p16v2e810qn2",
+   "date": "2025-04-04",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Article Post: Weston clone on i.MX8M Plus",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p25l02ewwrft",
+   "date": "2025-04-07",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "YouTube Video:DigiKey Interview",
+   "type": "Video",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2tsuicvgwr",
+   "date": "2025-04-09",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Event: Japan IT Week 2025 two weeks to go",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pnvuxvijni2",
+   "date": "2025-04-10",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Product Launch: MediaTek SoM Launch",
+   "type": "Press Release",
+   "topics": [
+    "MediaTek"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p6dg6c9kxhr",
+   "date": "2025-04-11",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "YouTube Video: ARINC664 Demo Video",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2c630rmq4sj",
+   "date": "2025-04-14",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Article Post: Debian on i.MX93 and i.MX8M Plus",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p11ltl67d9xm",
+   "date": "2025-04-16",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "YouTube Video: Mipsology stack on versal AI Edge Demo video",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pn1i4cg6lj6",
+   "date": "2025-04-17",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "YouTube Video: Edge Industrial Gateway (i.MX93)",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pqm7lix3gu5",
+   "date": "2025-04-21",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Article Post: Technical advantage of automotive ethernet",
+   "type": "Article",
+   "topics": [
+    "SmartNIC & Networking",
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "px39ih4di1x",
+   "date": "2025-04-22",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Case Study: Quantum Computing",
+   "type": "Case Study",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2dc79xdn5xu",
+   "date": "2025-04-23",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Event: Japan IT Week Booth Snapshot",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pn6sbyemafi",
+   "date": "2025-04-24",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Case Study: Telematics EV Last Mile",
+   "type": "Case Study",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1gye71h39pi",
+   "date": "2025-04-25",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Article: What is RFSoC",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pufks4vn5x",
+   "date": "2025-04-29",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Press Release: AM62L-based System on Module",
+   "type": "Press Release",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1nn6g8hl0i5",
+   "date": "2025-04-30",
+   "endDate": "",
+   "month": "2025-04",
+   "channel": "Social Media",
+   "title": "Article Post: GenAI LLM on Versal",
+   "type": "Article",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1m788etq9u9",
+   "date": "2025-05-05",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Article Post: Thread on i.MX93",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pdkfl6eembj",
+   "date": "2025-05-08",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "YouTube Video: SmartNIC Portfolio",
+   "type": "Product Guide",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hz0t0hzag6",
+   "date": "2025-05-19",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Carousel Post: Agilex 9 SoM & 3U VPX",
+   "type": "Carousel",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1wiur0hdu60",
+   "date": "2025-05-20",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Event: Computex i.MX 95 Demo",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pfvebwuvh7t",
+   "date": "2025-05-21",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Event: Computex MediaTek Demo",
+   "type": "Video",
+   "topics": [
+    "MediaTek"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pyxhmsjgi1i",
+   "date": "2025-05-26",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Press Release: Agilex 9 System on Module",
+   "type": "Press Release",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pxemkl8ftxl",
+   "date": "2025-05-29",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Webinar: FPGA related announcemnet",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p23j8em37ss9",
+   "date": "2025-05-30",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Case Study: ULL Streamer for Telemedicine",
+   "type": "Case Study",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tnu3hfppzp",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "FBD Shipment Announcement",
+   "type": "Press Release",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cc9v957suq",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "YouTube Video: Altera Interview",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1pkglg7inj",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Carousel Post: Altera Product Selection Guide",
+   "type": "Carousel",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1vpai9jvi4d",
+   "date": "",
+   "endDate": "",
+   "month": "2025-05",
+   "channel": "Social Media",
+   "title": "Case Study: Rugged Telematics Device Off-Road Vehicles & Trucks",
+   "type": "Case Study",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pxvx05i9nuj",
+   "date": "2025-06-02",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "YouTube Video: TI ADC Demo",
+   "type": "Video",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2dxc9tqhdsl",
+   "date": "2025-06-02",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Email Campaign",
+   "title": "Telematics- Email campaign",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p277w0u8naii",
+   "date": "2025-06-03",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Article Post: Xiphera Demo",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ksn0f9lf0a",
+   "date": "2025-06-04",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Generic Post: Product design process",
+   "type": "Post",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1vryd538u4q",
+   "date": "2025-06-05",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Product Selection Guide: Telematics",
+   "type": "Product Guide",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1k7agy29s8y",
+   "date": "2025-06-06",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Case Study Short video - quantum computing -ZU11EG",
+   "type": "Case Study",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Quantum & HPC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pulqbgwhx61",
+   "date": "2025-06-09",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Article - Zigbee on i.MX 93",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2893h3rt8x7",
+   "date": "2025-06-10",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Case Study Short video - quantum computing -ZU11EG",
+   "type": "Case Study",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Quantum & HPC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbfi4supehw",
+   "date": "2025-06-11",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "NXP Product Selection Guide",
+   "type": "Product Guide",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hgq4ug7l8o",
+   "date": "2025-06-11",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Email Campaign",
+   "title": "2Weeks to Go FPGA Webiner- Email Campaign",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1lhbynwij0a",
+   "date": "2025-06-12",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Case Study Short video Rugged Telematics Device",
+   "type": "Case Study",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p26452mon249",
+   "date": "2025-06-13",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Youtube Video:-Achronix Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tghd3cwcg5",
+   "date": "2025-06-16",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Youtube Video:-ARINC 818 Analyzer Post",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1it6k30ij5b",
+   "date": "2025-06-17",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "FPGA Conference 2 Weeks to go Post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1m3ec5lqj93",
+   "date": "2025-06-18",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "AMD Premier partner Award winnning Post",
+   "type": "Company News",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "piwznqpz1ym",
+   "date": "2025-06-18",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Email Campaign",
+   "title": "FBD- Email Campaign",
+   "type": "Email",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22flku73fd0",
+   "date": "2025-06-19",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Article:- Unlocking High-Speed Data Access with iWave’s SD Express IP Core",
+   "type": "Article",
+   "topics": [
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1y3h9j6ifpj",
+   "date": "2025-06-20",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Altera Webinar - One week to go",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1cidwys2yv8",
+   "date": "2025-06-21",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "AMD Post reposting",
+   "type": "Repost",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hxtd2s6ygb",
+   "date": "2025-06-22",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Youtube Video:-Achronix Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p28qi8ifus5q",
+   "date": "2025-06-23",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Article:-Time Sensitive Networking (TSN 802.1Qbv) on NXP i.MX 8M Plus: Enabling deterministic data transmission",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX",
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p290ldrcc8gn",
+   "date": "2025-06-24",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "AMD Adaptive & Embedded Tech day",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2a72w0hq8h8",
+   "date": "2025-06-25",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "1 Day to go Altera Webinar Post",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "psnu32n3qmw",
+   "date": "2025-06-25",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Email Campaign",
+   "title": "1 Day to Go FPGA Webiner- Email Campaign",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pgy9626dgi",
+   "date": "2025-06-27",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Altera Product Selection Guide",
+   "type": "Product Guide",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1dswpb01jax",
+   "date": "2025-06-28",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Reposting Altera Post",
+   "type": "Repost",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "https://www.linkedin.com/posts/altera-fpga_where-power-efficiency-meets-performance-activity-7340794966929043457-A_23?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEUT7UIBxzSadM4JNek3rtbLW44r5uiFr3g",
+   "notes": ""
+  },
+  {
+   "id": "pyv59njaftu",
+   "date": "2025-06-29",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Generic Embedded latest news related post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p294lc1q709z",
+   "date": "2025-06-30",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Unlocking the Potential of Agilex™ 5 System on Module in AI Development",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p240atw31kd1",
+   "date": "",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "FBD Shipment Announcement",
+   "type": "Press Release",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1rsqcz2s015",
+   "date": "",
+   "endDate": "",
+   "month": "2025-06",
+   "channel": "Social Media",
+   "title": "Article: Zigbee on i.MX 93",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2bibnya5ej1",
+   "date": "2025-07-01",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "FPGA Conference Day 1",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "phaccz6bamp",
+   "date": "2025-07-02",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "FPGA Conference Day 2",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pce9tj3vj31",
+   "date": "2025-07-03",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "FPGA Conference Day 3",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22yb5roy3o5",
+   "date": "2025-07-03",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Email Campaign",
+   "title": "iWave globa - Newsletter(New products, Article, Events and Webinar)",
+   "type": "Webinar",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2912o4t7vqk",
+   "date": "2025-07-07",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Youtube Video:-Achronix Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p12cqcev3rqn",
+   "date": "2025-07-09",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Altera Product Selection Guide",
+   "type": "Product Guide",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pgc068ftrpo",
+   "date": "2025-07-09",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Email Campaign",
+   "title": "Agilex Portfolio and FPGA Design Webinar",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p20n5bqb2ezq",
+   "date": "2025-07-10",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Article related:- i.MX 93 System on Module: A Building Block for Gateways & HMI Solutions",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p16wca2p5l2s",
+   "date": "2025-07-11",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "V2X – Enhancing Safety V2X On-Board Unit",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1y8mvmdh657",
+   "date": "2025-07-12",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Repost",
+   "type": "Repost",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1a1rhkjvkqo",
+   "date": "2025-07-13",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Repsot",
+   "type": "Repost",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1bfafnqs0c4",
+   "date": "2025-07-15",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Ultra Low Latency Streamer in Surgery and Medical Imaging applications",
+   "type": "Post",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tipwv1a8c9",
+   "date": "2025-07-16",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "iWave Telematics Solutions: Committed to International & EU Cybersecurity Compliance",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pex1z0r4j6n",
+   "date": "2025-07-17",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "P4 Meets DPDK on SmartNIC: Performance Benchmarking Across Programmable and Host-Driven Data Path",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pxid3pxebk5",
+   "date": "2025-07-17",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Email Campaign",
+   "title": "iWave globa - Newsletter(New products, Article, Events and Webinar)",
+   "type": "Webinar",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ppsozewqsu6",
+   "date": "2025-07-18",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Jailhouse article related post",
+   "type": "Article",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p17m8qtydra8",
+   "date": "2025-07-19",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Team Outing",
+   "type": "Company News",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xvfbecqvk",
+   "date": "2025-07-23",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Zephyr OS on NXP Platforms: Powering Real-Time, Scalable Embedded Systems Article related social ppst",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pf78lzl685b",
+   "date": "2025-07-23",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Email Campaign",
+   "title": "RFSoC Email Campaign",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p26thcn4mrc3",
+   "date": "2025-07-24",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "RFSoC Article Related Social post",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pcx6hs45bn4",
+   "date": "2025-07-25",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "NXP Tech day Pune Event Post",
+   "type": "Event",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qoeurbp4dq",
+   "date": "2025-07-26",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Generic post",
+   "type": "Post",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xkoes5k0px",
+   "date": "2025-07-29",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "RFSoC Demo Video part 1",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p21x0c5f32et",
+   "date": "2025-07-30",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "iWave Announces Cutting-Edge 100G UDP IP Core for High-Speed FPGA Solutions",
+   "type": "Press Release",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2c1cyclgou4",
+   "date": "2025-07-31",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "Testimonial for our Agilex 7 SoM and NVMe IP Core.",
+   "type": "Testimonial",
+   "topics": [
+    "Altera Agilex",
+    "IP Cores"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2f24ichfqvb",
+   "date": "2025-08-01",
+   "endDate": "",
+   "month": "2025-07",
+   "channel": "Social Media",
+   "title": "EDR UNECE R169 Compliance: iWave Telematics Solutions",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pehr0f8r7fu",
+   "date": "2025-08-05",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "RFSoC Article Related Social post",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xvfxtoazee",
+   "date": "2025-08-06",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Testimonial for our Agilex 7 SoM and NVMe IP Core.",
+   "type": "Testimonial",
+   "topics": [
+    "Altera Agilex",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "przb1376qbb",
+   "date": "2025-08-06",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Email Campaign",
+   "title": "Telematics Security",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p5bf4o4z02v",
+   "date": "2025-08-07",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Accelerating iW-Fibre Cards with DPDK with IP Flow Classification, Firewalling and Segmentation",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p239q26prt01",
+   "date": "2025-08-09",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Mangalore Office 5th anniversary",
+   "type": "Company News",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p94cxffcs8j",
+   "date": "2025-08-12",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "RFSoC part 2 Demo Video Post",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p28rp1jy2xc2",
+   "date": "2025-08-13",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p16ebzny0x64",
+   "date": "2025-08-14",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Unlocking High-Speed Data Access with iWave’s SD Express IP Core",
+   "type": "Post",
+   "topics": [
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2a5zrddvks3",
+   "date": "2025-08-15",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Diskless PC Booting using internet Small Computer System Interface (iSCSI)",
+   "type": "Post",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pujbmqhumv4",
+   "date": "2025-08-19",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Diskless PC Booting using internet Small Computer System Interface (iSCSI)",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1kdkkt6tgyn",
+   "date": "2025-08-20",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Agilex 9 SoM Product Feature related Carousel Post",
+   "type": "Carousel",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1x0nw2k98y7",
+   "date": "2025-08-20",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p8ehz39midf",
+   "date": "2025-08-21",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "RFSoC Related Carousel Post",
+   "type": "Carousel",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pzjq4iva5e4",
+   "date": "2025-08-22",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Versal AI edge + FMC Video related Post",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p7zn72vwhlg",
+   "date": "2025-08-26",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Deploying OpenNIC FPGA SmartNIC Shell on iW-Fibre Platforms – Enabling 10G/40G/100G Data Plane Offloads",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p20s8jme9bxz",
+   "date": "2025-08-27",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Experience High-Speed Camera & Display Interfaces with iWave",
+   "type": "Post",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xr1ulx9moy",
+   "date": "2025-08-27",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Email Campaign",
+   "title": "Enabling Medical Imaging Systems – FPGA SoM / Frame Grabber / ULL Streamer",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex",
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2g8qw1sn1fm",
+   "date": "2025-08-28",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Delivered from Mouser in Just 24 Hours!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pv4snaebp20",
+   "date": "2025-08-29",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Altera Innovaters Day 2025 one month to go",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1cc879a2q7g",
+   "date": "2025-08-30",
+   "endDate": "",
+   "month": "2025-08",
+   "channel": "Social Media",
+   "title": "Youtube Video:-Achronix Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p215e4mn0vo5",
+   "date": "2025-09-03",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Unveiling Ultra-Low Latency Video Streamer for Live Streaming",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p230f75tsyj7",
+   "date": "2025-09-03",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "Telematics Security",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1l8oz3hc2om",
+   "date": "2025-09-05",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Youtube Video:-Achronix Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2bahdvd72ha",
+   "date": "2025-09-09",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "DYNANIC FPGA Shell on the iW-Fibre SmartNIC Article related",
+   "type": "Article",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1d13tre4d7q",
+   "date": "2025-09-10",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "CASPER Conference Post",
+   "type": "Event",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1c3e7cb7vls",
+   "date": "2025-09-11",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Multi-tile synchronization on RFSoC: Real-time demonstration Demo Related Post",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1vk3j5zt1mu",
+   "date": "2025-09-11",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "Altera Innovators day 2025",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ef2tzxtdw3",
+   "date": "2025-09-12",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Zynq® UltraScale+™ ZU19EG MPSoC with TI’s ADC12QJ1600EVM",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "poebn5e03cm",
+   "date": "2025-09-16",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "AMD Tech Day Korea",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pr4kv6ekkke",
+   "date": "2025-09-17",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "200G Programmable SmartNIC Demo related Post",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3asbfhnsor",
+   "date": "2025-09-17",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29x1t0az52e",
+   "date": "2025-09-18",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Renesas Event",
+   "type": "Event",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p15p7hjj3xzz",
+   "date": "2025-09-19",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "AMD Tech Day Japan",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "psk9w35nj0h",
+   "date": "2025-09-22",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "AMD RTT Event Social post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "px824932keq",
+   "date": "2025-09-23",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "QNX TechForums Bangalore Altera Innovators day",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ldj1jkrba0",
+   "date": "2025-09-24",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "plr762n2s5a",
+   "date": "2025-09-25",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "AMD RTT Event Photos post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1x9inys1er3",
+   "date": "2025-09-25",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "Altera Innovators day 2025",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ps0db4e1uk4",
+   "date": "2025-09-26",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Altera Innovators day 2025 Countdown post 2",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "prq2rxqvyoh",
+   "date": "2025-09-30",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Social Media",
+   "title": "Altera Innovators day event post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2ci1f4cvwxo",
+   "date": "2025-09-30",
+   "endDate": "",
+   "month": "2025-09",
+   "channel": "Email Campaign",
+   "title": "Enabling Medical Imaging Systems – FPGA SoM / Frame Grabber / ULL Streamer",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex",
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1u75b1lxanb",
+   "date": "2025-10-01",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Agilex 7 P4 Demo Video Clip (Altera Innovators day)",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pd8ueqkd35r",
+   "date": "2025-10-01",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p249mgykbx3k",
+   "date": "2025-10-03",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "ARINC 664 Tester Demo Video related Post",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1q0ddzwkmii",
+   "date": "2025-10-07",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Xiphera partnership post",
+   "type": "Company News",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p7if6tzc4np",
+   "date": "2025-10-07",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "Case Study EV – Last Mile Trucks Rugged Telematics Device",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p11125sghag5",
+   "date": "2025-10-08",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Accelerating Embedded Software Development with QEMU on Zynq™ UltraScale+™ MPSoC SoMs",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1f3ufcv35si",
+   "date": "2025-10-09",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "NAND Flash Controller IP: Enabling Efficient Data Interface with Flash Memory Devices",
+   "type": "Post",
+   "topics": [
+    "IP Cores"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1axcaymg44v",
+   "date": "2025-10-09",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p54twr7tnz1",
+   "date": "2025-10-10",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Radio Telescope ZU49/ZU39/ZU29DR Zynq™ UltraScale+™ RFSoC SoM (Case Study)",
+   "type": "Case Study",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC",
+    "Quantum & HPC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2awhv6fq7qr",
+   "date": "2025-10-10",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "Agilex 7 P4 Demo Video",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1cfe6k06ppv",
+   "date": "2025-10-13",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Secure CAN Communication: Ensuring Robust CAN Dat Integrity with iWave",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pjwow4l4qiv",
+   "date": "2025-10-14",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Case Study:- Quantum Computing ZU11EG MPSoC System on Module",
+   "type": "Case Study",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pc67mxuhvjb",
+   "date": "2025-10-15",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Digikey related post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2f68tinyh5w",
+   "date": "2025-10-15",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "ARINC 664 Tester Demo Video",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1agvvcbj2o9",
+   "date": "2025-10-16",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Deterministic In-Vehicle Networking: TSN and gPTP for Telematics Gateways",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1nnykk5c30c",
+   "date": "2025-10-16",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Email Campaign",
+   "title": "Enabling Medical Imaging Systems – FPGA SoM / Frame Grabber / ULL Streamer",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex",
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pl5jhqkl4ib",
+   "date": "2025-10-17",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "ARINC 664 Tester Demo Video related Post",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fgmerpg4e2",
+   "date": "2025-10-21",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Building High-Performance 400G/800G Systems for Next-Gen Radio Astronomy with FPGA System on Modules",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex",
+    "SmartNIC & Networking",
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "prjf9yhygo6",
+   "date": "2025-10-22",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Electronic Warfare (EW) RFSoC System on Modules",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22310rp9ep6",
+   "date": "2025-10-22",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "17 Inch Dsiplay Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yc1oku9khc",
+   "date": "2025-10-23",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "NAND Flash Controller IP: Enabling Efficient Data Interface with Flash Memory Devices",
+   "type": "Post",
+   "topics": [
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p11fd4i13020",
+   "date": "2025-10-23",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Email Campaign",
+   "title": "Telematics Security",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pmx360s5fn0",
+   "date": "2025-10-24",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Direct RF Sampling with AD9207 on iWave’s Zynq™ UltraScale+™ MPSoC SoM",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pwma2rjc6s3",
+   "date": "2025-10-24",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "Agilex 7 SmartNIC realted Video",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1kj5my1jbtc",
+   "date": "2025-10-28",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Heavy-duty vehicle Event Data Recorder",
+   "type": "Event",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3jw9qxuwhu",
+   "date": "2025-10-29",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "5G Radios ZU7EV Zynq™ UltraScale+™ MPSoC SoM",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29mjggyy4sd",
+   "date": "2025-10-30",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Validating Aurora 8B/10B & 64B/66B on Zynq™ UltraScale+™ MPSoC",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "SmartNIC & Networking"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1alcrtro7j",
+   "date": "2025-10-30",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Long Videos",
+   "title": "SmartNIC Apllication related Video (Genaric)",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1a4rojr47kz",
+   "date": "2025-10-30",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p12zr7ppy3cb",
+   "date": "2025-10-31",
+   "endDate": "",
+   "month": "2025-10",
+   "channel": "Social Media",
+   "title": "Multi-Axis Motor Control Agilex™ 5 SoM",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "plgb038vx5d",
+   "date": "2025-11-04",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Ultra-low latency video streaming and synchronization",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p18xb0xb3z5c",
+   "date": "2025-11-05",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "plqev1x37zo",
+   "date": "2025-11-06",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "P4-Based Programmable Packet Processing for Custom Workload",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1db6l0txbu3",
+   "date": "2025-11-06",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1kjzb0j84r9",
+   "date": "2025-11-10",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Why Choose RFSoC SoM in iwave",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p19ags1dogk5",
+   "date": "2025-11-12",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Network Acceleration for 200G/400G/800G SmartNICs Powered by Agilex 7 FPGAs",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pk4glw419dg",
+   "date": "2025-11-13",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Email Campaign",
+   "title": "Enabling Medical Imaging Systems – FPGA SoM / Frame Grabber / ULL Streamer",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex",
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbxiapxd1u4",
+   "date": "2025-11-14",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Scalable Network Acceleration for 200G / 400G / 800G with iWave Fibre SmartNICs Powered by Agilex™ 7 FPGAs",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ptu4crmchx5",
+   "date": "2025-11-18",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Altera ATG Event Bangalore",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p17otp6a6uvl",
+   "date": "2025-11-20",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Altera ATG Event Hydrabad",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1i0fuyj3wn1",
+   "date": "2025-11-20",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Email Campaign",
+   "title": "Telematics Security",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1jp6jy0hhe7",
+   "date": "2025-11-21",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Validating Aurora 8B/10B & 64B/66B on Zynq™ UltraScale+™ MPSoC",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p25nkkucej4m",
+   "date": "2025-11-25",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "V2X – Enhancing Safety V2X On-Board Unit",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1c9fs9dkt6y",
+   "date": "2025-11-26",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Validating Aurora 8B/10B & 64B/66B on Zynq™ UltraScale+™ MPSoC",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "px8x8jshoxa",
+   "date": "2025-11-27",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Accelerating Embedded Software Development with QEMU on Zynq™ UltraScale+™ MPSoC SoMs",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pgs84kx58e",
+   "date": "2025-11-28",
+   "endDate": "",
+   "month": "2025-11",
+   "channel": "Social Media",
+   "title": "Enabling Python-Based RF System Design: Implementation of PYNQ on AMD Zynq UltraScale+™ RFSoC",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pavbs70dql",
+   "date": "2025-12-02",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "iWave at Super Computing India (SCI) 2025",
+   "type": "Post",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1f5jvrzourb",
+   "date": "2025-12-04",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "Super Computing India 2025",
+   "type": "Email",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1zmobqbuncf",
+   "date": "2025-12-05",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Excited to share the launch of the Next-Gen iWave ULL Streamer, the future of real-time live streaming. With Wi-Fi 7 and ultra-low latency,",
+   "type": "Press Release",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1c6hb2e85q2",
+   "date": "2025-12-09",
+   "endDate": "2025-12-12",
+   "month": "2025-12",
+   "channel": "Events",
+   "title": "Supercomputing India 2025 (SCI2025 9 to 13",
+   "type": "Event",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2eydmkhlxug",
+   "date": "2025-12-10",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "iWave is excited to exhibit at Supercomputing India 2025 from Dec 10-12th in Hall B, Booth B79!",
+   "type": "Event",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fh0t0qv3y6",
+   "date": "2025-12-10",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pf59ln8i7cn",
+   "date": "2025-12-11",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yed47cfb4b",
+   "date": "2025-12-12",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Supercomputing India 2025 A Wonderful Experience! (DAY 1)",
+   "type": "Post",
+   "topics": [
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1cfsdxvxipa",
+   "date": "2025-12-16",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "RFSoC Transforming SATCOM & Aerospace Systems",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pjbbmsw65sl",
+   "date": "2025-12-17",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "RF Systems Design - Webinar",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p74bdaxafnb",
+   "date": "2025-12-17",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Long Videos",
+   "title": "Frame Grabber Colonoscopy demo video",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p26wcf22l02y",
+   "date": "2025-12-18",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Unlock Ultra-Low Latency Networking with RoCEv2 on FPGA & SoC",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1y0knb37yf4",
+   "date": "2025-12-24",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "High performance, scalable lossless compression and decompression solution from #iWave, built for modern #FPGA & SoC platforms",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29ndtm6zqnh",
+   "date": "2025-12-25",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p94i5u9sxm8",
+   "date": "2025-12-26",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Accelerating Portable Patient Monitoring with iWave’s ZU7CG SoM",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xd3h09u0ir",
+   "date": "2025-12-29",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Long Videos",
+   "title": "P4 Demo Video",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1skkttl3hbw",
+   "date": "2025-12-30",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Scalable Network Acceleration for 200G / 400G / 800G with iWave Fibre SmartNICs Powered by Agilex™ 7 FPGAs",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p7rv6ih1zzv",
+   "date": "2025-12-31",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Email Campaign",
+   "title": "iWave Products on Mouser and Digikey. Solutions and FPGA Evaluation Kits",
+   "type": "Email",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ph7yg2q8dbr",
+   "date": "2026-01-01",
+   "endDate": "",
+   "month": "2025-12",
+   "channel": "Social Media",
+   "title": "Validating Aurora 8B/10B & 64B/66B on Zynq™ UltraScale+™ MPSoC",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1dwondv4rhf",
+   "date": "2026-01-01",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "Now Shipping RFSoC Boards for Next-Generation RF SDR",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p23u3z4t57ok",
+   "date": "2026-01-02",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "High-Performance PCIe Switch Module Enable seamless multi-device expansion and faster storage acceleration with iWave’s PCIe Switch Module",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ynogdnxsnw",
+   "date": "2026-01-07",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "iWave has successfully validated Secure Boot on its Zynq™ UltraScale+™ hashtag#MPSoC-based SoMs,",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p10woihdf0o6",
+   "date": "2026-01-08",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "Discover how MPSoC and GPU integration enables real-time deterministic control alongside high-performance edge AI.",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p72un4ev5u5",
+   "date": "2026-01-08",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "Software Defined Radios",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1q3a3krrija",
+   "date": "2026-01-09",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "Simplifying RF System Design with AMD Zynq™ UltraScale+™ RFSoC & Versal™ RF Series + iWave RF Solutions",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Versal",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pie4hf9q3y2",
+   "date": "2026-01-12",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "🚀 Thrilled about the official release of the hashtag#oHFM Standard specs from SGet!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p387fvfovws",
+   "date": "2026-01-14",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "Validating Aurora 8B/10B & 64B/66B on Zynq™ UltraScale+™ MPSoC",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pou75dtrw3d",
+   "date": "2026-01-14",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "1 Week to Go- RF Systems Webinar",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1h0lv8t6l14",
+   "date": "2026-01-20",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "🚀 iWave at AOC Electronic Warfare Conference India (EWCI) 2026 🇮🇳 iWave is excited to participate in hashtag#EWCI 2026, taking place January 20–22, 2026, in Bengaluru. Last Chance to Register! Join us tomorrow for a live technical webinar with iWave and AMD experts and gain practical insights into designing scalable, high-performance RF systems",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1n014cld84a",
+   "date": "2026-01-20",
+   "endDate": "2026-01-21",
+   "month": "2026-01",
+   "channel": "Events",
+   "title": "AOC Electronic Warfare Conference India (EWCI) 2026",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p25yf5tvtn3h",
+   "date": "2026-01-21",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "1 Day to Go - RF Systems Webinar",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2bzdtt5o4t1",
+   "date": "2026-01-22",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "🚀 Exciting Product Launch! oHFM",
+   "type": "Press Release",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p11p0tobjov2",
+   "date": "2026-01-22",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "RF Systems - Webinar Recoding",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pb7j5qphoby",
+   "date": "2026-01-28",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "Presenting a Flexible MIL-STD-1553B Solution: iWave’s FPGA-Ready Protocol IP Core",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p13sox1lgohv",
+   "date": "2026-01-28",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Email Campaign",
+   "title": "Now Shipping RFSoC Boards for Next-Generation RF SDR",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p207m2vuk2v0",
+   "date": "2026-01-30",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Long Videos",
+   "title": "Frame Grabber Colonoscopy demo",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1r81o7xc6ru",
+   "date": "2026-01-31",
+   "endDate": "",
+   "month": "2026-01",
+   "channel": "Social Media",
+   "title": "Why Multi Tile Synchronization (MTS) is Essential for Radio Telescope Systems",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1t32ad7pzyl",
+   "date": "2026-02-03",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "iWave’s iG-G57AMD’s Versal AI Edge module, now IN STOCK globally with Zero lead time.",
+   "type": "Post",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "plgn8au6en",
+   "date": "2026-02-06",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "Repost FPGA Developer Forums Post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "phdn6p2p8qn",
+   "date": "2026-02-10",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "1 Month to go! EW_26 Post",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ahzw2rz0ke",
+   "date": "2026-02-11",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "FPGA Fourmms reposting",
+   "type": "Repost",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2f4hkcgrn2o",
+   "date": "2026-02-12",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "NXP Partner program",
+   "type": "Company News",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pu2qkz67mdr",
+   "date": "2026-02-17",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "Missed our joint technical webinar with AMD? Join us live on February 25! (Indian Webinar)",
+   "type": "Webinar",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p14uhpe4vaxf",
+   "date": "2026-02-19",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "EW_26 Voucher code Post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pfgbgn2n3yy",
+   "date": "2026-02-24",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "🚀 Just 2Weeks to Go until Embedded World 2026!",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yr5aktm8p8",
+   "date": "2026-02-25",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "Countdown Post #1 Altera",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ozjcujbf45",
+   "date": "2026-02-26",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "Don’t wait! Your Agilex 5 kit is ready for delivery",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2eqpyh85mth",
+   "date": "2026-02-27",
+   "endDate": "",
+   "month": "2026-02",
+   "channel": "Social Media",
+   "title": "Altera’s board walls will be back in-booth (5-329) for Embedded World in Nuremberg March 10 - 12!",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p15ufgv8c78",
+   "date": "2026-03-03",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "one Weeks two go EW_26 Post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1aiiu2nxfs0",
+   "date": "2026-03-05",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "Versal Gen2 in AMD Booth",
+   "type": "Event",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1c4n9nl6cev",
+   "date": "2026-03-09",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "Embedded World 2026 is just a few hours away!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p6pidomr0zu",
+   "date": "2026-03-10",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "EW_26 day one Post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tz871q6el5",
+   "date": "2026-03-10",
+   "endDate": "2026-03-12",
+   "month": "2026-03",
+   "channel": "Events",
+   "title": "Embedded World 2027 (10-12)",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p13976lg6ptx",
+   "date": "2026-03-11",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "EW_26 day two Post Product Launch Versal Gen 2",
+   "type": "Press Release",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p166kymsl6nj",
+   "date": "2026-03-12",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "EW_26 day three Post i.MX 94 Product Launch",
+   "type": "Press Release",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29duz23tj1x",
+   "date": "2026-03-17",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "🚀 Powering Next-Gen SDR with FPGA-Based Platforms",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p27plqk9dk3s",
+   "date": "2026-03-21",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "Enabling Sub-Nanosecond Synchronization in Distributed MPSoC and RFSoC",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2e4ctrlf2g4",
+   "date": "2026-03-24",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "JW_26 Voucher Code",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3dulv3l2we",
+   "date": "2026-03-25",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "Excited to be part of hashtag#JapanITWeekSpring2026 in Tokyo!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1b10fns6h0q",
+   "date": "2026-03-26",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "oHFM Webinar one month to go!",
+   "type": "Webinar",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1amzim0liar",
+   "date": "2026-03-27",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "Powering High-Speed Networking on Windows through iW-Fibre SmartNIC and OpenNIC DPDK",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p13u0vmk4xw1",
+   "date": "2026-03-30",
+   "endDate": "",
+   "month": "2026-03",
+   "channel": "Social Media",
+   "title": "🚀 Accelerate high-speed networking on Windows with iWave’s iW-Fibre SmartNIC powered by OpenNIC & DPDK.",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pwj3e8ja5f",
+   "date": "2026-04-01",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "JW-26 one Week to go Post!",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1d8370t74te",
+   "date": "2026-04-01",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Frame Grabber Demo video",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1cp6dokltiy",
+   "date": "2026-04-02",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Speaker intro oHFM post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qvik17jsb5",
+   "date": "2026-04-06",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Two Weeks to go​ oHFM Webinar",
+   "type": "Webinar",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1es4u81bagp",
+   "date": "2026-04-07",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "JW-26 one day to go!",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2525l2crrbo",
+   "date": "2026-04-07",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Key Short Video Versal Gen 2 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1rc33vdz8z5",
+   "date": "2026-04-08",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Day one JW_26!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pzw6c1cnqoh",
+   "date": "2026-04-08",
+   "endDate": "2026-04-10",
+   "month": "2026-04",
+   "channel": "Events",
+   "title": "Japan IT Week 2026",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pzlqraqtehw",
+   "date": "2026-04-09",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Day two JW_26!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pm6u0zt32ik",
+   "date": "2026-04-09",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "P4 Programmable Packet Processing Demo – Custom Workloads in Action Part 2",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p18bzw9t60hx",
+   "date": "2026-04-10",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Day Three JW_26!",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pmfvgn2skgv",
+   "date": "2026-04-10",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Accelerating Video Pipelines: iWave Frame Grabber with NVIDIA GPUDirect for Video",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2aak2ukpeg8",
+   "date": "2026-04-14",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Driving iW-Fibre SmartNIC Reliability with Board Management Controller",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3sfjnz5fmc",
+   "date": "2026-04-14",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Versal Premium Feature 1 minute video",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbcwwbl3bd6",
+   "date": "2026-04-15",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Smarter Network Traffic Control with Packet Scheduling on iW-Fibre",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2dvukhsreml",
+   "date": "2026-04-16",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "iWave introduces a smarter storage alternative 🚀",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pze5gqaxhls",
+   "date": "2026-04-20",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "⏳ Last Chance to Register! Don’t miss this exclusive webinar on the hashtag#oHFM standard — the world’s first open standard for FPGA System on Modules.",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "puqozzhvt90",
+   "date": "2026-04-21",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "A Unified Software and Acceleration Stack for High-Performance SDR Systems",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pb0mneq4y1d",
+   "date": "2026-04-22",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Live Event post oHFM Webinar",
+   "type": "Webinar",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbfhiul442q",
+   "date": "2026-04-23",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Hiring post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hkgswoo742",
+   "date": "2026-04-24",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Excited to sponsor the 3rd FPGA Developers’ Forum (#FDF26) at CERN!",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "po78zruoy2y",
+   "date": "2026-04-24",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Simplifying the Integration of MATLAB/Simulink with iWave’s RFSoC SOM & DevKits",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pomrhkn6wg3",
+   "date": "2026-04-28",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Excited to be part of RFSoC Tech Day 2026 in Bengaluru!",
+   "type": "Event",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pscs4zweevo",
+   "date": "2026-04-28",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Events",
+   "title": "RFSoC Techday bangalore",
+   "type": "Event",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p25uzf5w8995",
+   "date": "2026-04-29",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Arrow Turkey Event",
+   "type": "Event",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1oi2m3nf5ap",
+   "date": "2026-04-29",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Events",
+   "title": "Arrow Turky event",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hf9fa91a23",
+   "date": "2026-04-29",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Long Videos",
+   "title": "Mediatek Genio 1200 Demo video",
+   "type": "Video",
+   "topics": [
+    "MediaTek"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22v9fn0rsbd",
+   "date": "2026-04-30",
+   "endDate": "",
+   "month": "2026-04",
+   "channel": "Social Media",
+   "title": "Webinar Announcement | Unlocking the Future of High-Speed FPGA Connectivity",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yapg0la2hw",
+   "date": "2026-05-04",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Securing Storage Pipelines: AES-GCM Inline Encryption on the iW-Fibre SmartNIC",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p8hiy6kxoyw",
+   "date": "2026-05-05",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Speaker Spotlight | Hear from Industry Experts",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pjjek1ugp1a",
+   "date": "2026-05-05",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Agilex 9 SoM product overview Video Maximum 2 Minute Video",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p14513i9ik1n",
+   "date": "2026-05-06",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Excited to share that iWave’s Boards & Solutions are being showcased at Advanced Engineering Expo 2026 by the Batenburg Applied Technologies B.V.",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29ndnzrvjug",
+   "date": "2026-05-06",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Events",
+   "title": "Renesas Technology",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p6lnwuak05g",
+   "date": "2026-05-06",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Real-time 4K video pipeline using VCU2 on VE3858 Versal AI Edge Gen2 SoM based EVK from",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3lyopgqrjf",
+   "date": "2026-05-07",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "High-Performance RF Signal Processing Using iWave’s Versal AI Edge VE2302 `SoM",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Versal"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pv4tgsjurow",
+   "date": "2026-05-07",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Software Defined Radio (SDR) ZU47 RFoC based Framework Short Video",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2dv3vcr1q8i",
+   "date": "2026-05-08",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Accelerate your development workflow with seamless MATLAB® & Simulink integration on iWave’s hashtag#ZU47DR hashtag#RFSoC platform.",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cub0s0nxst",
+   "date": "2026-05-08",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Introducing iWave’s Agilex™ 9 Direct RF System on Module (Short Video)",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xlf1yvygi1",
+   "date": "2026-05-09",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Excited to be part of FPGA Horizons London! (Repost)",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1he7o4o1cy2",
+   "date": "2026-05-11",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "High Speed 400G Ethernet Demo on iWave Agilex™7 FPGA SmartNIC Platform",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p13oo75mwn41",
+   "date": "2026-05-12",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Unlock next-generation video acceleration with VCU2 on AMD Versal™ AI Edge Gen2 SoM from iWave Global",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p9feb90z2uj",
+   "date": "2026-05-12",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Unlocking Ultra-High-Speed Connectivity with Versal™ Premium SoM (Short Video)",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1gieafk60r7",
+   "date": "2026-05-13",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "🚨 Only 1 Week Left | Register for the Upcoming oHFM™ FPGA Webinar",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qt15weaw71",
+   "date": "2026-05-14",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Versal Gen 2 Applications Explained 1 Minute video",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1xwrzceggvx",
+   "date": "2026-05-15",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "🚀 Now Live on YouTube | High Speed 400G Ethernet Demo on iWave Agilex™7 FPGA SmartNIC Platform",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbhv05ahyob",
+   "date": "2026-05-15",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "High Speed 400G Ethernet Demo on iWave Agilex™7 FPGA SmartNIC Platform (Short Video)",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p18wbgjl47tx",
+   "date": "2026-05-18",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Securing Storage Pipelines: AES-GCM Inline Encryption on the iW-Fibre SmartNIC",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pj8bcurfs41",
+   "date": "2026-05-18",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Email Campaign",
+   "title": "Versal Gen 2 Applications Explained 1 Minute video",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pkicxbrvux5",
+   "date": "2026-05-18",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Getting started with Artix UltraScale+ maximum 1 minute Video",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cs1k17glc4",
+   "date": "2026-05-19",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Last Chance to Register​ samtech Webinar",
+   "type": "Webinar",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1x74sgtathq",
+   "date": "2026-05-19",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Accelerate Intelligent Edge Computing with Versal™ AI Edge Gen2 SoM | iG-G77M® (Short Video)",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1uxw6z0on2c",
+   "date": "2026-05-21",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Unlock high-performance processing for next-generation Electronic Warfare (EW),",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p21cc8rh1j5a",
+   "date": "2026-05-21",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "RFSoC SoM Applications – Top 5 1 minute Video",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pfgbdkks1lb",
+   "date": "2026-05-22",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "oHFM FPGA SoM Standard: Enabling Connectivity at 64 Gbps/112 Gbps PAM4 Data Rates",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1c3z7s2b26a",
+   "date": "2026-05-25",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Missed the oHFM–SGeT webinar? It's now available on YouTube watch it anytime and explore the future of #FPGA platform development.",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1l3fody9sdk",
+   "date": "2026-05-25",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "Powering the Future with iWave’s Versal™ Premium System on Module",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2flqc2940n3",
+   "date": "2026-05-26",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Hardware-Based PTP with SmartNIC for Precise Time Synchronization",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pdgpiq1up2b",
+   "date": "2026-05-26",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "i.MX 94 SoM Product overview + Applications maximum 2 minute video",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ar2x5j5b3y",
+   "date": "2026-05-27",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Live from CERN — iWave is showcasing the future of FPGA innovation at FDF 2026!",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1koag0cwhuj",
+   "date": "2026-05-27",
+   "endDate": "2026-05-29",
+   "month": "2026-05",
+   "channel": "Events",
+   "title": "FPGA Conf.CERN May 27-29",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p14zvbx1eo1h",
+   "date": "2026-05-27",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Long Videos",
+   "title": "iWave Agilex™ 9 AGRW014 Direct RF SoC FPGA SoM Cockpit GUI Loopback Demo Accelerate Embedded Innovation with Artix™ UltraScale+™ FPGA System on Module (Short Video)",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1imyndk6apw",
+   "date": "2026-05-28",
+   "endDate": "",
+   "month": "2026-05",
+   "channel": "Social Media",
+   "title": "Next-Gen iWave ULL Streamer Wi-Fi 7 Ultra-Low Latency Wireless Video Streaming",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pwtsrkb46oj",
+   "date": "2026-06-01",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "iWave's iW-Fibre SmartNIC Technology is transforming live virtual machine",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1frpdngclgp",
+   "date": "2026-06-02",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Highlight FPGA Conference 2026",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p7k4bjkru5v",
+   "date": "2026-06-03",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Experience iWave’s #Agilex™ 9 Direct RF SoC FPGA Demo in action!",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pj4o3m7b6sz",
+   "date": "2026-06-03",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "oHFM FPGA SoM Standard: Enabling Connectivity at 64 Gbps/112 Gbps PAM4 Data Rates",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pyss9t4kihl",
+   "date": "2026-06-04",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Case Study Short Video Network Infrastructure",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pz74xl8i3g5",
+   "date": "2026-06-05",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "See Innovation in Action at #FPGA Conference Europe 2026!",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p8ps7somxam",
+   "date": "2026-06-05",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Discover the Scalability of SmartNIC Portfolio (SmartNIC 100G/200G/400G/800G)",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p24lv1po73nh",
+   "date": "2026-06-08",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Gain Real-Time Network Visibility with In-Band Telemetry on SmartNIC using #P4",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p8vbqazded7",
+   "date": "2026-06-09",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Excited to showcase iWave's latest embedded solutions at the NXP DFAE EMEA Technolog",
+   "type": "Post",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pr6cz2z7jec",
+   "date": "2026-06-09",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Events",
+   "title": "NXP Technologies Lab (Greece)",
+   "type": "Event",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p17tuettktyj",
+   "date": "2026-06-09",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "iWave EDR Crash Test Validation UNECE R100 & R169 Compliant Event Data Recorder Introducing iG-G85M | i.MX 94 OSM System on Module by iWave Short Video",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX",
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1llhyvnicd",
+   "date": "2026-06-11",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Missed our webinar on the oHFM™ FPGA SoM Standard? You can now watch it on YouTube!",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex",
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2d9qniixtjb",
+   "date": "2026-06-12",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Mouser/Digikey post",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pj57o6665qs",
+   "date": "2026-06-12",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Events",
+   "title": "AMD Partner Jun 8 -12",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22x9oxbd3r0",
+   "date": "2026-06-12",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Case Study: Medical Imaging 2 Minute Video",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1pmifdaoair",
+   "date": "2026-06-15",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Product overview Kintex™ Ultrascale+™ FPGA SoM Short Video",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pqqqqqmaz35",
+   "date": "2026-06-16",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Excited to announce iWave's participation at Analog Devices' #ATC India 2026 in Bengalur",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p20sgubc9t6l",
+   "date": "2026-06-16",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Events",
+   "title": "ADI Bangalore",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1v332ivo1fr",
+   "date": "2026-06-16",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Product overview Kintex™ Ultrascale+™ FPGA SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p24qv9j36f0j",
+   "date": "2026-06-17",
+   "endDate": "2026-06-19",
+   "month": "2026-06",
+   "channel": "Events",
+   "title": "Busworld ITOM Istanbul Jun 17-19",
+   "type": "Event",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p10y9xm71bpv",
+   "date": "2026-06-18",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Enabling Next-Generation Software Defined Radio (#SDR) Modern #SDR applications demand flexibility, scalability, and real-time adaptability. iWave's",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pvlj2il4jse",
+   "date": "2026-06-18",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Inside a High-Performance Kintex UltraScale SoM High-Performance Embedded Computing",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p3d9q25hw2q",
+   "date": "2026-06-19",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Deterministic In-Vehicle Networking: TSN and gPTP for Telematics Gateways",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p27b1nhdcrqa",
+   "date": "2026-06-23",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Just 1 Week to Go! FPGA Conference",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1i5twbvnyic",
+   "date": "2026-06-23",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Technical Live Demos",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2d1ge0qvcxa",
+   "date": "2026-06-24",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "Inside a High-Performance Kintex UltraScale SoM | High-Performance Embedded Computing (Short Video)",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pwpf35vroem",
+   "date": "2026-06-25",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Accelerate IPv6-to-IPv4 Connectivity with iWave SmartNIC",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "py31dtv97rq",
+   "date": "2026-06-26",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Long Videos",
+   "title": "MIL-STD-1553B FPGA IP Core Demo | Architecture, Hardware Setup & Live Demonstration @iWave-global ​",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pgv1jpfdku5",
+   "date": "2026-06-29",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "Just 1 Day to Go! FPGA Conference",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "poy3mjn0qee",
+   "date": "2026-06-30",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Social Media",
+   "title": "DAY 1 FPGA Conference Post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ihxiamfq4",
+   "date": "2026-06-30",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Email Campaign",
+   "title": "Case Study: Off-Road Vehicles 2 Minute Video",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1v60iob16i6",
+   "date": "2026-06-30",
+   "endDate": "",
+   "month": "2026-06",
+   "channel": "Events",
+   "title": "FPGA Conf. Munich",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1jf0sj1usv1",
+   "date": "2026-07-01",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Events",
+   "title": "FPGA Conf. Munich",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p17wqra8i9o9",
+   "date": "2026-07-02",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Day 2 at FPGA Conference Europe 2026! Events",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fstua2n6kv",
+   "date": "2026-07-02",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Email Campaign",
+   "title": "Webinar : Agilex 9 Direct RF (iWave & Altera)",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p24nowjnxis2",
+   "date": "2026-07-02",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Events",
+   "title": "FPGA Conf. Munich",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pz3h5nynwdy",
+   "date": "2026-07-02",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "Versal RF",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1w0hyiuievg",
+   "date": "2026-07-03",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Enhancing Commercial Vehicle hashtag with iWave’s Event Data Recorder (EDR) Video",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p12hrwm3owqe",
+   "date": "2026-07-03",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Long Videos",
+   "title": "MIL STD 1553 Demo Video",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pitj5yn5198",
+   "date": "2026-07-07",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "ARA-2 Edge AI Acceleration on i.MX95 SMARC Platform - Article post",
+   "type": "Article",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1p3jtcywuat",
+   "date": "2026-07-07",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "Agilex 5 SoM",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pk722s2esqw",
+   "date": "2026-07-08",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "AMD ECS Event Bangalore Related Social Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p23bapkny95n",
+   "date": "2026-07-09",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Announcement of the join Webinar Altera and iWave with Registration link",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "py0zxici2tr",
+   "date": "2026-07-09",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Email Campaign",
+   "title": "Webinar : Agilex 9 Direct RF Announce the webinar & open registrations.",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p26x0jtjdt9z",
+   "date": "2026-07-09",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "FPGA Conference Highlights",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pd2jh20onr2",
+   "date": "2026-07-10",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Long Videos",
+   "title": "400G SmartNIC Unboxing video",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pq2382e737k",
+   "date": "2026-07-13",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Accelerating High-Throughput Channel Coding with SDFEC on RFSoC System on Modules",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pagzl0np3n9",
+   "date": "2026-07-14",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "ZU67 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "px9ud7cx4nb",
+   "date": "2026-07-15",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "1 Week to Go Webinar reminder",
+   "type": "Webinar",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p81f5pwlus0",
+   "date": "2026-07-16",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Accelerating Live Migration Using iW-Fibre SmartNIC Technology Article",
+   "type": "Article",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1dath42kfxt",
+   "date": "2026-07-16",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Email Campaign",
+   "title": "Webinar : Agilex 9 Direct RF (iWave & Altera) 1 Week to go",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1x3ohfop3cr",
+   "date": "2026-07-16",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "MIL-STD-1553B FPGA IP Core Demo",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pc74ercjb4q",
+   "date": "2026-07-17",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Bengaluru Space Expo 2026 Related Post",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1clnozy9fme",
+   "date": "2026-07-17",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Long Videos",
+   "title": "RSU Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p23ewysm3zu1",
+   "date": "2026-07-21",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Final registration reminder (\"Last Day to Register\").",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1h59g07xtwf",
+   "date": "2026-07-21",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Email Campaign",
+   "title": "Webinar : Agilex 9 Direct RF (iWave & Altera) 1 day to go",
+   "type": "Webinar",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ig6xmf5ruh",
+   "date": "2026-07-21",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Events",
+   "title": "NXP Technology day Bangalore",
+   "type": "Event",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p19budc1sf4f",
+   "date": "2026-07-21",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "Agilex 3",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p29nmsenf0bw",
+   "date": "2026-07-22",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Agilex™ 9 Direct RF SoC Evaluation Made Easy with MATLAB-Based Cockpit GUI Artilce",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p248dedxt4sy",
+   "date": "2026-07-23",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Build reliable and efficient avionics communication systems with hashtag iWave's ARINC 429@IP Core.",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pqdqhjp5a7o",
+   "date": "2026-07-23",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Long Videos",
+   "title": "Frequency Hop Matlab Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1999059i1l8",
+   "date": "2026-07-23",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "iWave EDR Crash Test Demo",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hql83d6bql",
+   "date": "2026-07-27",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "AMD ECS Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1x9qq7dhhv2",
+   "date": "2026-07-28",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "400G SmartNIC Unboxing Demo Video",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "phuxzr6o5fu",
+   "date": "2026-07-28",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "Versal Premium Gen2 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pdjsi37h6rv",
+   "date": "2026-07-29",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Powering Next-Generation Avionics Video Processing with iWave's High-Speed hashtag ARINC 818 Frame Grabber",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace",
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1dvz48o7jbz",
+   "date": "2026-07-29",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Email Campaign",
+   "title": "Technical Highlights - Versal AI Edge gen2",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yz7t9b6erk",
+   "date": "2026-07-30",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "FPGA Horizon Event anousmnet",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ppz0jcfjj8a",
+   "date": "2026-07-30",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Email Campaign",
+   "title": "Technical Highlights : Versal Gen AI Edge gen2",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1a3khs4rjvh",
+   "date": "2026-07-30",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Long Videos",
+   "title": "ARA-2 Demo Video",
+   "type": "Video",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1rq4i0uicl9",
+   "date": "2026-07-30",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Short Videos",
+   "title": "ZU49/ZU39/ZU29DR SoM",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2d1y1eeg4ih",
+   "date": "2026-07-31",
+   "endDate": "",
+   "month": "2026-07",
+   "channel": "Social Media",
+   "title": "Altera Webinar Recorded Video Social Post",
+   "type": "Webinar",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1765h39ho76",
+   "date": "2026-08-04",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Agilex 9 Recorded Video related post",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pxbaqsy5kg6",
+   "date": "2026-08-04",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Short Videos",
+   "title": "Versal premium Gen2",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pu3wkyi4jud",
+   "date": "2026-08-06",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "AMD ECS BNG 2 Weeks to go Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2aez5e1hq9e",
+   "date": "2026-08-06",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Email Campaign",
+   "title": "Telematics portfolio - Email campaign",
+   "type": "Email",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p282kot2uyaz",
+   "date": "2026-08-06",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Short Videos",
+   "title": "RFSoC MATLAB",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p42i83c5sii",
+   "date": "2026-08-07",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Bangalore Space Expo 1 Month to go Social Post",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1tgywfqxv4l",
+   "date": "2026-08-11",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Accelerating Next Gen Networking with Open vSwitch on iWave iW-Fiber",
+   "type": "Post",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1u1oiu85hmx",
+   "date": "2026-08-11",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Short Videos",
+   "title": "Versal AI Core",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2drvmlwxpfv",
+   "date": "2026-08-12",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "MATLAB & Simulink Demo Video related post",
+   "type": "Video",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1i5qjcuesxz",
+   "date": "2026-08-13",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "AMD ECS BNG 1 Week to go Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yv424b3q66",
+   "date": "2026-08-13",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Email Campaign",
+   "title": "AMD ECS BNG campaign",
+   "type": "Email",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p16siixs6k2y",
+   "date": "2026-08-13",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Short Videos",
+   "title": "EDR Crash Test Valildation",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p26jtkrv3ubg",
+   "date": "2026-08-14",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "400G SmartNIC Heighlight Video post",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ueji9c1ema",
+   "date": "2026-08-18",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "2Days to Go! | Meet hashtag#iWave at AMD Embedded Computing Summit (ECS) 2026",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qkza1n9jjf",
+   "date": "2026-08-18",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Short Videos",
+   "title": "ZU67 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1djqconyw0n",
+   "date": "2026-08-19",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "AMD ECS BNG 1 Day to go Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1b1xwvxviaf",
+   "date": "2026-08-19",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Email Campaign",
+   "title": "Versal Premium Gen2 - PR",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1mvwfx9crbg",
+   "date": "2026-08-20",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "AMD ECS Bangalore Event post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p21shsw3gsch",
+   "date": "2026-08-20",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Events",
+   "title": "AMD ECS Bangalore",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1g32avc7e1",
+   "date": "2026-08-21",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "An RF SoC wired straight into a GPU by iWave’s own RoCEv2 IP (Artilce related)",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR",
+    "SmartNIC & Networking",
+    "IP Cores"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p241k3zppzc",
+   "date": "2026-08-24",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "1 Day to go AMD ECS South Korea Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1jvtanv1yzj",
+   "date": "2026-08-25",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "AMD ECS South Korea Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p16zt5wuonuf",
+   "date": "2026-08-25",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Email Campaign",
+   "title": "AMD ECS South Korea Campaign",
+   "type": "Email",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pjht9fa6i0y",
+   "date": "2026-08-25",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Events",
+   "title": "AMD ECS South Korea",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qo1bh9erzq",
+   "date": "2026-08-27",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Achieving 100G Ethernet Performance with iWave’s FPGA-Based UDP/IP Stack",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking",
+    "IP Cores"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1108ob6pagq",
+   "date": "2026-08-28",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Bangalore Space Expo 1 Month to go Social Post",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1rfdycdkxfi",
+   "date": "2026-08-31",
+   "endDate": "",
+   "month": "2026-08",
+   "channel": "Social Media",
+   "title": "Agilex 9 related Article post",
+   "type": "Article",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p108zlw1nvdq",
+   "date": "2026-09-01",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "1 Week to go Space Expo",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1hyj0xvpyg0",
+   "date": "2026-09-02",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Semicon Taiwan post",
+   "type": "Event",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p18b4pd4f88i",
+   "date": "2026-09-03",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Fusion of Vector Packet Processing (VPP) and iW-Fibre SmartNIC for Deterministic Networking",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1spzrqns25c",
+   "date": "2026-09-04",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "This Week Short Video Posting in Linked in also",
+   "type": "Video",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1v167409lc4",
+   "date": "2026-09-07",
+   "endDate": "2026-09-09",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Bangalore Space Expo Post",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "plv8ws3ijsg",
+   "date": "2026-09-07",
+   "endDate": "2026-09-09",
+   "month": "2026-09",
+   "channel": "Events",
+   "title": "Bangalore Space Expo",
+   "type": "Event",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pxdvtv055yv",
+   "date": "2026-09-11",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Unified BareMetal Application for iWave’s Versal AI Edge/Prime Platform",
+   "type": "Post",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cer5l1wk2",
+   "date": "2026-09-14",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "400G Line Rate Security: Hardware Accelerated Protection with iW-Fibre Accelerator",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1lbhj21uvqd",
+   "date": "2026-09-16",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "FPGA Horizon Post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pr8z1abzdwv",
+   "date": "2026-09-18",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Smart Large Area Display (SLAD) for Next-Generation Avionics",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace",
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2fdecgjaecf",
+   "date": "2026-09-21",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "AI Edge Symposium 2026 Anousment Post",
+   "type": "Event",
+   "topics": [],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1l47ojvsuzo",
+   "date": "2026-09-23",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "AMD ECS Germany Post",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p28bqb0hzora",
+   "date": "2026-09-25",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "FPGA Horizon-Live Demo unveiling",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1v6x06k4ce4",
+   "date": "2026-09-28",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "Precision timing. Synchronized RF performance.",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p12u3op21hnc",
+   "date": "2026-09-29",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "AI Edge Symposium Event images post",
+   "type": "Event",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pnox3pw9ao5",
+   "date": "2026-09-30",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Email Campaign",
+   "title": "RFSoC SoM + 3U VPX (highlighting the compatibility and combined solution)",
+   "type": "Email",
+   "topics": [
+    "RFSoC & SDR",
+    "Defense & Aerospace"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p6bc37j972j",
+   "date": "2026-10-01",
+   "endDate": "",
+   "month": "2026-09",
+   "channel": "Social Media",
+   "title": "This Week Short Video Posting in Linked in also",
+   "type": "Video",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1q9ecxe2ewn",
+   "date": "2026-10-01",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "🚀 AMD Embedded Computing Summit (ECS) 2026 starts today!",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pr608c26m6t",
+   "date": "2026-10-01",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Events",
+   "title": "AMD ECS Germany",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pbj17fvvdpy",
+   "date": "2026-10-05",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "🚀 Meet iWave at FPGA Horizons 2026!",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pfsx5b4l2hd",
+   "date": "2026-10-06",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "We’re Live at FPGA Horizons 2026!",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2e5k3c9dq3g",
+   "date": "2026-10-06",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Long Videos",
+   "title": "iWave MediaTek Genio 1200 | Real-Time Edge AI with Ailia AI on Android 15",
+   "type": "Video",
+   "topics": [
+    "MediaTek"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pd6sgnw4yk8",
+   "date": "2026-10-07",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Events",
+   "title": "FPGA Horizon",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ukna317b9g",
+   "date": "2026-10-08",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Email Campaign",
+   "title": "3U VPX Solutions",
+   "type": "Email",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fmsvwuwgx9",
+   "date": "2026-10-09",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "🚀 iWave at AMD Embedded Computing Summit 2026 | Paris",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yf8svze6vt",
+   "date": "2026-10-09",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Events",
+   "title": "AMD ECS Paris",
+   "type": "Event",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p11ehuj2z6x5",
+   "date": "2026-10-10",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "Enabling Ultra Low Latency Video Streaming for Remote Surgery",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1plds561b5k",
+   "date": "2026-10-13",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "🚀 Accelerate RFSoC Development with iWave Bare-Metal Software Support -Artilce",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1l9qs9e41vm",
+   "date": "2026-10-13",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Long Videos",
+   "title": "iWave 40G Aurora Capture Card Enabling High-Speed, Multi-Lane, Low-Latency FPGA Data Acquisition",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1p8iny32fti",
+   "date": "2026-10-15",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "Power Your Next-Generation SDR with iWave Solutions",
+   "type": "Post",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p17cr31x8d0s",
+   "date": "2026-10-16",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "Arria®10 SoM & Custom Carrier Card for Digital Recording and AV Integration",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2cldxvbz31r",
+   "date": "2026-10-19",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "NIC for Security",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "ppul9u2nd29",
+   "date": "2026-10-19",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Long Videos",
+   "title": "Next-Gen Avionics: FPGA Frame Grabbers & GPU-Powered Edge AI for Real-Time Video Processing",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace",
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2di0fi0serh",
+   "date": "2026-10-21",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "SOSA Aligned 3UVPX: Powering Next Generation Defense & Aerospace Systems",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pcfoy5ey7lq",
+   "date": "2026-10-21",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Long Videos",
+   "title": "iWave and DYNANIC – High-Performance Suricata Acceleration",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1kyfxgan5yl",
+   "date": "2026-10-22",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Email Campaign",
+   "title": "MPSoC, Virtex & Kintex: Plan campaigns for each product series",
+   "type": "Email",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p40xctn9kgx",
+   "date": "2026-10-23",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "Powering Smarter Last-Mile EV Deliveries with Rugged Telematics 🚚⚡",
+   "type": "Post",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22khk68v2m2",
+   "date": "2026-10-26",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "From Silicon to the Skies: iWave Global’s ARINC 818 IP Core Takes Flight in LCA Mk 1A Mission Computer",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p90pmkiapqw",
+   "date": "2026-10-28",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Email Campaign",
+   "title": "oHFM Boards",
+   "type": "Email",
+   "topics": [],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p19q11nzaz1q",
+   "date": "2026-10-29",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Email Campaign",
+   "title": "Unlocking the Potential of Versal ACAP with iWave iG-G57D Versal ™AI Edge- Article",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1ozso7vnhl7",
+   "date": "2026-10-30",
+   "endDate": "",
+   "month": "2026-10",
+   "channel": "Social Media",
+   "title": "A;tera innovatorsday",
+   "type": "Event",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2ahxk2ado9c",
+   "date": "2026-11-02",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Built for Demanding Defense & Aerospace Applications Article based",
+   "type": "Article",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p10p9a62x05l",
+   "date": "2026-11-02",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "Agilex® 9 Direct RF FPGA SoM | AI-Based Waveform Classification Demo",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "psdaoerxq0d",
+   "date": "2026-11-04",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "High-Performance RF Processing for Next-Generation Quantum Systems Case Study",
+   "type": "Case Study",
+   "topics": [
+    "RFSoC & SDR",
+    "Quantum & HPC"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p167tsk1pe1s",
+   "date": "2026-11-05",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "iWave Versal™ AI Edge Gen2 System on Module | Product Overview",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2g4rqu67uqb",
+   "date": "2026-11-06",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Precision Video Acquisition for Advanced Imaging Applications Article",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p13usfhx5cyx",
+   "date": "2026-11-07",
+   "endDate": "2026-11-08",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Paid Campaign (Versal gen2)",
+   "type": "Paid Campaign",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pusssgx03jj",
+   "date": "2026-11-09",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Paid Campaign (Versal gen2)",
+   "type": "Paid Campaign",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fvy2d2rqor",
+   "date": "2026-11-10",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "High-Performance RFSoC DFE Technology for Advanced Radio Systems Article",
+   "type": "Article",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2bhkyh3rnlw",
+   "date": "2026-11-10",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Short Videos",
+   "title": "Military Grade XQ RFSoC | ZU49DR SoM by iWave",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Zynq MPSoC",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pdr8awyt39q",
+   "date": "2026-11-11",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Enabling Reliable, Low-Latency Video Transmission with ARINC 818",
+   "type": "Video",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p23vmniaecb1",
+   "date": "2026-11-13",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Bringing High-Performance AI to FPGA-Based Computing Platforms (Arinc related post)",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pf6ezvr89o9",
+   "date": "2026-11-17",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "NXP Event",
+   "type": "Event",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1qge8nj8dhc",
+   "date": "2026-11-17",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Events",
+   "title": "Altera Innovatords day",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pdgcmttxr69",
+   "date": "2026-11-18",
+   "endDate": "2026-11-19",
+   "month": "2026-11",
+   "channel": "Events",
+   "title": "NXP Event",
+   "type": "Event",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1yozilmj631",
+   "date": "2026-11-19",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Altera event post",
+   "type": "Event",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "prvb0ypfs48",
+   "date": "2026-11-20",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Explore FPGA Innovation & Embedded Computing in Bangalore",
+   "type": "Post",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1g5h4c3g9yy",
+   "date": "2026-11-23",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Ultra-Low-Latency FPGA Acceleration for Intelligent Trading Article",
+   "type": "Article",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p10yo88k3v4l",
+   "date": "2026-11-23",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "iG-G61M® | NXP i.MX 95 Size-L OSM System on Module | iWave",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1m033u8v0kh",
+   "date": "2026-11-25",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Real-Time AI-Powered Waveform Analysis with Agilex 9 Direct RF Video",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p243zaxvt864",
+   "date": "2026-11-25",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "iWave G43-AFibre-400G PCIe Accelerator BMC Demo: Board Management, Telemetry & FPGA Configuration",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex",
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1fijszsv6n6",
+   "date": "2026-11-26",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "Powering Advanced RF Applications with iWave Versal RF System on Modules",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p22te5hjnfam",
+   "date": "2026-11-27",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Real-Time Signal Generation, Processing & Radar Detection Artilce",
+   "type": "Article",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p2fn5fh97ldr",
+   "date": "2026-11-27",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "Wave iG-G42M-ML® | MIL-Grade RFSoC System-on-Module for Defense & Aerospace",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "pn4svazuy6u",
+   "date": "2026-11-30",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Social Media",
+   "title": "Powering Next-Generation Radar & Electronic Warfare Systems",
+   "type": "Post",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  },
+  {
+   "id": "p1epcqap8n43",
+   "date": "2026-11-30",
+   "endDate": "",
+   "month": "2026-11",
+   "channel": "Long Videos",
+   "title": "iG-G86M: High-Speed Signal Processing on Versal™ Premium Gen2",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "",
+   "notes": ""
+  }
+ ]
+}
