@@ -29,7 +29,10 @@
       <button id="syncPill" class="sync-pill" type="button" title="Data status">
         <span class="sync-dot"></span><span id="syncText">Loading…</span>
       </button>
-      <button class="btn btn-primary" id="btnNew" type="button"><span aria-hidden="true">＋</span> New post</button>
+      <div class="split">
+        <button class="btn btn-primary" id="btnNew" type="button"><span aria-hidden="true">＋</span> New post</button>
+        <button class="btn btn-primary" id="btnBulk" type="button" title="Add several posts at once">＋ Multiple</button>
+      </div>
       <button class="btn" id="btnExport" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" /></svg> Export Excel</button>
       <div class="menu-wrap">
         <button class="btn btn-icon" id="btnMenu" type="button" aria-haspopup="true" aria-expanded="false" title="More">
@@ -229,10 +232,49 @@
           <button type="button" class="btn btn-danger-ghost" id="btnDelete">Delete</button>
           <button type="button" class="btn btn-ghost" id="btnDuplicate">Duplicate</button>
           <button type="button" class="btn btn-ghost" id="btnShare" title="Copy a link that opens this post">Copy share link</button>
+          <button type="button" class="btn btn-ghost" id="btnSwitchBulk" title="Enter several posts in one go">＋ Add multiple posts</button>
         </div>
         <div class="right">
           <button type="button" class="btn" data-close>Cancel</button>
           <button type="submit" class="btn btn-primary" id="btnSave">Save</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- BULK ADD -->
+  <dialog id="bulkDialog" class="dialog dialog-wide">
+    <form method="dialog" id="bulkForm">
+      <header class="dialog-head">
+        <h3>Add multiple posts</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body">
+        <p class="muted bulk-tip">One row per post. Press <b>Enter</b> in a title to go to the next row. <b>Tip:</b> copy rows from Excel (Date · Channel · Title · Status · Link, any order) or a list of titles, and paste into a Title box. Each line becomes a row.</p>
+        <div class="bulk-defaults">
+          <span class="field-label">Set for all rows</span>
+          <input type="date" id="bulkDefDate" aria-label="Date for all rows">
+          <select id="bulkDefChannel" aria-label="Channel for all rows"></select>
+          <select id="bulkDefStatus" aria-label="Status for all rows"></select>
+          <button type="button" class="btn btn-sm" id="btnBulkApply">Apply</button>
+        </div>
+        <div class="bulk-wrap">
+          <table class="bulk-table" id="bulkTable">
+            <thead><tr><th>#</th><th>Date</th><th>Channel</th><th>Title / content</th><th>Status</th><th>Post link</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="bulk-more">
+          <button type="button" class="btn btn-sm" id="btnBulkAdd1">＋ Add row</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="btnBulkAdd5">＋ Add 5 rows</button>
+        </div>
+        <p class="muted" id="bulkHint" hidden>GitHub isn't connected on this computer, so these posts will be saved in this browser only.</p>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left muted" id="bulkInfo"></div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btnBulkSave">Save</button>
         </div>
       </footer>
     </form>

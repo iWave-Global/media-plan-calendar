@@ -39,7 +39,7 @@ Edits are saved in your browser right away. To publish them to the team:
    - *Repository access*: **Only select repositories** → this repo
    - *Permissions → Repository → Contents*: **Read and write**
 2. On the website, open **⋯ → GitHub sync settings**. Owner and repo are filled in automatically on GitHub Pages. Paste the token, click **Test connection**, then **Save**.
-3. The status pill at the top now shows *"N unsaved changes · Save to GitHub"*. Click it to commit your changes to `data/posts.json`.
+3. From now on, every **Save** goes straight to GitHub (`data/posts.json`). The top pill shows *Saving to GitHub…* and then *Synced with GitHub*. If a save fails (no internet, for example), the change is kept in the browser and you can retry from the pill.
    GitHub Pages republishes in about a minute. Edits by two people are merged post-by-post.
 
 Add **your name** in the same dialog so it shows in the change history. If you leave it empty, your GitHub name is used.
@@ -52,6 +52,7 @@ People without a token can still view, filter and export everything.
 | Task | How |
 |---|---|
 | Add a post | **＋ New post**, or click any day in the Calendar (shortcut: `n`) |
+| Add many posts at once | **＋ Multiple**: one row per post, or paste rows copied from Excel (Date · Channel · Title · Status · Link) |
 | Add the live post URL | *All posts* → **+ Add link** (also marks the post Published), or open the post and paste it into *Post link* |
 | Move a post | Drag it to another day (in Planner view you can also drag it to another channel) |
 | Multi-day event | Set an *End date* |

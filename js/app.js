@@ -70,6 +70,7 @@
   function saveLocal() {
     const ok = lsSet(LS_STATE, { posts: state.posts, activity: state.activity, changed: [...state.changed], deleted: [...state.deleted], baseUpdatedAt: state.baseUpdatedAt, savedAt: new Date().toISOString() });
     if (!ok) toast('Could not save in this browser (storage full or blocked). Download a backup.');
+    if (dirtyCount() && hasGithub() && !state.saving) scheduleSync();
   }
   const hasGithub = () => !!(state.settings.owner && state.settings.repo && state.settings.token);
   const dirtyCount = () => state.changed.size + state.deleted.size;
@@ -113,20 +114,21 @@
     return out;
   }
   const whoAmI = () => state.settings.userName || state.settings.ghLogin || 'Someone';
-  function buildActivity(remotePosts) {
+  function buildActivity(remotePosts, local) {
+    local = local || { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] };
     const rmap = new Map(remotePosts.map(p => [p.id, p]));
-    const lmap = new Map(state.posts.map(p => [p.id, p]));
+    const lmap = new Map(local.posts.map(p => [p.id, p]));
     const at = new Date().toISOString(), by = whoAmI(), stamp = Date.now().toString(36);
     const base = p => ({ postId: p.id, title: p.title, date: p.date || '', channel: p.channel });
     const entries = [];
-    for (const id of state.changed) {
+    for (const id of local.changed) {
       const after = lmap.get(id); if (!after) continue;
       const before = rmap.get(id);
       const wasDeleted = !before && state.activity.some(a => (a.action === 'deleted' && a.postId === id) || (a.action === 'bulk' && (a.snapshots || []).some(sn => sn.id === id)));
       if (!before) entries.push(Object.assign({ action: wasDeleted ? 'restored' : 'added', changes: [] }, base(after)));
       else { const ch = diffPost(before, after); if (ch.length) entries.push(Object.assign({ action: 'edited', changes: ch }, base(after))); }
     }
-    for (const id of state.deleted) { const before = rmap.get(id); if (before) entries.push(Object.assign({ action: 'deleted', snapshot: before }, base(before))); }
+    for (const id of local.deleted) { const before = rmap.get(id); if (before) entries.push(Object.assign({ action: 'deleted', snapshot: before }, base(before))); }
     entries.forEach((e, i) => { e.id = `a${stamp}${i}`; e.at = at; e.by = by; });
     if (entries.length > 25) {
       const c = a => entries.filter(e => e.action === a).length;
@@ -307,20 +309,35 @@
     if (!raw.ok) throw new Error(`GitHub ${raw.status} while reading file`);
     return { sha: info.sha, doc: JSON.parse(await raw.text()) };
   }
-  async function saveToGithub() {
-    if (!hasGithub()) { openGithub(); return; }
-    if (!dirtyCount()) { toast('Nothing to save – everything is up to date.'); return; }
+  let syncTimer = null;
+  function scheduleSync() {
+    if (!hasGithub() || !dirtyCount()) return;
+    clearTimeout(syncTimer);
+    if (state.saving) { state.resync = true; return; }
     setSync('saving');
+    syncTimer = setTimeout(() => { syncTimer = null; saveToGithub({ auto: true }); }, 900);
+  }
+  async function saveToGithub(opts = {}) {
+    if (!hasGithub()) { openGithub(); return; }
+    if (!dirtyCount()) { if (!opts.auto) toast('Nothing to save – everything is up to date.'); setSync(); return; }
+    if (state.saving) { state.resync = true; return; }
+    clearTimeout(syncTimer); syncTimer = null;
     state.saving = true;
+    setSync('saving');
     if (!state.settings.userName && !state.settings.ghLogin) { state.settings.ghLogin = await fetchGhUser(state.settings.token); saveSettings(); }
+    // snapshot what this save covers, so edits made while it is in flight are kept for the next save
+    const snapChanged = new Map([...state.changed].map(id => { const p = getPost(id); return [id, p ? p.updatedAt || '' : null]; }));
+    const snapDeleted = new Set(state.deleted);
+    const snapPosts = state.posts.slice();
     try {
       let attempt = 0;
       for (;;) {
         const { sha, doc: remote } = await ghGetFile();
-        const merged = applyChanges(remote.posts || [], { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] });
-        const newEntries = buildActivity(remote.posts || []);
+        const local = { posts: snapPosts, changed: [...snapChanged.keys()], deleted: [...snapDeleted] };
+        const merged = applyChanges(remote.posts || [], local);
+        const newEntries = buildActivity(remote.posts || [], local);
         const doc = buildDoc(merged, newEntries.concat(Array.isArray(remote.activity) ? remote.activity : []));
-        const n = dirtyCount();
+        const n = snapChanged.size + snapDeleted.size;
         const msg = newEntries.length === 1 && newEntries[0].title
           ? `${whoAmI()} ${newEntries[0].action} “${trunc(newEntries[0].title, 60)}”`
           : `${whoAmI()}: update media plan (${plural(n, 'change')})`;
@@ -328,23 +345,28 @@
           method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders(false)),
           body: JSON.stringify({ message: msg, content: b64encode(JSON.stringify(doc, null, 1)), sha: sha || undefined, branch: state.settings.branch || 'main' })
         });
-        if ((res.status === 409 || res.status === 422) && attempt++ < 2) continue;
+        if ((res.status === 409 || res.status === 422) && attempt++ < 3) continue;
         if (!res.ok) throw new Error(`GitHub ${res.status}: ${(await res.json().catch(() => ({}))).message || res.statusText}`);
-        state.posts = doc.posts; state.activity = doc.activity; state.changed.clear(); state.deleted.clear(); state.baseUpdatedAt = doc.updatedAt;
+        // clear only what was saved and not edited again meanwhile
+        for (const [id, at] of snapChanged) { const p = getPost(id); if (!p || (p.updatedAt || '') === at) state.changed.delete(id); }
+        for (const id of snapDeleted) if (!getPost(id)) state.deleted.delete(id);
+        state.posts = applyChanges(doc.posts, { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] });
+        state.activity = doc.activity; state.baseUpdatedAt = doc.updatedAt;
         markSeen();
         saveLocal(); renderAll();
-        toast(`Saved ${plural(n, 'change')} to GitHub. The public site refreshes in about a minute.`);
+        toast(opts.auto ? `✓ Saved to GitHub (${plural(n, 'change')}) – visible to the team in about a minute` : `Saved ${plural(n, 'change')} to GitHub. The public site refreshes in about a minute.`);
         break;
       }
     } catch (err) {
       console.error(err);
-      setSync('error', err.message);
-      toast(`Save failed: ${err.message}`);
       state.saving = false;
+      setSync('error', err.message);
+      toast(`Could not save to GitHub: ${err.message}. Your changes are kept in this browser – click the button at the top to retry.`);
       return;
     }
     state.saving = false;
     setSync();
+    if (state.resync || dirtyCount()) { state.resync = false; scheduleSync(); }
   }
 
   // ------------------------------------------------------------ load
@@ -483,6 +505,7 @@
     const pill = $('#syncPill');
     pill.classList.remove('ok', 'dirty', 'error');
     const n = dirtyCount();
+    if (!mode && n && hasGithub() && (state.saving || syncTimer)) mode = 'saving';
     if (mode === 'loading') { $('#syncText').textContent = 'Loading…'; return; }
     if (mode === 'saving') { $('#syncText').textContent = 'Saving to GitHub…'; pill.classList.add('dirty'); return; }
     if (mode === 'error') { pill.classList.add('error'); $('#syncText').textContent = 'Save failed – retry'; pill.title = msg || ''; return; }
@@ -805,7 +828,8 @@
     form.link.value = editing.link || '';
     form.notes.value = editing.notes || '';
     renderStatusSeg(); renderTopicChips(); updateLinkHint();
-    $('#btnDelete').hidden = isNew; $('#btnDuplicate').hidden = isNew; $('#btnShare').hidden = isNew;
+    $('#btnDelete').hidden = isNew; $('#btnDuplicate').hidden = isNew; $('#btnShare').hidden = isNew; $('#btnSwitchBulk').hidden = !isNew;
+    $('#btnSave').textContent = hasGithub() ? 'Save' : 'Save (this browser)';
     $('#postDialog').showModal();
     setTimeout(() => (isNew ? form.title : form.link).focus(), 30);
     if (!isNew && location.hash !== `#post=${p.id}`) history.replaceState(null, '', `#post=${p.id}`);
@@ -850,7 +874,7 @@
     if (!p.topics || !p.topics.length) p.topics = M.inferTopics(title);
     upsert(p);
     closeEditor();
-    toast(wasNew ? `Added “${title.slice(0, 40)}${title.length > 40 ? '…' : ''}”` : 'Saved');
+    toast((wasNew ? `Added “${title.slice(0, 40)}${title.length > 40 ? '…' : ''}”` : 'Saved') + (hasGithub() ? ' – saving to GitHub…' : ' in this browser – connect GitHub to share'));
   });
   $('#postForm').addEventListener('click', e => {
     const t = e.target.closest('button');
@@ -872,6 +896,127 @@
     openEditor(null, { date: src.date, endDate: src.endDate, channel: src.channel, title: src.title, type: src.type, topics: src.topics, notes: src.notes, status: 'planned', link: '' });
   });
   $('#btnShare').addEventListener('click', () => copyText(`${location.origin}${location.pathname}#post=${editing.id}`, 'Share link copied'));
+
+
+  // ------------------------------------------------------------ bulk add (several posts at once)
+  function parseLooseDate(v) {
+    v = String(v || '').trim(); if (!v) return '';
+    let m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return M.ymd(+m[1], +m[2], +m[3]);
+    m = v.match(/^(\d{1,2})[\/\-. ](\d{1,2})[\/\-. ](\d{2,4})$/); if (m) { let y = +m[3]; if (y < 100) y += 2000; return M.ymd(y, +m[2], +m[1]); } // dd-mm-yyyy
+    m = v.match(/^(\d{1,2})[\s\-]([A-Za-z]{3,})[\s\-,]*(\d{2,4})$/);
+    if (m) { const mi = M.MONTHS_SHORT.findIndex(x => x.toLowerCase() === m[2].slice(0, 3).toLowerCase()); if (mi >= 0) { let y = +m[3]; if (y < 100) y += 2000; return M.ymd(y, mi + 1, +m[1]); } }
+    return '';
+  }
+  function bulkRowHtml(r = {}) {
+    return `<tr>
+      <td class="rn"></td>
+      <td><input type="date" data-f="date" value="${esc(r.date || '')}" aria-label="Date"></td>
+      <td><select data-f="channel" aria-label="Channel">${state.channels.map(c => `<option${c === r.channel ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></td>
+      <td><input type="text" data-f="title" value="${esc(r.title || '')}" placeholder="Post title / content" aria-label="Title"></td>
+      <td><select data-f="status" aria-label="Status">${M.STATUSES.map(st => `<option value="${st.id}"${st.id === (r.status || 'planned') ? ' selected' : ''}>${st.label}</option>`).join('')}</select></td>
+      <td><input type="url" data-f="link" value="${esc(r.link || '')}" placeholder="https://… (optional)" aria-label="Post link"></td>
+      <td><button type="button" class="btn btn-icon btn-ghost" data-bulk-del title="Remove row" aria-label="Remove row">✕</button></td>
+    </tr>`;
+  }
+  function bulkRows() { return $$('#bulkTable tbody tr'); }
+  function bulkRead(tr) { const o = {}; tr.querySelectorAll('[data-f]').forEach(el => { o[el.dataset.f] = el.value.trim(); }); return o; }
+  function bulkAddRows(n, data) {
+    const tb = $('#bulkTable tbody');
+    const rows = bulkRows(); const last = rows.length ? bulkRead(rows[rows.length - 1]) : null;
+    for (let i = 0; i < n; i++) {
+      const d = (data && data[i]) || { date: last ? last.date : (state.ui.view === 'calendar' && state.ui.calMonth !== THIS_MONTH ? `${state.ui.calMonth}-01` : TODAY), channel: last ? last.channel : state.channels[0], status: last ? last.status : 'planned' };
+      tb.insertAdjacentHTML('beforeend', bulkRowHtml(d));
+    }
+    bulkUpdate();
+  }
+  function bulkUpdate() {
+    const rows = bulkRows();
+    rows.forEach((tr, i) => { tr.querySelector('.rn').textContent = i + 1; });
+    const ready = rows.filter(tr => bulkRead(tr).title).length;
+    $('#bulkInfo').textContent = ready ? `${plural(ready, 'post')} ready to save` : 'Fill in at least one title';
+    $('#btnBulkSave').disabled = !ready;
+    $('#btnBulkSave').textContent = ready ? `Save ${plural(ready, 'post')}` : 'Save';
+  }
+  function openBulk(prefill) {
+    $('#bulkTable tbody').innerHTML = '';
+    $('#bulkDefChannel').innerHTML = `<option value="">—</option>` + state.channels.map(c => `<option>${esc(c)}</option>`).join('');
+    $('#bulkDefStatus').innerHTML = `<option value="">—</option>` + M.STATUSES.map(st => `<option value="${st.id}">${st.label}</option>`).join('');
+    $('#bulkDefDate').value = '';
+    bulkAddRows(prefill && prefill.length ? prefill.length : 5, prefill);
+    $('#bulkHint').hidden = hasGithub();
+    $('#bulkDialog').showModal();
+    setTimeout(() => { const t = bulkRows()[0]; if (t) t.querySelector('[data-f=title]').focus(); }, 30);
+  }
+  $('#bulkTable').addEventListener('input', bulkUpdate);
+  $('#bulkTable').addEventListener('click', e => {
+    if (e.target.closest('[data-bulk-del]')) { const tr = e.target.closest('tr'); tr.remove(); if (!bulkRows().length) bulkAddRows(1); bulkUpdate(); }
+  });
+  $('#bulkTable').addEventListener('keydown', e => {
+    // Enter in the last row's title/link adds a new row
+    if (e.key === 'Enter' && e.target.matches('input[type=text], input[type=url]')) {
+      e.preventDefault();
+      const tr = e.target.closest('tr'); const rows = bulkRows();
+      if (tr === rows[rows.length - 1]) bulkAddRows(1);
+      const next = tr.nextElementSibling; if (next) next.querySelector('[data-f=title]').focus();
+    }
+  });
+  // paste several lines (e.g. copied from Excel): one post per line; tab-separated columns Date · Channel · Title · Status · Link
+  $('#bulkTable').addEventListener('paste', e => {
+    const text = (e.clipboardData || window.clipboardData).getData('text');
+    if (!text || !/[\r\n\t]/.test(text.trim())) return;
+    e.preventDefault();
+    const lines = text.replace(/\r/g, '').split('\n').filter(l => l.trim());
+    const startTr = e.target.closest('tr');
+    let rows = bulkRows(); let idx = rows.indexOf(startTr);
+    lines.forEach(line => {
+      const cols = line.split('\t').map(c => c.trim());
+      const r = {};
+      if (cols.length === 1) r.title = cols[0];
+      else {
+        cols.forEach(c => {
+          if (!c) return;
+          const d = parseLooseDate(c);
+          if (d && !r.date) { r.date = d; return; }
+          if (isUrl(c) && !r.link) { r.link = c; return; }
+          const ch = M.normalizeChannel(c); if (ch && !r.channel && c.length < 25) { r.channel = ch; return; }
+          const st = M.STATUSES.find(x => x.label.toLowerCase() === c.toLowerCase() || x.id === c.toLowerCase()); if (st && !r.status) { r.status = st.id; return; }
+          r.title = r.title ? `${r.title} ${c}` : c;
+        });
+      }
+      rows = bulkRows();
+      if (idx >= rows.length) bulkAddRows(1);
+      const tr = bulkRows()[idx];
+      Object.entries(r).forEach(([k, v]) => { const el = tr.querySelector(`[data-f="${k}"]`); if (el) el.value = v; });
+      idx++;
+    });
+    bulkUpdate();
+    toast(`Pasted ${plural(lines.length, 'row')}`);
+  });
+  $('#btnBulkAdd1').addEventListener('click', () => bulkAddRows(1));
+  $('#btnBulkAdd5').addEventListener('click', () => bulkAddRows(5));
+  $('#btnBulkApply').addEventListener('click', () => {
+    const d = $('#bulkDefDate').value, c = $('#bulkDefChannel').value, st = $('#bulkDefStatus').value;
+    bulkRows().forEach(tr => {
+      if (d) tr.querySelector('[data-f=date]').value = d;
+      if (c) tr.querySelector('[data-f=channel]').value = c;
+      if (st) tr.querySelector('[data-f=status]').value = st;
+    });
+    bulkUpdate(); toast('Applied to all rows');
+  });
+  $('#bulkForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const rows = bulkRows().map(bulkRead).filter(r => r.title);
+    const bad = rows.find(r => r.link && !isUrl(r.link));
+    if (bad) { toast(`Link for “${trunc(bad.title, 30)}” must start with https://`); return; }
+    if (!rows.length) return;
+    rows.forEach(r => {
+      const title = M.cleanTitle(r.title);
+      upsert({ id: M.newId(), date: r.date || '', endDate: '', channel: r.channel || state.channels[0], title, type: M.inferType(title, r.channel), topics: M.inferTopics(title), status: r.status || 'planned', link: r.link || '', notes: '', month: r.date ? M.monthKey(r.date) : state.ui.calMonth }, { silent: true });
+    });
+    saveLocal(); renderAll();
+    $('#bulkDialog').close();
+    toast(`Added ${plural(rows.length, 'post')}` + (hasGithub() ? ' – saving to GitHub…' : ''));
+  });
 
   // ------------------------------------------------------------ export
   function openExport() {
@@ -1106,6 +1251,11 @@
   $('#fLink').addEventListener('change', e => setFilters({ link: e.target.value }));
   $('#btnClear').addEventListener('click', () => { state.ui.filters = defaultFilters(); saveUi(); renderAll(); });
 
+  $('#btnBulk').addEventListener('click', () => openBulk());
+  $('#btnSwitchBulk').addEventListener('click', () => {
+    const f = $('#postForm'); const pre = f.title.value.trim() ? [{ title: f.title.value.trim(), date: f.date.value, channel: f.channel.value, status: editing && editing.status, link: f.link.value.trim() }] : null;
+    closeEditor(); openBulk(pre ? pre.concat([{ date: pre[0].date, channel: pre[0].channel, status: pre[0].status }]) : null);
+  });
   $('#btnNew').addEventListener('click', () => openEditor(null, { date: state.ui.view === 'calendar' && state.ui.calMonth !== THIS_MONTH ? `${state.ui.calMonth}-01` : TODAY }));
   $('#btnExport').addEventListener('click', openExport);
   $('#syncPill').addEventListener('click', () => (dirtyCount() && hasGithub() ? saveToGithub() : openGithub()));
