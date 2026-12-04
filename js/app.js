@@ -488,7 +488,7 @@
     if (mode === 'error') { pill.classList.add('error'); $('#syncText').textContent = 'Save failed – retry'; pill.title = msg || ''; return; }
     if (n) {
       pill.classList.add('dirty');
-      $('#syncText').textContent = hasGithub() ? `${plural(n, 'unsaved change')} · Save to GitHub` : `${plural(n, 'change')} saved in this browser`;
+      $('#syncText').textContent = hasGithub() ? `${plural(n, 'unsaved change')} · Save to GitHub` : `${plural(n, 'change')} not shared · Connect GitHub`;
       pill.title = hasGithub() ? 'Click to commit your changes to the repository' : 'Set up GitHub sync to share changes with your team';
     } else {
       pill.classList.add('ok');
@@ -504,7 +504,7 @@
       b.innerHTML = `<span>${esc(state.loadError)}</span><button class="btn btn-sm" data-action="import-excel">Import Excel…</button>`;
     } else if (dirtyCount() && !hasGithub()) {
       b.className = 'banner'; b.hidden = false;
-      b.innerHTML = `<span>Your edits are saved in this browser only. To share them with the team, connect GitHub sync (or download a backup).</span><button class="btn btn-sm" data-action="github">Set up GitHub sync</button><button class="btn btn-sm btn-ghost" data-action="export-json">Download backup</button>`;
+      b.innerHTML = `<span><b>Not saved to GitHub yet.</b> Your edits are only in this browser, so the team can't see them. Connect GitHub once (paste a token) and click “Save to GitHub”.</span><button class="btn btn-sm btn-primary" data-action="github">Connect GitHub</button><button class="btn btn-sm btn-ghost" data-action="export-json">Download backup</button>`;
     } else b.hidden = true;
   }
 
