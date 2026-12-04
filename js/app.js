@@ -7,6 +7,9 @@
   const LS_STATE = 'mpc.v1.state';
   const LS_SETTINGS = 'mpc.v1.settings';
   const LS_UI = 'mpc.v1.ui';
+  const LS_SEEN = 'mpc.v1.seen';
+  const ACTIVITY_MAX = 300;
+  const POLL_MS = 60000;
 
   // ------------------------------------------------------------ helpers
   const $ = (s, r = document) => r.querySelector(s);
@@ -22,6 +25,7 @@
   const ICON_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>';
   const ICON_COPY = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
   const ICON_EDIT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>';
+  const BELL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>';
   const STATUS_ICON = { published: '✓', pending: '!', planned: '' };
 
   function addMonths(key, n) { let [y, m] = key.split('-').map(Number); m += n; while (m > 12) { m -= 12; y++; } while (m < 1) { m += 12; y--; } return `${y}-${M.pad(m)}`; }
@@ -46,10 +50,12 @@
     deleted: new Set(),
     baseUpdatedAt: '',
     loadError: '',
-    settings: Object.assign({ owner: '', repo: '', branch: 'main', path: 'data/posts.json', token: '', formNo: 'Form No: iG-QMSFR-MK-01-R1.0-MP', theme: '' }, lsGet(LS_SETTINGS, {})),
+    settings: Object.assign({ owner: '', repo: '', branch: 'main', path: 'data/posts.json', token: '', formNo: 'Form No: iG-QMSFR-MK-01-R1.0-MP', theme: '', userName: '', ghLogin: '', desktopNotify: false }, lsGet(LS_SETTINGS, {})),
     ui: Object.assign({ view: 'dashboard', layout: 'month', sort: { key: 'date', dir: 'desc' }, filters: defaultFilters() }, lsGet(LS_UI, {}), { calMonth: THIS_MONTH }),
     expanded: new Set(),
-    charts: {}
+    charts: {},
+    activity: [],
+    saving: false
   };
   state.ui.filters = Object.assign(defaultFilters(), state.ui.filters || {});
   // auto-detect repo when hosted on GitHub Pages
@@ -62,7 +68,7 @@
   const saveUi = () => lsSet(LS_UI, { view: state.ui.view, layout: state.ui.layout, sort: state.ui.sort, filters: state.ui.filters });
   const saveSettings = () => lsSet(LS_SETTINGS, state.settings);
   function saveLocal() {
-    const ok = lsSet(LS_STATE, { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted], baseUpdatedAt: state.baseUpdatedAt, savedAt: new Date().toISOString() });
+    const ok = lsSet(LS_STATE, { posts: state.posts, activity: state.activity, changed: [...state.changed], deleted: [...state.deleted], baseUpdatedAt: state.baseUpdatedAt, savedAt: new Date().toISOString() });
     if (!ok) toast('Could not save in this browser (storage full or blocked). Download a backup.');
   }
   const hasGithub = () => !!(state.settings.owner && state.settings.repo && state.settings.token);
@@ -79,9 +85,202 @@
     return list.slice().sort((a, b) => (a.date || monthOf(a) + '-99').localeCompare(b.date || monthOf(b) + '-99') ||
       state.channels.indexOf(a.channel) - state.channels.indexOf(b.channel) || a.title.localeCompare(b.title));
   }
-  function buildDoc(posts) {
+  function buildDoc(posts, activity) {
     const sorted = sortPosts(posts);
-    return { version: 1, updatedAt: new Date().toISOString(), channels: state.channels, months: [...new Set(sorted.map(monthOf))].sort(), posts: sorted };
+    return { version: 1, updatedAt: new Date().toISOString(), channels: state.channels, months: [...new Set(sorted.map(monthOf))].sort(), posts: sorted, activity: (activity || state.activity).slice(0, ACTIVITY_MAX) };
+  }
+
+  // ------------------------------------------------------------ change history (activity log)
+  const FIELD_LABELS = { title: 'Title', date: 'Date', endDate: 'End date', channel: 'Channel', type: 'Type', status: 'Status', link: 'Link', notes: 'Notes', topics: 'Topics' };
+  const trunc = (v, n) => { v = String(v || ''); return v.length > n ? v.slice(0, n - 1) + '…' : v; };
+  function fmtVal(f, v) {
+    if (f === 'status') return statusLabel(v);
+    if (f === 'date' || f === 'endDate') return v ? fmtDate(v, true) : 'none';
+    if (f === 'topics') return (v || []).join(', ') || 'none';
+    return trunc(v, 50) || 'none';
+  }
+  function diffPost(a, b) {
+    const out = [];
+    for (const f of Object.keys(FIELD_LABELS)) {
+      const va = f === 'topics' ? (a.topics || []).join('|') : (a[f] || '');
+      const vb = f === 'topics' ? (b.topics || []).join('|') : (b[f] || '');
+      if (va === vb) continue;
+      if (f === 'link') out.push(!a.link ? 'post link added' : !b.link ? 'post link removed' : 'post link changed');
+      else if (f === 'notes') out.push('notes updated');
+      else if (f === 'title') out.push(`title changed (was “${trunc(a.title, 60)}”)`);
+      else out.push(`${FIELD_LABELS[f].toLowerCase()}: ${fmtVal(f, a[f])} → ${fmtVal(f, b[f])}`);
+    }
+    return out;
+  }
+  const whoAmI = () => state.settings.userName || state.settings.ghLogin || 'Someone';
+  function buildActivity(remotePosts) {
+    const rmap = new Map(remotePosts.map(p => [p.id, p]));
+    const lmap = new Map(state.posts.map(p => [p.id, p]));
+    const at = new Date().toISOString(), by = whoAmI(), stamp = Date.now().toString(36);
+    const base = p => ({ postId: p.id, title: p.title, date: p.date || '', channel: p.channel });
+    const entries = [];
+    for (const id of state.changed) {
+      const after = lmap.get(id); if (!after) continue;
+      const before = rmap.get(id);
+      const wasDeleted = !before && state.activity.some(a => (a.action === 'deleted' && a.postId === id) || (a.action === 'bulk' && (a.snapshots || []).some(sn => sn.id === id)));
+      if (!before) entries.push(Object.assign({ action: wasDeleted ? 'restored' : 'added', changes: [] }, base(after)));
+      else { const ch = diffPost(before, after); if (ch.length) entries.push(Object.assign({ action: 'edited', changes: ch }, base(after))); }
+    }
+    for (const id of state.deleted) { const before = rmap.get(id); if (before) entries.push(Object.assign({ action: 'deleted', snapshot: before }, base(before))); }
+    entries.forEach((e, i) => { e.id = `a${stamp}${i}`; e.at = at; e.by = by; });
+    if (entries.length > 25) {
+      const c = a => entries.filter(e => e.action === a).length;
+      return [{
+        id: `a${stamp}b`, at, by, action: 'bulk', counts: { added: c('added'), edited: c('edited'), deleted: c('deleted') },
+        titles: entries.slice(0, 15).map(e => `${e.action}: ${e.title}`),
+        snapshots: entries.filter(e => e.action === 'deleted').slice(0, 150).map(e => e.snapshot)
+      }];
+    }
+    return entries;
+  }
+  function relTime(iso) {
+    const s = (Date.now() - new Date(iso).getTime()) / 1000;
+    if (s < 60) return 'just now';
+    if (s < 3600) return `${Math.floor(s / 60)} min ago`;
+    if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+    if (s < 172800) return 'yesterday';
+    return new Date(iso).toLocaleDateString(undefined, { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+  function activityVerb(e) {
+    const t = `“${esc(trunc(e.title, 70))}”`;
+    if (e.action === 'added') return `added ${t}`;
+    if (e.action === 'restored') return `restored ${t}`;
+    if (e.action === 'edited') return `edited ${t}`;
+    if (e.action === 'deleted') return `<span class="del">deleted</span> ${t}`;
+    if (e.action === 'bulk') {
+      const c = e.counts || {}, parts = [];
+      if (c.added) parts.push(`${c.added} added`); if (c.edited) parts.push(`${c.edited} edited`); if (c.deleted) parts.push(`<span class="del">${c.deleted} deleted</span>`);
+      return `made ${(c.added || 0) + (c.edited || 0) + (c.deleted || 0)} changes (${parts.join(', ')})`;
+    }
+    return esc(e.action);
+  }
+  function activitySummary(list) {
+    const by = [...new Set(list.map(e => e.by))];
+    const del = list.filter(e => e.action === 'deleted').length + list.reduce((n, e) => n + ((e.counts && e.counts.deleted) || 0), 0);
+    return `${by.join(', ')} made ${plural(list.length, 'change')}${del ? ` (${del} deleted)` : ''}`;
+  }
+  const seenAt = () => lsGet(LS_SEEN, null);
+  function unseenActivity() {
+    const s = seenAt(); if (!s) return [];
+    const me = whoAmI();
+    return state.activity.filter(e => e.at > s && e.by !== me);
+  }
+  function markSeen() {
+    const top = state.activity[0];
+    lsSet(LS_SEEN, top && top.at > new Date().toISOString() ? top.at : new Date().toISOString());
+    updateBell(); $('#notice').hidden = true;
+  }
+  function updateBell() {
+    const n = unseenActivity().length;
+    const b = $('#activityCount');
+    b.hidden = !n; b.textContent = n > 99 ? '99+' : String(n);
+    $('#btnActivity').title = n ? `${plural(n, 'new change')} by others – view change history` : 'Change history';
+  }
+  function showOpenNotice() {
+    if (!seenAt()) { markSeen(); return; } // first visit: start fresh, no flood
+    const list = unseenActivity();
+    updateBell();
+    if (!list.length) return;
+    const n = $('#notice');
+    n.innerHTML = `<div class="notice-head"><span class="notice-title">${BELL_SVG} ${plural(list.length, 'change')} since your last visit</span>
+      <span class="notice-actions"><button class="btn btn-sm btn-primary" data-act-open>View change history</button><button class="btn btn-sm btn-ghost" data-act-dismiss>Dismiss</button></span></div>
+      <ul>${list.slice(0, 5).map(e => `<li class="${e.action}"><b>${esc(e.by)}</b> ${activityVerb(e)} <span class="muted">· ${relTime(e.at)}</span></li>`).join('')}</ul>
+      ${list.length > 5 ? `<div class="muted">+ ${list.length - 5} more</div>` : ''}`;
+    n.hidden = false;
+    desktopNotify(list);
+  }
+  function desktopNotify(list) {
+    if (!state.settings.desktopNotify || !('Notification' in window) || Notification.permission !== 'granted' || !document.hidden) return;
+    try {
+      const first = list[0];
+      new Notification('Media Plan Calendar', { body: list.length === 1 ? `${first.by} ${first.action} “${trunc(first.title || '', 80)}”` : activitySummary(list), icon: 'assets/logo.png', tag: 'mpc-activity' });
+    } catch (e) { /* ignore */ }
+  }
+  function openActivity() {
+    renderActivity();
+    $('#activityDialog').showModal();
+    markSeen();
+  }
+  function renderActivity() {
+    const seen = seenAt() || '';
+    const me = whoAmI();
+    const btn = $('#btnDesktop');
+    const supported = 'Notification' in window;
+    btn.hidden = !supported;
+    if (supported) btn.textContent = state.settings.desktopNotify && Notification.permission === 'granted' ? 'Desktop alerts: on' : 'Turn on desktop alerts';
+    if (!state.activity.length) {
+      $('#activityBody').innerHTML = `<div class="empty">No changes recorded yet. Every time someone clicks “Save to GitHub”, their additions, edits and deletions appear here for the whole team.</div>`;
+      return;
+    }
+    let lastDay = '', html = '';
+    for (const e of state.activity) {
+      const day = new Date(e.at).toLocaleDateString(undefined, { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
+      if (day !== lastDay) { html += `<h4 class="act-day">${esc(day)}</h4>`; lastDay = day; }
+      const exists = e.postId && getPost(e.postId);
+      let action = '';
+      if (e.action === 'deleted' && e.snapshot && !exists) action = `<button class="btn btn-sm" data-restore="${esc(e.id)}">Restore</button>`;
+      else if (e.action === 'bulk' && (e.snapshots || []).some(sn => !getPost(sn.id))) action = `<button class="btn btn-sm" data-restore="${esc(e.id)}">Restore deleted</button>`;
+      else if (exists) action = `<button class="btn btn-sm btn-ghost" data-act-post="${esc(e.postId)}">Open</button>`;
+      const isNew = e.at > seen && e.by !== me;
+      html += `<div class="act ${e.action}${isNew ? ' new' : ''}">
+        <span class="act-badge ${e.action}">${{ added: 'Added', edited: 'Edited', deleted: 'Deleted', restored: 'Restored', bulk: 'Bulk' }[e.action] || esc(e.action)}</span>
+        <div class="act-main"><div><b>${esc(e.by)}</b> ${activityVerb(e)}</div>
+          <div class="muted act-meta">${e.channel ? esc(e.channel) + ' · ' : ''}${e.date ? 'post date ' + fmtDate(e.date, true) + ' · ' : ''}${new Date(e.at).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })} (${relTime(e.at)})</div>
+          ${(e.changes || []).length ? `<ul class="act-changes">${e.changes.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+          ${(e.titles || []).length ? `<ul class="act-changes">${e.titles.map(c => `<li>${esc(trunc(c, 90))}</li>`).join('')}</ul>` : ''}
+        </div>
+        <div class="act-side">${action}</div>
+      </div>`;
+    }
+    $('#activityBody').innerHTML = html;
+  }
+  function restoreFromActivity(id) {
+    const e = state.activity.find(a => a.id === id); if (!e) return;
+    const snaps = e.action === 'bulk' ? (e.snapshots || []) : [e.snapshot];
+    let n = 0;
+    snaps.forEach(sn => { if (sn && !getPost(sn.id)) { upsert(JSON.parse(JSON.stringify(sn)), { silent: true }); n++; } });
+    saveLocal(); renderAll(); renderActivity();
+    toast(`Restored ${plural(n, 'post')}` + (hasGithub() ? ' – click “Save to GitHub” to share it.' : '.'));
+  }
+  async function fetchGhUser(token) {
+    try {
+      const r = await fetch('https://api.github.com/user', { headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' } });
+      if (!r.ok) return '';
+      const j = await r.json();
+      return j.name || j.login || '';
+    } catch (e) { return ''; }
+  }
+
+  // live updates while the site is open
+  async function pollRemote() {
+    if (state.polling || state.saving || document.hidden || state.loadError) return;
+    const ae = document.activeElement;
+    if (ae && ae.closest && ae.closest('main') && ae.matches('input, textarea, select')) return; // don't disturb typing
+    state.polling = true;
+    try {
+      const { doc } = await fetchShared();
+      if (doc && doc.updatedAt && doc.updatedAt > (state.baseUpdatedAt || '')) {
+        const known = new Set(state.activity.map(a => a.id));
+        state.posts = applyChanges(doc.posts || [], { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] });
+        if (Array.isArray(doc.activity)) state.activity = doc.activity;
+        state.baseUpdatedAt = doc.updatedAt;
+        saveLocal(); renderAll();
+        if ($('#activityDialog').open) renderActivity();
+        const fresh = state.activity.filter(a => !known.has(a.id) && a.by !== whoAmI());
+        if (fresh.length) {
+          const first = fresh[0];
+          toast(fresh.length === 1 ? `${first.by} ${first.action === 'bulk' ? 'made several changes' : first.action + ' “' + trunc(first.title, 40) + '”'}` : activitySummary(fresh), 'View', openActivity);
+          desktopNotify(fresh);
+        }
+        updateBell();
+      }
+    } catch (e) { /* offline – try again next time */ }
+    state.polling = false;
   }
 
   // ------------------------------------------------------------ GitHub
@@ -112,20 +311,27 @@
     if (!hasGithub()) { openGithub(); return; }
     if (!dirtyCount()) { toast('Nothing to save – everything is up to date.'); return; }
     setSync('saving');
+    state.saving = true;
+    if (!state.settings.userName && !state.settings.ghLogin) { state.settings.ghLogin = await fetchGhUser(state.settings.token); saveSettings(); }
     try {
       let attempt = 0;
       for (;;) {
         const { sha, doc: remote } = await ghGetFile();
         const merged = applyChanges(remote.posts || [], { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] });
-        const doc = buildDoc(merged);
+        const newEntries = buildActivity(remote.posts || []);
+        const doc = buildDoc(merged, newEntries.concat(Array.isArray(remote.activity) ? remote.activity : []));
         const n = dirtyCount();
+        const msg = newEntries.length === 1 && newEntries[0].title
+          ? `${whoAmI()} ${newEntries[0].action} “${trunc(newEntries[0].title, 60)}”`
+          : `${whoAmI()}: update media plan (${plural(n, 'change')})`;
         const res = await fetch(`${ghBase()}/contents/${ghPath()}`, {
           method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders(false)),
-          body: JSON.stringify({ message: `Update media plan (${plural(n, 'change')})`, content: b64encode(JSON.stringify(doc, null, 1)), sha: sha || undefined, branch: state.settings.branch || 'main' })
+          body: JSON.stringify({ message: msg, content: b64encode(JSON.stringify(doc, null, 1)), sha: sha || undefined, branch: state.settings.branch || 'main' })
         });
         if ((res.status === 409 || res.status === 422) && attempt++ < 2) continue;
         if (!res.ok) throw new Error(`GitHub ${res.status}: ${(await res.json().catch(() => ({}))).message || res.statusText}`);
-        state.posts = doc.posts; state.changed.clear(); state.deleted.clear(); state.baseUpdatedAt = doc.updatedAt;
+        state.posts = doc.posts; state.activity = doc.activity; state.changed.clear(); state.deleted.clear(); state.baseUpdatedAt = doc.updatedAt;
+        markSeen();
         saveLocal(); renderAll();
         toast(`Saved ${plural(n, 'change')} to GitHub. The public site refreshes in about a minute.`);
         break;
@@ -134,8 +340,10 @@
       console.error(err);
       setSync('error', err.message);
       toast(`Save failed: ${err.message}`);
+      state.saving = false;
       return;
     }
+    state.saving = false;
     setSync();
   }
 
@@ -155,6 +363,7 @@
     try {
       const { doc } = await fetchShared();
       if (Array.isArray(doc.channels) && doc.channels.length) state.channels = doc.channels;
+      state.activity = Array.isArray(doc.activity) ? doc.activity : [];
       const remoteAt = doc.updatedAt || '';
       if (local && ((local.changed || []).length || (local.deleted || []).length)) {
         state.posts = applyChanges(doc.posts || [], local);
@@ -162,6 +371,7 @@
         state.baseUpdatedAt = remoteAt > (local.baseUpdatedAt || '') ? remoteAt : local.baseUpdatedAt;
       } else if (local && local.baseUpdatedAt && local.baseUpdatedAt > remoteAt && Array.isArray(local.posts)) {
         state.posts = local.posts; state.baseUpdatedAt = local.baseUpdatedAt; // site copy not rebuilt yet
+        if (Array.isArray(local.activity)) state.activity = local.activity;
         state.changed.clear(); state.deleted.clear();
       } else {
         state.posts = doc.posts || []; state.baseUpdatedAt = remoteAt;
@@ -172,6 +382,7 @@
       if (local && Array.isArray(local.posts)) {
         state.posts = local.posts; state.changed = new Set(local.changed || []); state.deleted = new Set(local.deleted || []);
         state.baseUpdatedAt = local.baseUpdatedAt || '';
+        state.activity = local.activity || [];
         state.loadError = 'Could not load the shared data file, so you are seeing the copy saved in this browser.';
       } else {
         state.posts = [];
@@ -184,6 +395,7 @@
     saveLocal();
     renderAll();
     handleHash();
+    if (!state.loadError) showOpenNotice();
   }
 
   // ------------------------------------------------------------ filters
@@ -806,17 +1018,21 @@
   // ------------------------------------------------------------ GitHub dialog
   function openGithub() {
     const f = $('#githubForm'); const s = state.settings;
-    f.owner.value = s.owner; f.repo.value = s.repo; f.branch.value = s.branch || 'main'; f.path.value = s.path || 'data/posts.json'; f.token.value = s.token;
+    f.owner.value = s.owner; f.repo.value = s.repo; f.branch.value = s.branch || 'main'; f.path.value = s.path || 'data/posts.json'; f.token.value = s.token; f.userName.value = s.userName || '';
     $('#githubDialog').showModal();
   }
   function readGithubForm() {
     const f = $('#githubForm');
-    return { owner: f.owner.value.trim(), repo: f.repo.value.trim(), branch: f.branch.value.trim() || 'main', path: f.path.value.trim() || 'data/posts.json', token: f.token.value.trim() };
+    return { owner: f.owner.value.trim(), repo: f.repo.value.trim(), branch: f.branch.value.trim() || 'main', path: f.path.value.trim() || 'data/posts.json', token: f.token.value.trim(), userName: f.userName.value.trim() };
   }
   $('#githubForm').addEventListener('submit', e => {
     e.preventDefault();
-    Object.assign(state.settings, readGithubForm()); saveSettings();
+    const prevToken = state.settings.token;
+    Object.assign(state.settings, readGithubForm());
+    if (state.settings.token !== prevToken) state.settings.ghLogin = '';
+    saveSettings();
     $('#githubDialog').close(); renderAll();
+    if (state.settings.token && !state.settings.ghLogin) fetchGhUser(state.settings.token).then(n => { if (n) { state.settings.ghLogin = n; saveSettings(); } });
     toast(hasGithub() ? 'GitHub sync configured' : 'Settings saved (add a token to enable saving)');
   });
   $('#btnTestGithub').addEventListener('click', async () => {
@@ -826,7 +1042,9 @@
       const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(s.owner)}/${encodeURIComponent(s.repo)}`, { headers: { Authorization: `Bearer ${s.token}`, Accept: 'application/vnd.github+json' } });
       const j = await r.json();
       if (!r.ok) throw new Error(j.message || r.status);
-      toast(j.permissions && j.permissions.push ? `✓ Connected to ${j.full_name} with write access` : `Connected to ${j.full_name}, but the token cannot write (needs Contents: Read and write)`);
+      const who = await fetchGhUser(s.token);
+      if (who) { state.settings.ghLogin = who; saveSettings(); if (!$('#githubForm').userName.value) $('#githubForm').userName.placeholder = who; }
+      toast(j.permissions && j.permissions.push ? `✓ Connected to ${j.full_name} with write access${who ? ' as ' + who : ''}` : `Connected to ${j.full_name}, but the token cannot write (needs Contents: Read and write)`);
     } catch (err) { toast(`Connection failed: ${err.message}`); }
   });
 
@@ -910,6 +1128,7 @@
     else if (a === 'import-json') $('#fileJson').click();
     else if (a === 'export-json') download(new Blob([JSON.stringify(buildDoc(state.posts), null, 1)], { type: 'application/json' }), `media-plan-backup-${TODAY}.json`);
     else if (a === 'github') openGithub();
+    else if (a === 'activity') openActivity();
     else if (a === 'reload') loadData();
     else if (a === 'discard') {
       if (!dirtyCount()) { toast('No unsaved changes'); return; }
@@ -1017,7 +1236,28 @@
     if (m) { const p = getPost(decodeURIComponent(m[1])); if (p && !$('#postDialog').open) openEditor(p); }
   }
   window.addEventListener('hashchange', handleHash);
-  window.addEventListener('beforeunload', e => { if (dirtyCount() && hasGithub()) { e.preventDefault(); e.returnValue = ''; } });
+  window.addEventListener('beforeunload', e => { if (dirtyCount()) { e.preventDefault(); e.returnValue = ''; } });
+
+  // change history events
+  $('#btnActivity').addEventListener('click', openActivity);
+  $('#notice').addEventListener('click', e => {
+    if (e.target.closest('[data-act-open]')) openActivity();
+    else if (e.target.closest('[data-act-dismiss]')) markSeen();
+  });
+  $('#activityBody').addEventListener('click', e => {
+    const r = e.target.closest('[data-restore]'); if (r) { restoreFromActivity(r.dataset.restore); return; }
+    const o = e.target.closest('[data-act-post]'); if (o) { const p = getPost(o.dataset.actPost); if (p) { $('#activityDialog').close(); openEditor(p); } }
+  });
+  $('#btnDesktop').addEventListener('click', async () => {
+    if (!('Notification' in window)) return;
+    if (state.settings.desktopNotify && Notification.permission === 'granted') { state.settings.desktopNotify = false; saveSettings(); renderActivity(); toast('Desktop alerts turned off'); return; }
+    let perm = Notification.permission;
+    try { if (perm === 'default') perm = await Notification.requestPermission(); } catch (err) { perm = 'denied'; }
+    state.settings.desktopNotify = perm === 'granted'; saveSettings(); renderActivity();
+    toast(perm === 'granted' ? 'Desktop alerts on – you will be notified about changes while this tab is open in the background' : 'Notifications are blocked in this browser. Allow them in the site settings (padlock icon).');
+  });
+  setInterval(pollRemote, POLL_MS);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) pollRemote(); });
 
   if (!window.Chart) console.warn('Chart.js not loaded – charts disabled');
   loadData();

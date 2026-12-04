@@ -10,6 +10,7 @@ A static website that replaces the monthly *Media Plan Calendar* Excel sheets
 - **Export Excel**: one sheet per month in the calendar template (green = published, red = pending, clickable post links), plus an optional "Post List" sheet.
 - **Import Excel**: load the existing workbook (or a newer copy) straight from the browser.
 - **Share links**: each post has a link (`…/#post=ID`) that opens it directly.
+- **Change history & notifications**: every save records who added, edited, deleted or restored which post. When you open the site you see what others changed since your last visit. While it's open, new changes pop up within about a minute, and you can turn on desktop alerts. Deleted posts can be restored from the history.
 
 ## 1. Put it on GitHub Pages (about 5 minutes)
 
@@ -41,6 +42,8 @@ Edits are saved in your browser right away. To publish them to the team:
 3. The status pill at the top now shows *"N unsaved changes · Save to GitHub"*. Click it to commit your changes to `data/posts.json`.
    GitHub Pages republishes in about a minute. Edits by two people are merged post-by-post.
 
+Add **your name** in the same dialog so it shows in the change history. If you leave it empty, your GitHub name is used.
+
 The token is stored only in that browser (localStorage). It is never written into the repo. Each editor uses their own token.
 People without a token can still view, filter and export everything.
 
@@ -58,7 +61,16 @@ People without a token can still view, filter and export everything.
 
 Status colours follow the original sheet: **green = Published**, **red = Pending**, **no colour = Planned**.
 
-## 4. Updating data from Excel (optional)
+## 4. Change history & notifications
+
+- 🔔 The **bell** in the top bar shows how many changes others have saved since you last looked. Click it to see the full history: who, what, when, and which fields changed (for example *status: Planned → Published*).
+- **On opening the site**: a notice lists the changes made since your last visit.
+- **While the site is open**: it checks for new saves every minute and shows a pop-up such as *"Priya deleted “…”"*.
+  Click **Turn on desktop alerts** in the history to also get Windows/Mac notifications when the tab is in the background.
+- **Deleted by mistake?** Click **Restore** next to the deletion in the history, then **Save to GitHub**.
+- The history is stored in `data/posts.json` (`activity`, last 300 entries). Every save is also a Git commit named after the person and the change.
+
+## 5. Updating data from Excel (optional)
 
 - **In the browser**: ⋯ → *Import Excel workbook…*. Only months that contain posts in the workbook are updated. Links and notes added on the website are kept for matching posts.
 - **From the command line** (rebuilds `data/posts.json` from a workbook):

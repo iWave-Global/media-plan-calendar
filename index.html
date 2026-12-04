@@ -22,6 +22,10 @@
       </div>
     </div>
     <div class="topbar-actions">
+      <button class="btn btn-icon bell" id="btnActivity" type="button" title="Change history" aria-label="Change history">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+        <span class="bell-count" id="activityCount" hidden>0</span>
+      </button>
       <button id="syncPill" class="sync-pill" type="button" title="Data status">
         <span class="sync-dot"></span><span id="syncText">Loading…</span>
       </button>
@@ -36,6 +40,7 @@
           <button role="menuitem" data-action="import-json">Import backup (JSON)…</button>
           <button role="menuitem" data-action="export-json">Download backup (JSON)</button>
           <hr>
+          <button role="menuitem" data-action="activity">Change history…</button>
           <button role="menuitem" data-action="github">GitHub sync settings…</button>
           <button role="menuitem" data-action="reload">Reload shared data</button>
           <button role="menuitem" data-action="discard">Discard my unsaved changes</button>
@@ -90,6 +95,7 @@
   </section>
 
   <div class="banner" id="banner" hidden></div>
+  <div class="notice" id="notice" role="status" hidden></div>
 
   <main>
     <!-- DASHBOARD -->
@@ -272,6 +278,9 @@
         <label>Repository <input name="repo" placeholder="media-plan-calendar"></label>
         <label>Branch <input name="branch" placeholder="main"></label>
         <label>Data file path <input name="path" placeholder="data/posts.json"></label>
+        <label class="full">Your name <small class="muted">(shown in the change history)</small>
+          <input name="userName" placeholder="e.g. Priya – Marketing" autocomplete="name">
+        </label>
         <label class="full">Personal access token
           <input name="token" type="password" autocomplete="off" placeholder="github_pat_…">
           <small class="muted">Fine-grained token with <b>Contents: Read and write</b> on this repository only. Stored in this browser only (localStorage), never in the repo.</small>
@@ -285,6 +294,21 @@
         </div>
       </footer>
     </form>
+  </dialog>
+
+  <!-- CHANGE HISTORY -->
+  <dialog id="activityDialog" class="dialog">
+    <div>
+      <header class="dialog-head">
+        <h3>Change history</h3>
+        <div style="display:flex;gap:6px;align-items:center">
+          <button type="button" class="btn btn-sm" id="btnDesktop">Turn on desktop alerts</button>
+          <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+        </div>
+      </header>
+      <p class="muted" style="margin:0 20px 6px;font-size:13px">Every saved addition, edit and deletion, newest first. Deleted posts can be restored.</p>
+      <div class="dialog-body activity-list" id="activityBody"></div>
+    </div>
   </dialog>
 
   <!-- IMPORT -->
