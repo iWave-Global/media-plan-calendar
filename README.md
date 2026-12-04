@@ -30,22 +30,42 @@ git remote add origin https://github.com/<you>/media-plan-calendar.git
 git push -u origin main
 ```
 
-## 2. Let the team save changes (GitHub sync)
+## 2. Sign-in, admin and access control
 
-The site reads **`data/posts.json`** from the repository, so everyone sees the same plan.
-Edits are saved in your browser right away. To publish them to the team:
+People sign in with **email + password**. No GitHub tokens are needed in the browser.
 
-1. Create a **fine-grained personal access token**: GitHub → Settings → Developer settings → *Fine-grained tokens* → **Generate new token**.
-   - *Repository access*: **Only select repositories** → this repo
-   - *Permissions → Repository → Contents*: **Read and write**
-2. On the website, open **⋯ → GitHub sync settings**. Owner and repo are filled in automatically on GitHub Pages. Paste the token, click **Test connection**, then **Save**.
-3. From now on, every **Save** goes straight to GitHub (`data/posts.json`). The top pill shows *Saving to GitHub…* and then *Synced with GitHub*. If a save fails (no internet, for example), the change is kept in the browser and you can retry from the pill.
-   GitHub Pages republishes in about a minute. Edits by two people are merged post-by-post.
+- **Admin** (set in `worker/wrangler.toml` → `ADMIN_EMAILS`, currently `dinoop@iwave-global.com`): adds people by email, sets them **Active / Inactive**, makes them Editor or Admin, resets passwords, removes people. Account menu (top right) → **Manage users & access**.
+- **Editor**: can add, edit, move and delete posts while **Active**.
+- **Not signed in / inactive**: can view, filter and export, but cannot change anything.
+- Emails are visible only to admins. The change history shows names only.
+- Every save goes straight to `data/posts.json` and is recorded with the person's name.
 
-Add **your name** in the same dialog so it shows in the change history. If you leave it empty, your GitHub name is used.
+The sign-in runs on a small **Cloudflare Worker** on the free plan (100,000 requests/day). It keeps the GitHub key hidden and checks who is allowed to save.
+The user list is stored encrypted in `data/users.enc.json`.
 
-The token is stored only in that browser (localStorage). It is never written into the repo. Each editor uses their own token.
-People without a token can still view, filter and export everything.
+### One-time setup (admin, about 10 minutes)
+
+1. **Cloudflare (free):** sign up at <https://dash.cloudflare.com/sign-up>.
+   - Go to *My Profile → API Tokens → Create Token*, use the template **Edit Cloudflare Workers**, then *Continue → Create Token*. Copy the token.
+   - Copy your **Account ID**. It's shown on the *Workers & Pages* overview page, in the right-hand column.
+   - Open *Workers & Pages* once so your free `workers.dev` subdomain is created.
+2. **GitHub token for the service:** go to <https://github.com/settings/personal-access-tokens/new>.
+   Set Resource owner to **iWave-Global**, Only select repositories to **media-plan-calendar**, and Contents to **Read and write**. Copy the token.
+3. **Add 5 repository secrets:** go to repo **Settings → Secrets and variables → Actions → New repository secret**.
+
+   | Name | Value |
+   |---|---|
+   | `CLOUDFLARE_API_TOKEN` | token from step 1 |
+   | `CLOUDFLARE_ACCOUNT_ID` | account ID from step 1 |
+   | `DATA_GITHUB_TOKEN` | token from step 2 |
+   | `APP_SECRET` | any long random text, 32+ characters (keep it; changing it signs everyone out and needs a new user list) |
+   | `ADMIN_PASSWORD` | a one-time password for the admin's first sign-in |
+
+4. Go to **Actions → Deploy login service → Run workflow**. In about a minute it deploys the Worker and writes its address into `js/config.js`. The website then switches to sign-in mode.
+5. Open the website, click **Sign in**, and use `dinoop@iwave-global.com` with the `ADMIN_PASSWORD`. Choose your own password.
+   Then go to **Manage users & access → Add person** for each team member. They get a temporary password and choose their own at first sign-in.
+
+Until step 4 is done, the site keeps working in the older mode, where each editor pastes a GitHub token under ⋯ → GitHub sync settings.
 
 ## 3. Day-to-day use
 

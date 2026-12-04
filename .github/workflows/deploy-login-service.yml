@@ -1,0 +1,96 @@
+name: Deploy login service
+
+# Deploys worker/ to Cloudflare Workers (free plan) and points the website at it.
+# Needs these repository secrets (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN   Cloudflare API token, template "Edit Cloudflare Workers"
+#   CLOUDFLARE_ACCOUNT_ID  Cloudflare account ID
+#   DATA_GITHUB_TOKEN      fine-grained GitHub token, Contents: Read and write on this repo
+#   APP_SECRET             any long random text (32+ characters). Keep it – changing it locks everyone out
+#   ADMIN_PASSWORD         one-time password for the admin's first sign-in
+
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**', '.github/workflows/deploy-login-service.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: deploy-login-service
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check that the secrets are set
+        id: check
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH_DATA: ${{ secrets.DATA_GITHUB_TOKEN }}
+          APP_SECRET: ${{ secrets.APP_SECRET }}
+          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+        run: |
+          missing=""
+          [ -z "$CF_TOKEN" ] && missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -z "$CF_ACCOUNT" ] && missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          [ -z "$GH_DATA" ] && missing="$missing DATA_GITHUB_TOKEN"
+          [ -z "$APP_SECRET" ] && missing="$missing APP_SECRET"
+          [ -z "$ADMIN_PASSWORD" ] && missing="$missing ADMIN_PASSWORD"
+          if [ -n "$missing" ]; then
+            echo "::warning::Login service not deployed yet. Add these repository secrets:$missing – then run this workflow again (Actions → Deploy login service → Run workflow)."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          elif [ ${#APP_SECRET} -lt 16 ]; then
+            echo "::error::APP_SECRET must be at least 16 characters (32+ recommended)."
+            exit 1
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Deploy to Cloudflare Workers
+        id: deploy
+        if: steps.check.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          wranglerVersion: '3.99.0'
+          secrets: |
+            GH_TOKEN
+            APP_SECRET
+            ADMIN_PASSWORD
+        env:
+          GH_TOKEN: ${{ secrets.DATA_GITHUB_TOKEN }}
+          APP_SECRET: ${{ secrets.APP_SECRET }}
+          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+
+      - name: Point the website at the login service
+        if: steps.check.outputs.ready == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEPLOY_URL: ${{ steps.deploy.outputs.deployment-url }}
+          DEPLOY_OUT: ${{ steps.deploy.outputs.command-output }}
+        run: |
+          url="$DEPLOY_URL"
+          if [ -z "$url" ]; then url=$(printf '%s' "$DEPLOY_OUT" | grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' | head -n1); fi
+          if [ -z "$url" ]; then echo "::error::Could not find the Worker URL in the deploy output."; exit 1; fi
+          echo "Login service: $url"
+          curl -fsS "$url/api/health" || true
+          printf "// Address of the login service (Cloudflare Worker). Filled in automatically by the deploy workflow.\n// Leave empty to use the older 'GitHub token' mode.\nwindow.MPC_CONFIG = { apiUrl: '%s' };\n" "$url" > js/config.js
+          if git diff --quiet -- js/config.js; then echo "Website already points at $url"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add js/config.js
+          git commit -m "Connect website to login service"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # make sure GitHub Pages republishes with the new address
+          curl -fsS -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null || true
+          echo "### ✅ Login service is live: $url" >> "$GITHUB_STEP_SUMMARY"

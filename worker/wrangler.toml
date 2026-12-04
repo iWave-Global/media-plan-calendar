@@ -1,0 +1,22 @@
+# Login & save service for the Media Plan Calendar (Cloudflare Workers – free plan)
+# Deployed automatically by .github/workflows/deploy-login-service.yml
+name = "media-plan-api"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+[vars]
+REPO_OWNER = "iWave-Global"
+REPO_NAME = "media-plan-calendar"
+BRANCH = "main"
+DATA_PATH = "data/posts.json"
+USERS_PATH = "data/users.enc.json"
+# Admin email(s) – comma separated. They sign in the first time with the ADMIN_PASSWORD secret.
+ADMIN_EMAILS = "dinoop@iwave-global.com"
+# Website address(es) allowed to call this service
+ALLOWED_ORIGINS = "https://iwave-global.github.io"
+
+# Secrets (set by the GitHub workflow, never stored in the repo):
+#   GH_TOKEN        fine-grained GitHub token, Contents: Read and write on this repo
+#   APP_SECRET      any long random text (32+ characters) – encrypts the user list and signs logins
+#   ADMIN_PASSWORD  one-time password for the admin's first sign-in

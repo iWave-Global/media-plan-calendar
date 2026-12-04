@@ -34,6 +34,18 @@
         <button class="btn btn-primary" id="btnBulk" type="button" title="Add several posts at once">＋ Multiple</button>
       </div>
       <button class="btn" id="btnExport" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" /></svg> Export Excel</button>
+      <div class="menu-wrap" id="accountWrap" hidden>
+        <button class="btn account-btn" id="btnAccount" type="button" aria-haspopup="true" aria-expanded="false">Sign in</button>
+        <div class="menu" id="accountMenu" role="menu" hidden>
+          <div class="acct-info" id="acctInfo"></div>
+          <hr>
+          <button role="menuitem" data-action="users" id="acctUsers">Manage users &amp; access…</button>
+          <button role="menuitem" data-action="profile">Change my name…</button>
+          <button role="menuitem" data-action="password">Change password…</button>
+          <hr>
+          <button role="menuitem" data-action="logout">Sign out</button>
+        </div>
+      </div>
       <div class="menu-wrap">
         <button class="btn btn-icon" id="btnMenu" type="button" aria-haspopup="true" aria-expanded="false" title="More">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
@@ -242,6 +254,104 @@
     </form>
   </dialog>
 
+  <!-- SIGN IN -->
+  <dialog id="loginDialog" class="dialog dialog-xs">
+    <form method="dialog" id="loginForm">
+      <header class="dialog-head">
+        <h3>Sign in</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body form-grid">
+        <p class="full muted" id="loginReason">Sign in with the email your admin added.</p>
+        <label class="full">Email
+          <input type="email" name="email" autocomplete="username" required placeholder="name@iwave-global.com">
+        </label>
+        <label class="full">Password
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <p class="full form-error" id="loginError" role="alert"></p>
+        <p class="full muted small">No account or forgot your password? Ask your admin to add you or reset your password.</p>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left"></div>
+        <div class="right">
+          <button type="button" class="btn" data-close>Cancel</button>
+          <button type="submit" class="btn btn-primary">Sign in</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- PASSWORD -->
+  <dialog id="passwordDialog" class="dialog dialog-xs">
+    <form method="dialog" id="passwordForm">
+      <header class="dialog-head"><h3 id="pwTitle">Change password</h3></header>
+      <div class="dialog-body form-grid">
+        <p class="full muted" id="pwIntro"></p>
+        <label class="full" id="pwNameWrap">Your name (shown in the change history)
+          <input type="text" name="name" autocomplete="name" maxlength="60">
+        </label>
+        <label class="full" id="pwCurrentWrap">Current password
+          <input type="password" name="current" autocomplete="current-password">
+        </label>
+        <label class="full">New password
+          <input type="password" name="next" autocomplete="new-password" minlength="8" required>
+        </label>
+        <label class="full">Repeat new password
+          <input type="password" name="confirm" autocomplete="new-password" minlength="8" required>
+        </label>
+        <p class="full form-error" id="pwError" role="alert"></p>
+      </div>
+      <footer class="dialog-foot">
+        <div class="left"></div>
+        <div class="right">
+          <button type="button" class="btn" id="pwCancel">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save password</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- PROFILE -->
+  <dialog id="profileDialog" class="dialog dialog-xs">
+    <form method="dialog" id="profileForm">
+      <header class="dialog-head"><h3>Your name</h3><button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button></header>
+      <div class="dialog-body form-grid">
+        <label class="full">Name shown in the change history
+          <input type="text" name="name" maxlength="60" required>
+        </label>
+      </div>
+      <footer class="dialog-foot"><div class="left"></div><div class="right"><button type="button" class="btn" data-close>Cancel</button><button type="submit" class="btn btn-primary">Save</button></div></footer>
+    </form>
+  </dialog>
+
+  <!-- MANAGE USERS (admin) -->
+  <dialog id="usersDialog" class="dialog dialog-wide">
+    <div>
+      <header class="dialog-head">
+        <h3>Users &amp; access</h3>
+        <button type="button" class="btn btn-icon" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="dialog-body">
+        <p class="muted" style="margin-top:0">Only <b>active</b> people can add, edit or delete posts. Everyone else can view and export. Emails are visible only to admins.</p>
+        <form id="newUserForm" class="new-user">
+          <input type="email" name="email" required placeholder="Email, e.g. name@iwave-global.com" aria-label="Email">
+          <input type="text" name="name" placeholder="Name (shown in history)" aria-label="Name" maxlength="60">
+          <select name="role" aria-label="Role"><option value="editor">Editor</option><option value="admin">Admin</option></select>
+          <button type="submit" class="btn btn-primary">＋ Add person</button>
+        </form>
+        <div class="temp-pw" id="newUserResult" hidden></div>
+        <div class="users-head"><span class="field-label">People</span><span class="muted small" id="usersCount"></span></div>
+        <div class="table-wrap">
+          <table class="users-table">
+            <thead><tr><th>Person</th><th>Role</th><th>Access</th><th>Password</th><th></th></tr></thead>
+            <tbody id="usersBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
   <!-- BULK ADD -->
   <dialog id="bulkDialog" class="dialog dialog-wide">
     <form method="dialog" id="bulkForm">
@@ -378,6 +488,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+  <script src="js/config.js"></script>
   <script src="js/model.js"></script>
   <script src="js/excel-io.js"></script>
   <script src="js/app.js"></script>

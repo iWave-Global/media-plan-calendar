@@ -8,6 +8,9 @@
   const LS_SETTINGS = 'mpc.v1.settings';
   const LS_UI = 'mpc.v1.ui';
   const LS_SEEN = 'mpc.v1.seen';
+  const LS_SESSION = 'mpc.v1.session';
+  const API = (((window.MPC_CONFIG || {}).apiUrl) || '').replace(/\/+$/, '');
+  const apiMode = () => !!API;
   const ACTIVITY_MAX = 300;
   const POLL_MS = 60000;
 
@@ -55,7 +58,8 @@
     expanded: new Set(),
     charts: {},
     activity: [],
-    saving: false
+    saving: false,
+    session: null
   };
   state.ui.filters = Object.assign(defaultFilters(), state.ui.filters || {});
   // auto-detect repo when hosted on GitHub Pages
@@ -72,7 +76,9 @@
     if (!ok) toast('Could not save in this browser (storage full or blocked). Download a backup.');
     if (dirtyCount() && hasGithub() && !state.saving) scheduleSync();
   }
-  const hasGithub = () => !!(state.settings.owner && state.settings.repo && state.settings.token);
+  state.session = apiMode() ? lsGet(LS_SESSION, null) : null;
+  /** true when this browser can save for the team: signed in (login service) or has a GitHub token (legacy) */
+  const hasGithub = () => (apiMode() ? !!(state.session && state.session.token && state.session.user && !state.session.user.mustChange) : !!(state.settings.owner && state.settings.repo && state.settings.token));
   const dirtyCount = () => state.changed.size + state.deleted.size;
 
   function applyChanges(basePosts, local) {
@@ -113,7 +119,7 @@
     }
     return out;
   }
-  const whoAmI = () => state.settings.userName || state.settings.ghLogin || 'Someone';
+  const whoAmI = () => (apiMode() ? ((state.session && state.session.user && state.session.user.name) || 'Someone') : (state.settings.userName || state.settings.ghLogin || 'Someone'));
   function buildActivity(remotePosts, local) {
     local = local || { posts: state.posts, changed: [...state.changed], deleted: [...state.deleted] };
     const rmap = new Map(remotePosts.map(p => [p.id, p]));
@@ -242,6 +248,7 @@
     $('#activityBody').innerHTML = html;
   }
   function restoreFromActivity(id) {
+    if (!requireEdit()) return;
     const e = state.activity.find(a => a.id === id); if (!e) return;
     const snaps = e.action === 'bulk' ? (e.snapshots || []) : [e.snapshot];
     let n = 0;
@@ -318,35 +325,46 @@
     syncTimer = setTimeout(() => { syncTimer = null; saveToGithub({ auto: true }); }, 900);
   }
   async function saveToGithub(opts = {}) {
-    if (!hasGithub()) { openGithub(); return; }
+    if (!hasGithub()) { apiMode() ? openLogin() : openGithub(); return; }
     if (!dirtyCount()) { if (!opts.auto) toast('Nothing to save – everything is up to date.'); setSync(); return; }
     if (state.saving) { state.resync = true; return; }
     clearTimeout(syncTimer); syncTimer = null;
     state.saving = true;
     setSync('saving');
-    if (!state.settings.userName && !state.settings.ghLogin) { state.settings.ghLogin = await fetchGhUser(state.settings.token); saveSettings(); }
+    if (!apiMode() && !state.settings.userName && !state.settings.ghLogin) { state.settings.ghLogin = await fetchGhUser(state.settings.token); saveSettings(); }
     // snapshot what this save covers, so edits made while it is in flight are kept for the next save
     const snapChanged = new Map([...state.changed].map(id => { const p = getPost(id); return [id, p ? p.updatedAt || '' : null]; }));
     const snapDeleted = new Set(state.deleted);
     const snapPosts = state.posts.slice();
     try {
-      let attempt = 0;
-      for (;;) {
-        const { sha, doc: remote } = await ghGetFile();
-        const local = { posts: snapPosts, changed: [...snapChanged.keys()], deleted: [...snapDeleted] };
-        const merged = applyChanges(remote.posts || [], local);
-        const newEntries = buildActivity(remote.posts || [], local);
-        const doc = buildDoc(merged, newEntries.concat(Array.isArray(remote.activity) ? remote.activity : []));
-        const n = snapChanged.size + snapDeleted.size;
-        const msg = newEntries.length === 1 && newEntries[0].title
-          ? `${whoAmI()} ${newEntries[0].action} “${trunc(newEntries[0].title, 60)}”`
-          : `${whoAmI()}: update media plan (${plural(n, 'change')})`;
-        const res = await fetch(`${ghBase()}/contents/${ghPath()}`, {
-          method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders(false)),
-          body: JSON.stringify({ message: msg, content: b64encode(JSON.stringify(doc, null, 1)), sha: sha || undefined, branch: state.settings.branch || 'main' })
-        });
-        if ((res.status === 409 || res.status === 422) && attempt++ < 3) continue;
-        if (!res.ok) throw new Error(`GitHub ${res.status}: ${(await res.json().catch(() => ({}))).message || res.statusText}`);
+      const n = snapChanged.size + snapDeleted.size;
+      let doc;
+      if (apiMode()) {
+        const lmap = new Map(snapPosts.map(p => [p.id, p]));
+        const r = await api('/api/save', { method: 'POST', body: { upserts: [...snapChanged.keys()].map(id => lmap.get(id)).filter(Boolean), deletes: [...snapDeleted] } });
+        doc = r.doc;
+      } else {
+        let attempt = 0;
+        for (;;) {
+          const { sha, doc: remote } = await ghGetFile();
+          const local = { posts: snapPosts, changed: [...snapChanged.keys()], deleted: [...snapDeleted] };
+          const merged = applyChanges(remote.posts || [], local);
+          const newEntries = buildActivity(remote.posts || [], local);
+          const candidate = buildDoc(merged, newEntries.concat(Array.isArray(remote.activity) ? remote.activity : []));
+          const msg = newEntries.length === 1 && newEntries[0].title
+            ? `${whoAmI()} ${newEntries[0].action} “${trunc(newEntries[0].title, 60)}”`
+            : `${whoAmI()}: update media plan (${plural(n, 'change')})`;
+          const res = await fetch(`${ghBase()}/contents/${ghPath()}`, {
+            method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, ghHeaders(false)),
+            body: JSON.stringify({ message: msg, content: b64encode(JSON.stringify(candidate, null, 1)), sha: sha || undefined, branch: state.settings.branch || 'main' })
+          });
+          if ((res.status === 409 || res.status === 422) && attempt++ < 3) continue;
+          if (!res.ok) throw new Error(`GitHub ${res.status}: ${(await res.json().catch(() => ({}))).message || res.statusText}`);
+          doc = candidate;
+          break;
+        }
+      }
+      {
         // clear only what was saved and not edited again meanwhile
         for (const [id, at] of snapChanged) { const p = getPost(id); if (!p || (p.updatedAt || '') === at) state.changed.delete(id); }
         for (const id of snapDeleted) if (!getPost(id)) state.deleted.delete(id);
@@ -354,14 +372,13 @@
         state.activity = doc.activity; state.baseUpdatedAt = doc.updatedAt;
         markSeen();
         saveLocal(); renderAll();
-        toast(opts.auto ? `✓ Saved to GitHub (${plural(n, 'change')}) – visible to the team in about a minute` : `Saved ${plural(n, 'change')} to GitHub. The public site refreshes in about a minute.`);
-        break;
+        toast(opts.auto ? `✓ Saved (${plural(n, 'change')}) – ${apiMode() ? 'the team sees it straight away' : 'visible to the team in about a minute'}` : `Saved ${plural(n, 'change')}.`);
       }
     } catch (err) {
       console.error(err);
       state.saving = false;
       setSync('error', err.message);
-      toast(`Could not save to GitHub: ${err.message}. Your changes are kept in this browser – click the button at the top to retry.`);
+      toast(`Could not save: ${err.message} Your changes are kept in this browser – click the button at the top to retry.`);
       return;
     }
     state.saving = false;
@@ -371,7 +388,12 @@
 
   // ------------------------------------------------------------ load
   async function fetchShared() {
-    if (hasGithub()) {
+    if (apiMode()) {
+      try {
+        const r = await fetch(`${API}/api/data?t=${Date.now()}`, { cache: 'no-store' });
+        if (r.ok) { const doc = await r.json(); if (doc && Array.isArray(doc.posts)) return { doc, source: 'api' }; }
+      } catch (e) { console.warn('Login service unreachable, using site copy', e); }
+    } else if (hasGithub()) {
       try { const { doc } = await ghGetFile(); if (doc && Array.isArray(doc.posts)) return { doc, source: 'github' }; } catch (e) { console.warn('GitHub read failed, falling back to site copy', e); }
     }
     const res = await fetch(`data/posts.json?v=${Date.now()}`, { cache: 'no-store' });
@@ -511,11 +533,11 @@
     if (mode === 'error') { pill.classList.add('error'); $('#syncText').textContent = 'Save failed – retry'; pill.title = msg || ''; return; }
     if (n) {
       pill.classList.add('dirty');
-      $('#syncText').textContent = hasGithub() ? `${plural(n, 'unsaved change')} · Save to GitHub` : `${plural(n, 'change')} not shared · Connect GitHub`;
-      pill.title = hasGithub() ? 'Click to commit your changes to the repository' : 'Set up GitHub sync to share changes with your team';
+      $('#syncText').textContent = hasGithub() ? `${plural(n, 'unsaved change')} · Save now` : `${plural(n, 'change')} not shared · ${apiMode() ? 'Sign in' : 'Connect GitHub'}`;
+      pill.title = hasGithub() ? 'Click to save your changes for the team' : (apiMode() ? 'Sign in to save changes for the team' : 'Set up GitHub sync to share changes with your team');
     } else {
       pill.classList.add('ok');
-      $('#syncText').textContent = hasGithub() ? 'Synced with GitHub' : 'Up to date';
+      $('#syncText').textContent = apiMode() ? (state.session ? 'All changes saved' : 'View only · Sign in to edit') : (hasGithub() ? 'Synced with GitHub' : 'Up to date');
       pill.title = 'Shared data file is up to date';
     }
     $('#lastUpdated').textContent = state.baseUpdatedAt ? `Shared data updated ${new Date(state.baseUpdatedAt).toLocaleString()}` : '';
@@ -525,7 +547,7 @@
     if (state.loadError) {
       b.className = 'banner warn'; b.hidden = false;
       b.innerHTML = `<span>${esc(state.loadError)}</span><button class="btn btn-sm" data-action="import-excel">Import Excel…</button>`;
-    } else if (dirtyCount() && !hasGithub()) {
+    } else if (dirtyCount() && !hasGithub() && !apiMode()) {
       b.className = 'banner'; b.hidden = false;
       b.innerHTML = `<span><b>Not saved to GitHub yet.</b> Your edits are only in this browser, so the team can't see them. Connect GitHub once (paste a token) and click “Save to GitHub”.</span><button class="btn btn-sm btn-primary" data-action="github">Connect GitHub</button><button class="btn btn-sm btn-ghost" data-action="export-json">Download backup</button>`;
     } else b.hidden = true;
@@ -797,6 +819,7 @@
   const getPost = id => state.posts.find(p => p.id === id);
 
   function movePost(id, date, channel) {
+    if (!requireEdit()) return;
     const p = getPost(id); if (!p) return;
     const before = JSON.parse(JSON.stringify(p));
     if (p.date === date && (!channel || channel === p.channel)) return;
@@ -857,6 +880,7 @@
 
   $('#postForm').addEventListener('submit', e => {
     e.preventDefault();
+    if (!requireEdit()) return;
     const f = e.target;
     const title = M.cleanTitle(f.title.value);
     if (!title) { f.title.focus(); return; }
@@ -887,6 +911,7 @@
   $('#postForm').link.addEventListener('input', updateLinkHint);
   $('#btnOpenLink').addEventListener('click', () => { const v = $('#postForm').link.value.trim(); if (isUrl(v)) window.open(v, '_blank', 'noopener'); });
   $('#btnDelete').addEventListener('click', () => {
+    if (!requireEdit()) return;
     const id = editing.id; closeEditor();
     const p = removePost(id);
     if (p) toast('Post deleted', 'Undo', () => { state.posts.push(p); state.deleted.delete(p.id); state.changed.add(p.id); saveLocal(); renderAll(); });
@@ -1005,6 +1030,7 @@
   });
   $('#bulkForm').addEventListener('submit', e => {
     e.preventDefault();
+    if (!requireEdit()) return;
     const rows = bulkRows().map(bulkRead).filter(r => r.title);
     const bad = rows.find(r => r.link && !isUrl(r.link));
     if (bad) { toast(`Link for “${trunc(bad.title, 30)}” must start with https://`); return; }
@@ -1147,6 +1173,7 @@
   }
   $('#importForm').addEventListener('submit', e => {
     e.preventDefault();
+    if (!requireEdit()) { $('#importDialog').close(); return; }
     const pi = pendingImport; pendingImport = null;
     $('#importDialog').close();
     if (!pi) return;
@@ -1258,7 +1285,7 @@
   });
   $('#btnNew').addEventListener('click', () => openEditor(null, { date: state.ui.view === 'calendar' && state.ui.calMonth !== THIS_MONTH ? `${state.ui.calMonth}-01` : TODAY }));
   $('#btnExport').addEventListener('click', openExport);
-  $('#syncPill').addEventListener('click', () => (dirtyCount() && hasGithub() ? saveToGithub() : openGithub()));
+  $('#syncPill').addEventListener('click', () => (dirtyCount() && hasGithub() ? saveToGithub() : (apiMode() ? (state.session ? openAccountMenu() : openLogin()) : openGithub())));
   $('#calPrev').addEventListener('click', () => { state.ui.calMonth = addMonths(state.ui.calMonth, -1); state.expanded.clear(); renderCalendar(); });
   $('#calNext').addEventListener('click', () => { state.ui.calMonth = addMonths(state.ui.calMonth, 1); state.expanded.clear(); renderCalendar(); });
   $('#calToday').addEventListener('click', () => { state.ui.calMonth = THIS_MONTH; renderCalendar(); });
@@ -1278,6 +1305,11 @@
     else if (a === 'import-json') $('#fileJson').click();
     else if (a === 'export-json') download(new Blob([JSON.stringify(buildDoc(state.posts), null, 1)], { type: 'application/json' }), `media-plan-backup-${TODAY}.json`);
     else if (a === 'github') openGithub();
+    else if (a === 'login') openLogin();
+    else if (a === 'logout') logout();
+    else if (a === 'password') openPassword(false);
+    else if (a === 'users') openUsers();
+    else if (a === 'profile') openProfile();
     else if (a === 'activity') openActivity();
     else if (a === 'reload') loadData();
     else if (a === 'discard') {
@@ -1332,6 +1364,7 @@
   document.querySelector('main').addEventListener('submit', e => {
     const f = e.target.closest('[data-linkform]'); if (!f) return;
     e.preventDefault();
+    if (!requireEdit()) return;
     const url = f.querySelector('input').value.trim();
     if (!isUrl(url)) { toast('Enter a full URL starting with https://'); return; }
     const p = getPost(f.dataset.linkform); if (!p) return;
@@ -1344,6 +1377,7 @@
   });
   document.querySelector('main').addEventListener('change', e => {
     const s = e.target.closest('[data-status-for]'); if (!s) return;
+    if (!requireEdit()) { renderList(); return; }
     const p = getPost(s.dataset.statusFor); if (!p) return;
     upsert(Object.assign({}, p, { status: s.value }));
   });
@@ -1409,6 +1443,226 @@
   setInterval(pollRemote, POLL_MS);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) pollRemote(); });
 
+
+  // ------------------------------------------------------------ sign-in (login service)
+  async function api(path, opts = {}) {
+    const headers = { 'Content-Type': 'application/json' };
+    if (state.session && state.session.token && !opts.noAuth) headers.Authorization = `Bearer ${state.session.token}`;
+    let res;
+    try {
+      res = await fetch(API + path, { method: opts.method || 'GET', headers, body: opts.body ? JSON.stringify(opts.body) : undefined });
+    } catch (e) { throw new Error('Could not reach the login service. Check your internet connection.'); }
+    const j = await res.json().catch(() => ({}));
+    if (res.status === 401 && !opts.noAuth && state.session) { setSession(null); toast(j.error || 'Please sign in again.'); }
+    if (!res.ok) throw new Error(j.error || `Error ${res.status}`);
+    return j;
+  }
+  function setSession(sess) {
+    state.session = sess;
+    if (sess) lsSet(LS_SESSION, sess); else { try { localStorage.removeItem(LS_SESSION); } catch (e) { /* ignore */ } }
+    renderAccount(); renderAll();
+  }
+  const canEdit = () => !apiMode() || hasGithub();
+  function requireEdit() {
+    if (canEdit()) return true;
+    if (state.session && state.session.user && state.session.user.mustChange) openPassword(true);
+    else openLogin('Sign in to add or change posts.');
+    return false;
+  }
+  function initials(name) { return String(name || '?').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || '?'; }
+  function renderAccount() {
+    const wrap = $('#accountWrap');
+    if (!apiMode()) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    $$('[data-action="github"]').forEach(b => { b.hidden = true; });
+    const u = state.session && state.session.user;
+    const btn = $('#btnAccount');
+    if (!u) {
+      btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg> Sign in';
+      btn.classList.remove('signed');
+    } else {
+      btn.innerHTML = `<span class="avatar">${esc(initials(u.name))}</span><span class="acct-name">${esc(u.name)}</span>${u.role === 'admin' ? '<span class="role-tag">Admin</span>' : ''}`;
+      btn.classList.add('signed');
+      $('#acctInfo').innerHTML = `<b>${esc(u.name)}</b><span class="muted">${esc(u.email)}</span><span class="muted">${u.role === 'admin' ? 'Admin' : 'Editor'}</span>`;
+      $('#acctUsers').hidden = u.role !== 'admin';
+    }
+    $('#btnNew').title = u ? 'Add a post' : 'Sign in to add posts';
+  }
+  function openAccountMenu() { const m = $('#accountMenu'); m.hidden = false; $('#btnAccount').setAttribute('aria-expanded', 'true'); }
+  $('#btnAccount').addEventListener('click', e => {
+    e.stopPropagation();
+    if (!state.session) { openLogin(); return; }
+    const m = $('#accountMenu'); m.hidden = !m.hidden; $('#btnAccount').setAttribute('aria-expanded', String(!m.hidden));
+  });
+  document.addEventListener('click', e => { const m = $('#accountMenu'); if (m && !m.hidden && !e.target.closest('#accountWrap')) m.hidden = true; });
+  $('#accountMenu').addEventListener('click', e => { if (e.target.closest('[data-action]')) $('#accountMenu').hidden = true; });
+
+  function openLogin(reason) {
+    if (!apiMode()) { openGithub(); return; }
+    const f = $('#loginForm');
+    $('#loginReason').textContent = reason || 'Sign in with the email your admin added.';
+    $('#loginError').textContent = '';
+    f.password.value = '';
+    if (!f.email.value) f.email.value = lsGet('mpc.v1.lastEmail', '') || '';
+    $('#loginDialog').showModal();
+    setTimeout(() => (f.email.value ? f.password : f.email).focus(), 30);
+  }
+  $('#loginForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target, btn = f.querySelector('[type=submit]');
+    $('#loginError').textContent = '';
+    btn.disabled = true; btn.textContent = 'Signing in…';
+    try {
+      const r = await api('/api/login', { method: 'POST', body: { email: f.email.value.trim(), password: f.password.value }, noAuth: true });
+      lsSet('mpc.v1.lastEmail', f.email.value.trim());
+      setSession({ token: r.token, user: r.user });
+      $('#loginDialog').close();
+      if (r.user.mustChange) openPassword(true);
+      else { toast(`Welcome, ${r.user.name}`); if (dirtyCount()) scheduleSync(); }
+    } catch (err) { $('#loginError').textContent = err.message; }
+    btn.disabled = false; btn.textContent = 'Sign in';
+  });
+  function logout() {
+    if (dirtyCount() && !confirmLeave()) return;
+    setSession(null);
+    toast('Signed out');
+  }
+  function confirmLeave() {
+    // unsaved local changes stay in this browser; just inform
+    toast(`You have ${plural(dirtyCount(), 'unsaved change')} – they stay in this browser until someone signs in here again.`);
+    return true;
+  }
+
+  function openPassword(required) {
+    const f = $('#passwordForm');
+    f.reset();
+    const u = state.session && state.session.user;
+    $('#pwTitle').textContent = required ? 'Set your password' : 'Change password';
+    $('#pwIntro').textContent = required ? 'Welcome! Choose your own password (at least 8 characters). You can also check how your name is shown in the change history.' : 'Choose a new password (at least 8 characters).';
+    $('#pwCurrentWrap').hidden = !!required;
+    $('#pwNameWrap').hidden = !required;
+    f.name.value = u ? u.name : '';
+    $('#pwError').textContent = '';
+    $('#passwordDialog').dataset.required = required ? '1' : '';
+    $('#passwordDialog').showModal();
+  }
+  $('#passwordDialog').addEventListener('cancel', e => { if ($('#passwordDialog').dataset.required) { e.preventDefault(); } });
+  $('#passwordForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target;
+    if (f.next.value.length < 8) { $('#pwError').textContent = 'Use at least 8 characters.'; return; }
+    if (f.next.value !== f.confirm.value) { $('#pwError').textContent = 'The two passwords do not match.'; return; }
+    try {
+      const r = await api('/api/password', { method: 'POST', body: { current: f.current.value, next: f.next.value, name: f.name.value.trim() } });
+      setSession({ token: r.token, user: r.user });
+      $('#passwordDialog').dataset.required = '';
+      $('#passwordDialog').close();
+      toast('Password saved – you can now add and edit posts');
+      if (dirtyCount()) scheduleSync();
+    } catch (err) { $('#pwError').textContent = err.message; }
+  });
+  $('#pwCancel').addEventListener('click', () => {
+    if ($('#passwordDialog').dataset.required) { setSession(null); }
+    $('#passwordDialog').close();
+  });
+
+  function openProfile() {
+    const u = state.session && state.session.user; if (!u) return;
+    $('#profileForm').name.value = u.name;
+    $('#profileDialog').showModal();
+  }
+  $('#profileForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    try {
+      const r = await api('/api/profile', { method: 'POST', body: { name: e.target.name.value.trim() } });
+      setSession(Object.assign({}, state.session, { user: r.user }));
+      $('#profileDialog').close(); toast('Name updated');
+    } catch (err) { toast(err.message); }
+  });
+
+  // ---------- admin: manage users
+  let usersList = [];
+  async function openUsers() {
+    $('#usersDialog').showModal();
+    $('#newUserResult').hidden = true;
+    await loadUsersList();
+  }
+  async function loadUsersList() {
+    $('#usersBody').innerHTML = '<tr><td colspan="5" class="empty">Loading…</td></tr>';
+    try { usersList = (await api('/api/users')).users; renderUsers(); }
+    catch (err) { $('#usersBody').innerHTML = `<tr><td colspan="5" class="empty">${esc(err.message)}</td></tr>`; }
+  }
+  function renderUsers() {
+    const me = state.session && state.session.user ? state.session.user.email : '';
+    const act = usersList.filter(u => u.active).length;
+    $('#usersCount').textContent = `${usersList.length} ${usersList.length === 1 ? 'person' : 'people'} · ${act} active`;
+    $('#usersBody').innerHTML = usersList.map(u => {
+      const self = u.email === me;
+      return `<tr data-email="${esc(u.email)}" class="${u.active ? '' : 'inactive'}">
+        <td><b>${esc(u.name)}</b>${self ? ' <span class="muted">(you)</span>' : ''}<div class="muted small">${esc(u.email)}</div>${u.mustChange ? '<div class="muted small">Has not set a password yet</div>' : ''}</td>
+        <td><select data-u-role ${self ? 'disabled' : ''} aria-label="Role"><option value="editor"${u.role === 'editor' ? ' selected' : ''}>Editor</option><option value="admin"${u.role === 'admin' ? ' selected' : ''}>Admin</option></select></td>
+        <td><button type="button" class="toggle ${u.active ? 'on' : ''}" data-u-active ${self ? 'disabled' : ''} aria-pressed="${u.active}" title="${u.active ? 'Click to deactivate' : 'Click to activate'}"><span></span>${u.active ? 'Active' : 'Inactive'}</button></td>
+        <td><button type="button" class="btn btn-sm" data-u-reset>Reset password</button></td>
+        <td>${self ? '' : '<button type="button" class="btn btn-sm btn-danger-ghost" data-u-del>Remove</button>'}</td>
+      </tr>`;
+    }).join('') || '<tr><td colspan="5" class="empty">No people yet. Add the first email above.</td></tr>';
+  }
+  function showTempPassword(email, pw, intro) {
+    const box = $('#newUserResult');
+    box.innerHTML = `<div><b>${esc(intro)}</b></div>
+      <div>Email: <code>${esc(email)}</code> · Temporary password: <code class="pw">${esc(pw)}</code>
+      <button type="button" class="btn btn-sm" data-copy-pw>Copy login details</button></div>
+      <div class="muted small">Share this with the person (e.g. on Teams). They'll choose their own password at first sign-in. It isn't shown again.</div>`;
+    box.querySelector('[data-copy-pw]').onclick = () => copyText(`Media Plan Calendar\n${location.origin}${location.pathname}\nEmail: ${email}\nTemporary password: ${pw}`, 'Login details copied');
+    box.hidden = false;
+  }
+  $('#newUserForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target, btn = f.querySelector('[type=submit]');
+    btn.disabled = true;
+    try {
+      const r = await api('/api/users', { method: 'POST', body: { email: f.email.value.trim(), name: f.name.value.trim(), role: f.role.value } });
+      showTempPassword(r.user.email, r.tempPassword, `${r.user.name} added`);
+      f.reset(); await loadUsersList();
+    } catch (err) { toast(err.message); }
+    btn.disabled = false;
+  });
+  $('#usersBody').addEventListener('click', async e => {
+    const tr = e.target.closest('tr[data-email]'); if (!tr) return;
+    const email = tr.dataset.email; const u = usersList.find(x => x.email === email);
+    try {
+      if (e.target.closest('[data-u-active]')) {
+        const r = await api('/api/users', { method: 'PATCH', body: { email, active: !u.active } });
+        toast(`${r.user.name} is now ${r.user.active ? 'active' : 'inactive'}`); await loadUsersList();
+      } else if (e.target.closest('[data-u-reset]')) {
+        const r = await api('/api/users', { method: 'PATCH', body: { email, resetPassword: true } });
+        showTempPassword(email, r.tempPassword, `New temporary password for ${r.user.name}`); await loadUsersList();
+      } else if (e.target.closest('[data-u-del]')) {
+        const b = e.target.closest('[data-u-del]');
+        if (b.dataset.confirm !== '1') { b.dataset.confirm = '1'; b.textContent = 'Click again to remove'; setTimeout(() => { b.dataset.confirm = ''; b.textContent = 'Remove'; }, 4000); return; }
+        await api('/api/users', { method: 'DELETE', body: { email } });
+        toast(`${u.name} removed`); await loadUsersList();
+      }
+    } catch (err) { toast(err.message); }
+  });
+  $('#usersBody').addEventListener('change', async e => {
+    const sel = e.target.closest('[data-u-role]'); if (!sel) return;
+    const email = sel.closest('tr').dataset.email;
+    try { const r = await api('/api/users', { method: 'PATCH', body: { email, role: sel.value } }); toast(`${r.user.name} is now ${r.user.role === 'admin' ? 'an admin' : 'an editor'}`); await loadUsersList(); }
+    catch (err) { toast(err.message); loadUsersList(); }
+  });
+
+  async function initSession() {
+    renderAccount();
+    if (!apiMode() || !state.session) return;
+    try {
+      const r = await api('/api/me');
+      setSession(Object.assign({}, state.session, { user: r.user }));
+      if (r.user.mustChange) openPassword(true);
+    } catch (e) { /* offline or signed out – handled in api() */ }
+  }
+
   if (!window.Chart) console.warn('Chart.js not loaded – charts disabled');
+  initSession();
   loadData();
 })();
