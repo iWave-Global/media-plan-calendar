@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:39:23.742Z",
+ "updatedAt": "2026-12-09T04:38:01.254Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6867,52 +6867,20 @@
    "notes": ""
   },
   {
-   "id": "pmx91vp1osi2ut",
-   "date": "2026-12-04",
+   "id": "pmxflutw1zarzy",
+   "date": "2026-12-09",
    "endDate": "",
-   "channel": "Events",
-   "title": "amd",
-   "type": "Event",
-   "topics": [
-    "AMD Zynq MPSoC"
-   ],
-   "status": "planned",
-   "link": "",
-   "notes": "",
-   "month": "2026-12",
-   "updatedAt": "2026-12-04T13:59:49.220Z"
-  },
-  {
-   "id": "pmxfmjz2yejtaq",
-   "date": "2026-12-09",
-   "endDate": "2026-12-24",
    "channel": "Social Media",
-   "title": "DSDSD",
-   "type": "Email",
+   "title": "AMD Post",
+   "type": "Post",
    "topics": [
-    "MediaTek"
+    "AMD Versal"
    ],
    "status": "planned",
    "link": "",
    "notes": "",
    "month": "2026-12",
-   "updatedAt": "2026-12-09T04:25:14.467Z"
-  },
-  {
-   "id": "pmxfn071k1m9ky",
-   "date": "2026-12-09",
-   "endDate": "2026-12-10",
-   "channel": "Email Campaign",
-   "title": "GG",
-   "type": "Email",
-   "topics": [
-    "AMD Zynq MPSoC"
-   ],
-   "status": "planned",
-   "link": "",
-   "notes": "",
-   "month": "2026-12",
-   "updatedAt": "2026-12-09T04:37:58.570Z"
+   "updatedAt": "2026-12-09T04:05:48.517Z"
   },
   {
    "id": "pmxfmwysy0m2v2",
@@ -6929,25 +6897,124 @@
    "notes": "",
    "month": "2026-12",
    "updatedAt": "2026-12-09T04:35:39.076Z"
-  },
-  {
-   "id": "pmx91fee2zhj2i",
-   "date": "2026-12-17",
-   "endDate": "",
-   "channel": "Events",
-   "title": "AMD Versal",
-   "type": "Article",
-   "topics": [
-    "AMD Versal"
-   ],
-   "status": "planned",
-   "link": "",
-   "notes": "",
-   "month": "2026-12",
-   "updatedAt": "2026-12-04T13:47:13.667Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxflutw1zarzy",
+   "title": "AMD Post",
+   "date": "2026-12-09",
+   "channel": "Social Media",
+   "id": "amxfn0nc30",
+   "at": "2026-12-09T04:38:01.251Z",
+   "by": "Dinoop"
+  },
+  {
+   "action": "deleted",
+   "snapshot": {
+    "id": "pmxfmjz2yejtaq",
+    "date": "2026-12-09",
+    "endDate": "2026-12-24",
+    "channel": "Social Media",
+    "title": "DSDSD",
+    "type": "Email",
+    "topics": [
+     "MediaTek"
+    ],
+    "status": "planned",
+    "link": "",
+    "notes": "",
+    "month": "2026-12",
+    "updatedAt": "2026-12-09T04:25:14.467Z"
+   },
+   "postId": "pmxfmjz2yejtaq",
+   "title": "DSDSD",
+   "date": "2026-12-09",
+   "channel": "Social Media",
+   "id": "amxfn0nc31",
+   "at": "2026-12-09T04:38:01.251Z",
+   "by": "Dinoop"
+  },
+  {
+   "action": "deleted",
+   "snapshot": {
+    "id": "pmxfn071k1m9ky",
+    "date": "2026-12-09",
+    "endDate": "2026-12-10",
+    "channel": "Email Campaign",
+    "title": "GG",
+    "type": "Email",
+    "topics": [
+     "AMD Zynq MPSoC"
+    ],
+    "status": "planned",
+    "link": "",
+    "notes": "",
+    "month": "2026-12",
+    "updatedAt": "2026-12-09T04:37:58.570Z"
+   },
+   "postId": "pmxfn071k1m9ky",
+   "title": "GG",
+   "date": "2026-12-09",
+   "channel": "Email Campaign",
+   "id": "amxfn0nc32",
+   "at": "2026-12-09T04:38:01.251Z",
+   "by": "Dinoop"
+  },
+  {
+   "action": "deleted",
+   "snapshot": {
+    "id": "pmx91vp1osi2ut",
+    "date": "2026-12-04",
+    "endDate": "",
+    "channel": "Events",
+    "title": "amd",
+    "type": "Event",
+    "topics": [
+     "AMD Zynq MPSoC"
+    ],
+    "status": "planned",
+    "link": "",
+    "notes": "",
+    "month": "2026-12",
+    "updatedAt": "2026-12-04T13:59:49.220Z"
+   },
+   "postId": "pmx91vp1osi2ut",
+   "title": "amd",
+   "date": "2026-12-04",
+   "channel": "Events",
+   "id": "amxfn0nc33",
+   "at": "2026-12-09T04:38:01.251Z",
+   "by": "Dinoop"
+  },
+  {
+   "action": "deleted",
+   "snapshot": {
+    "id": "pmx91fee2zhj2i",
+    "date": "2026-12-17",
+    "endDate": "",
+    "channel": "Events",
+    "title": "AMD Versal",
+    "type": "Article",
+    "topics": [
+     "AMD Versal"
+    ],
+    "status": "planned",
+    "link": "",
+    "notes": "",
+    "month": "2026-12",
+    "updatedAt": "2026-12-04T13:47:13.667Z"
+   },
+   "postId": "pmx91fee2zhj2i",
+   "title": "AMD Versal",
+   "date": "2026-12-17",
+   "channel": "Events",
+   "id": "amxfn0nc34",
+   "at": "2026-12-09T04:38:01.251Z",
+   "by": "Dinoop"
+  },
   {
    "action": "edited",
    "changes": [
