@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:42:16.065Z",
+ "updatedAt": "2026-12-09T12:25:59.630Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6870,20 +6870,22 @@
    "notes": ""
   },
   {
-   "id": "pmxflutw1zarzy",
-   "date": "2026-12-09",
+   "id": "pmxg3ozij275tb",
+   "date": "2026-12-02",
    "endDate": "",
    "channel": "Social Media",
-   "title": "AMD Post",
-   "type": "Post",
+   "title": "Advancing Defence & Electronic Warfare with Agilex® 9 Direct RF Technology! Modern defence applications demand high-performance signal processing,",
+   "type": "Case Study",
    "topics": [
-    "AMD Versal"
+    "RFSoC & SDR",
+    "Altera Agilex",
+    "Defense & Aerospace"
    ],
-   "status": "planned",
-   "link": "",
+   "status": "published",
+   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7533882793211219968",
    "notes": "",
    "month": "2026-12",
-   "updatedAt": "2026-12-09T04:05:48.517Z"
+   "updatedAt": "2026-12-09T12:25:39.797Z"
   },
   {
    "id": "pmxfmwysy0m2v2",
@@ -6919,6 +6921,43 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg3ozij275tb",
+   "title": "Advancing Defence & Electronic Warfare with Agilex® 9 Direct RF Technology! Modern defence applications demand high-performance signal processing,",
+   "date": "2026-12-02",
+   "channel": "Social Media",
+   "id": "amxg3qgqy0",
+   "at": "2026-12-09T12:25:59.626Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "deleted",
+   "snapshot": {
+    "id": "pmxflutw1zarzy",
+    "date": "2026-12-09",
+    "endDate": "",
+    "channel": "Social Media",
+    "title": "AMD Post",
+    "type": "Post",
+    "topics": [
+     "AMD Versal"
+    ],
+    "status": "planned",
+    "link": "",
+    "notes": "",
+    "month": "2026-12",
+    "updatedAt": "2026-12-09T04:05:48.517Z"
+   },
+   "postId": "pmxflutw1zarzy",
+   "title": "AMD Post",
+   "date": "2026-12-09",
+   "channel": "Social Media",
+   "id": "amxg3qgqy1",
+   "at": "2026-12-09T12:25:59.626Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
