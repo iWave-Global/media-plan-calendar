@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T12:27:10.701Z",
+ "updatedAt": "2026-12-09T12:28:51.181Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6906,6 +6906,23 @@
    "updatedAt": "2026-12-09T12:27:08.101Z"
   },
   {
+   "id": "pmxg3t945xm5la",
+   "date": "2026-12-09",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "✈️ Powering Next-Generation Avionics with iWave’s ARINC 818 IP Core Enabling reliable, high-speed video communication for mission-critical aerospace and defence applications.",
+   "type": "Article",
+   "topics": [
+    "Defense & Aerospace",
+    "IP Cores"
+   ],
+   "status": "published",
+   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7535695601976651776",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:28:48.438Z"
+  },
+  {
    "id": "pmxfmwysy0m2v2",
    "date": "2026-12-09",
    "endDate": "",
@@ -6939,6 +6956,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg3t945xm5la",
+   "title": "✈️ Powering Next-Generation Avionics with iWave’s ARINC 818 IP Core Enabling reliable, high-speed video communication for mission-critical aerospace and defence applications.",
+   "date": "2026-12-09",
+   "channel": "Social Media",
+   "id": "amxg3u54d0",
+   "at": "2026-12-09T12:28:51.181Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
