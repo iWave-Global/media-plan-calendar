@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:39:18.351Z",
+ "updatedAt": "2026-12-09T04:39:23.742Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -5493,9 +5493,10 @@
    "topics": [
     "AMD Versal"
    ],
-   "status": "planned",
+   "status": "published",
    "link": "",
-   "notes": ""
+   "notes": "",
+   "updatedAt": "2026-12-09T04:39:17.572Z"
   },
   {
    "id": "pu3wkyi4jud",
@@ -6947,6 +6948,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published"
+   ],
+   "postId": "pxbaqsy5kg6",
+   "title": "Versal premium Gen2",
+   "date": "2026-08-04",
+   "channel": "Short Videos",
+   "id": "amxfn2ezh0",
+   "at": "2026-12-09T04:39:23.741Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
