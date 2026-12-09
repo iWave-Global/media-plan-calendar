@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:39:13.701Z",
+ "updatedAt": "2026-12-09T04:39:18.351Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -5538,9 +5538,10 @@
    "topics": [
     "RFSoC & SDR"
    ],
-   "status": "planned",
+   "status": "published",
    "link": "",
-   "notes": ""
+   "notes": "",
+   "updatedAt": "2026-12-09T04:39:13.987Z"
   },
   {
    "id": "p42i83c5sii",
@@ -6946,6 +6947,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published"
+   ],
+   "postId": "p282kot2uyaz",
+   "title": "RFSoC MATLAB",
+   "date": "2026-08-06",
+   "channel": "Short Videos",
+   "id": "amxfn2atr0",
+   "at": "2026-12-09T04:39:18.351Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
