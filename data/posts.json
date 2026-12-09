@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:35:41.309Z",
+ "updatedAt": "2026-12-09T04:38:00.810Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6896,6 +6896,22 @@
    "updatedAt": "2026-12-09T04:25:14.467Z"
   },
   {
+   "id": "pmxfn071k1m9ky",
+   "date": "2026-12-09",
+   "endDate": "2026-12-10",
+   "channel": "Email Campaign",
+   "title": "GG",
+   "type": "Email",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T04:37:58.570Z"
+  },
+  {
    "id": "pmxfmwysy0m2v2",
    "date": "2026-12-09",
    "endDate": "",
@@ -6929,6 +6945,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxfn071k1m9ky",
+   "title": "GG",
+   "date": "2026-12-09",
+   "channel": "Email Campaign",
+   "id": "amxfn0mzu0",
+   "at": "2026-12-09T04:38:00.810Z",
+   "by": "Devi Priya"
+  },
   {
    "action": "added",
    "changes": [],
