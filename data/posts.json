@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T12:25:59.630Z",
+ "updatedAt": "2026-12-09T12:27:10.701Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6888,6 +6888,24 @@
    "updatedAt": "2026-12-09T12:25:39.797Z"
   },
   {
+   "id": "pmxg3rbr2xq4el",
+   "date": "2026-12-04",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "The iG-G86M is iWave Versal™ Premium Gen 2 System on Module (hashtag#SoM), built for PCIe Gen6, 112G PAM4 and 400G Ethernet designs in networking, aerospace,",
+   "type": "Video",
+   "topics": [
+    "AMD Versal",
+    "SmartNIC & Networking",
+    "Defense & Aerospace"
+   ],
+   "status": "published",
+   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7534614660503928833",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:27:08.101Z"
+  },
+  {
    "id": "pmxfmwysy0m2v2",
    "date": "2026-12-09",
    "endDate": "",
@@ -6921,6 +6939,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg3rbr2xq4el",
+   "title": "The iG-G86M is iWave Versal™ Premium Gen 2 System on Module (hashtag#SoM), built for PCIe Gen6, 112G PAM4 and 400G Ethernet designs in networking, aerospace,",
+   "date": "2026-12-04",
+   "channel": "Social Media",
+   "id": "amxg3rzl90",
+   "at": "2026-12-09T12:27:10.700Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
