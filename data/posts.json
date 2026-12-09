@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:41:55.994Z",
+ "updatedAt": "2026-12-09T04:42:16.065Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -4939,9 +4939,10 @@
     "RFSoC & SDR",
     "AMD Versal"
    ],
-   "status": "planned",
+   "status": "published",
    "link": "",
-   "notes": ""
+   "notes": "",
+   "updatedAt": "2026-12-09T04:42:13.723Z"
   },
   {
    "id": "p1w0hyiuievg",
@@ -6918,6 +6919,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published"
+   ],
+   "postId": "pz3h5nynwdy",
+   "title": "Versal RF",
+   "date": "2026-07-02",
+   "channel": "Short Videos",
+   "id": "amxfn63y90",
+   "at": "2026-12-09T04:42:16.065Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
