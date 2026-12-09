@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T12:29:11.769Z",
+ "updatedAt": "2026-12-09T12:38:10.000Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6939,6 +6939,57 @@
    "updatedAt": "2026-12-09T04:35:39.076Z"
   },
   {
+   "id": "pmxg464viripzw",
+   "date": "2026-12-10",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🔐 LoRaWAN Security: Building Reliable and Secure IoT Sensor Networks",
+   "type": "Article",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🔐 LoRaWAN Security: Building Reliable and Secure IoT Sensor Networks\n\nFrom smart agriculture to industrial metering and smart cities, LoRaWAN connects thousands of low-power sensors over long distances. But at that scale, security and reliability have to be designed in from day one.\n\nOur latest article explains how to get both right:\n\n🔹 Two-layer AES-128 security – network and application sessions are encrypted independently\n🔹 OTAA over ABP – session keys are created at join time, not pre-stored on the device\n🔹 Replay protection with DevNonce and frame counters\n🔹 RSSI + SNR together – why signal strength alone can hide interference\n🔹 Smarter spreading factors and ADR – balancing range, battery life and capacity\n\nFeatured: iWave's LoRaWAN Gateway – 8-channel LoRaWAN concentrator, NXP i.MX 93, LTE / Wi-Fi 6 / BT 5.3 and TPM 2.0 security, rated −40 °C to +80 °C.\n\n🔗 Read the full article: https://iwave-global.com/articles/lorawan-security/\n\n#iWaveGlobal #LoRaWAN #IoTSecurity #IoT #WirelessSensorNetworks #SmartCities #IndustrialIoT #EmbeddedSystems",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vii9bau",
+   "date": "2026-12-11",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🛰️ Space-Ready AI at the Edge: iWave Versal™ AI Edge XQR System on Module",
+   "type": "Post",
+   "topics": [
+    "AMD Versal",
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🛰️ Space-Ready AI at the Edge: iWave Versal™ AI Edge XQR System on Module\n\nSatellites and lunar missions need to process data on board – not wait for a downlink. iWave's Versal™ AI Edge XQR SoM brings radiation-tolerant AI compute to space in a compact, ready-to-integrate module.\n\n🔹 AMD Versal™ AI Edge XQRVE2302 (SSRA784 package)\n🔹 34 AIE-ML tiles + dual Arm® Cortex®-A72 and dual Cortex-R5F\n🔹 Up to 329K system logic cells\n🔹 Radiation tolerance: TID up to 120 krad (Si), SEL 80 MeV·cm²/mg, SEU 60 MeV·cm²/mg\n🔹 4GB DDR4 (up to 8GB), 32GB eMMC, 8 GTYP transceivers at 26.5625 Gbps\n🔹 −55 °C to +125 °C, MIL-STD-883E Group B, D & E compliant\n\nIdeal for on-board image processing, earth observation, autonomous navigation and payload data handling.\n\n🔗 Explore the SoM: https://iwave-global.com/product/versal-ai-edge-xqr-system-on-module/\n\n#iWaveGlobal #SpaceTech #Satellite #AMDVersal #SystemOnModule #EdgeAI #RadiationTolerant #NewSpace",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vi9jrv1",
+   "date": "2026-12-14",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "⚛️ Case Study: Versal™ RF System on Module for Quantum Computing",
+   "type": "Case Study",
+   "topics": [
+    "AMD Versal",
+    "RFSoC & SDR",
+    "Quantum & HPC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "⚛️ Case Study: Versal™ RF System on Module for Quantum Computing\n\nControlling and reading out qubits takes precise microwave signals, fast acquisition and real-time processing – all tightly synchronised. iWave's Versal™ RF SoM (iG-G80M) puts all of it on one proven building block.\n\n🔹 Up to 16 ADC channels at 32 GSPS for high-speed readout\n🔹 Up to 16 DAC channels at 16 GSPS for qubit control signals\n🔹 RF input/output up to 18 GHz\n🔹 Programmable logic + DSP engines for real-time processing\n🔹 24GB LPDDR5x, PCIe Gen5 x4 for ultra-fast data transfer\n🔹 Compatible with VR1952 / VR1902 / VR1652 / VR1502\n\nRF routing, PI/SI and RF performance are already handled by iWave – so quantum teams can focus on control algorithms, not board design.\n\n🔗 Read the case study: https://iwave-global.com/case-study/versal-rf-som-for-quantum-computing/\n\n#iWaveGlobal #QuantumComputing #VersalRF #AMDVersal #RFDesign #SystemOnModule #FPGA #CaseStudy",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
    "id": "pmxfn3br6gk39a",
    "date": "2026-12-14",
    "endDate": "2026-12-15",
@@ -6953,9 +7004,236 @@
    "notes": "",
    "month": "2026-12",
    "updatedAt": "2026-12-09T04:40:40.612Z"
+  },
+  {
+   "id": "pmxg464vir6421",
+   "date": "2026-12-16",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🩺 Robotic Surgery AI: Low-Latency Video Capture with HDMI 2.1 Frame Grabber",
+   "type": "Article",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🩺 Robotic Surgery AI: Low-Latency Video Capture with HDMI 2.1 Frame Grabber\n\nIn robotic surgery, the video path is the surgeon's eyes. Adding AI – highlighting critical anatomy or tracking an instrument tip – means a neural network sits between the endoscope and the display, and every millisecond counts.\n\nOur latest article shows how the iWave HDMI 2.1 8K / 4K Frame Grabber removes the overhead:\n\n🔹 Captures endoscope video over HDMI and processes it in the FPGA\n🔹 NVIDIA GPUDirect for Video – frames go straight to GPU-accessible memory\n🔹 Shared pinned buffer + PCIe DMA – fewer CPU copies, less waiting\n🔹 Ready for NVIDIA DeepStream, Holoscan and TensorRT\n🔹 Real-time AI overlays for anatomy detection and instrument tracking\n\n🔗 Read the full article: https://iwave-global.com/articles/hdmi-2-1-frame-grabber-for-robotic-surgery/\n\n#iWaveGlobal #RoboticSurgery #MedicalImaging #HealthcareAI #FrameGrabber #NVIDIA #FPGA #HDMI21",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vi188jg",
+   "date": "2026-12-18",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🛡️ MIL-Grade AI Inference: iWave Versal™ AI Edge XQ System on Module",
+   "type": "Post",
+   "topics": [
+    "AMD Versal",
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🛡️ MIL-Grade AI Inference: iWave Versal™ AI Edge XQ System on Module\n\nDefence platforms need AI that is secure, deterministic and built to survive harsh environments. The iWave Versal™ AI Edge XQ SoM – MIL Grade delivers exactly that.\n\n🔹 Compatible with AMD XQVE2302, XQVE2102 & XQVM1102 devices\n🔹 Up to 34 AIE-ML tiles for real-time AI and signal processing\n🔹 Dual Arm® Cortex®-A72 + dual Cortex-R5F for real-time control\n🔹 4GB LPDDR4 with 8-bit ECC (up to 8GB), 32GB eMMC, 256MB QSPI\n🔹 Up to 8 GTYP transceivers at 26.5625 Gbps\n🔹 −55 °C to +125 °C operation, REACH & RoHS3 compliant\n\nBuilt for radar, EW, ISR, target recognition and UAV autonomy.\n\n🔗 Explore the SoM: https://iwave-global.com/product/versal-ai-edge-xq-system-on-module-mil-grade/\n\n#iWaveGlobal #Defence #MilitaryGrade #AMDVersal #EdgeAI #SystemOnModule #Aerospace #EmbeddedSystems",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vip6yge",
+   "date": "2026-12-21",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "✈️ Case Study: 3U VPX Avionics Signal & Video Generation Module",
+   "type": "Case Study",
+   "topics": [
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "✈️ Case Study: 3U VPX Avionics Signal & Video Generation Module\n\niWave designed a dual 3U VPX Signal & Video Generation Module (SVGM) for mission-critical avionics – from hardware and FPGA to qualification and certification support.\n\n🔹 Dual 3U VPX: dedicated Main Processing and Graphics Processing modules\n🔹 AMD Artix™ UltraScale+™ FPGA, NXP T2 Series processor and AMD E9171 GPU\n🔹 2D/3D graphics, video scaling and symbology overlay\n🔹 ARINC 818, ARINC 429, AFDX, MIL-STD-1553B, Ethernet, RS232/RS422, LVDS\n🔹 VxWorks support, environmental qualification and long-term obsolescence support\n\nOne partner for the full journey: design, BSP and drivers, test setups, integration and certification documentation.\n\n🔗 Read the case study: https://iwave-global.com/case-study/3u-vpx-solution-for-avionics-signal-video-generation-module/\n\n#iWaveGlobal #Avionics #3UVPX #ARINC818 #MILSTD1553 #Aerospace #Defence #CaseStudy",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vi2x9ao",
+   "date": "2026-12-22",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "📡 Multi-Channel sFPDP PCIe Card: High-Speed FPGA-Based Data Acquisition",
+   "type": "Article",
+   "topics": [
+    "Defense & Aerospace",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "📡 Multi-Channel sFPDP PCIe Card: High-Speed FPGA-Based Data Acquisition\n\nIn radar, EW, telemetry and flight-test instrumentation, data must not only arrive – it must arrive on time. That's why sFPDP (VITA 17.1) is still trusted across aerospace and defence.\n\nOur latest article introduces the iWave 4-Channel sFPDP PCIe Card:\n\n🔹 4 independent sFPDP channels, each up to 8 Gbps\n🔹 PCIe Gen3 x8 with AMD QDMA – plenty of headroom for all channels\n🔹 Per-channel flow control and optional CRC checking\n🔹 Bi-directional: card-to-host and host-to-card on every channel\n🔹 Configurable 1.0625 to 8 Gbps, FHHL form factor, −40 °C to +85 °C\n\n🔗 Read the full article: https://iwave-global.com/articles/multi-channel-sfpdp-pcie-card-for-data-acquisition/\n\n#iWaveGlobal #sFPDP #DataAcquisition #Radar #ElectronicWarfare #FPGA #PCIe #Aerospace",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464vi3skyr",
+   "date": "2026-12-23",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🛡️ Rugged Compute for Defence: Zynq™ UltraScale+™ XQ MPSoC 19/11EG SoM – MIL Grade",
+   "type": "Post",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Defense & Aerospace"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🛡️ Rugged Compute for Defence: Zynq™ UltraScale+™ XQ MPSoC 19/11EG SoM – MIL Grade\n\nHigh-performance FPGA processing for systems that cannot fail. The iWave Zynq™ UltraScale+™ XQ MPSoC SoM is built for rugged defence and aerospace platforms.\n\n🔹 AMD XQ ZU19EG / ZU11EG (FFRC1760 package)\n🔹 Up to 1143K logic cells and 522K LUTs\n🔹 16 GTY (25.78 Gbps) + 32 GTH (12.5 Gbps) + 4 GTR transceivers, 174 IOs\n🔹 4GB DDR4 with ECC for PS + dual 4GB DDR4 for PL, 128GB eMMC\n🔹 Secure boot, TPM and watchdog; Linux, PYNQ, VxWorks and bare-metal\n🔹 −55 °C to +125 °C military temperature range\n\nIdeal for radar, EW, sensor fusion, mission computers and high-speed video processing.\n\n🔗 Explore the SoM: https://iwave-global.com/product/zynq-ultrascale-xq-mpsoc-19-11eg-system-on-module-mil-grade/\n\n#iWaveGlobal #ZynqUltraScale #MPSoC #MilitaryGrade #Defence #Aerospace #SystemOnModule #FPGA",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464viprawj",
+   "date": "2026-12-28",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🎯 One XMC Card, Four Protocols: Bridging Radar, EW and Avionics",
+   "type": "Article",
+   "topics": [
+    "Defense & Aerospace",
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🎯 One XMC Card, Four Protocols: Bridging Radar, EW and Avionics\n\nRadar, electronic warfare and avionics each rely on different links – Aurora, sFPDP, Ethernet, ARINC 818. Traditionally that means a different card for each, with more integration, qualification and obsolescence work.\n\nOur latest article shows how one FPGA-based XMC card covers them all:\n\n🔹 AMD Zynq™ UltraScale+™ MPSoC – ZU11EG / ZU17EG / ZU19EG\n🔹 Four SFP28 ports: 100/40/25GbE, Fibre Channel, Aurora and ARINC 818\n🔹 Ethernet, Aurora, sFPDP and ARINC 818 on a single hardware platform\n🔹 Change protocols by updating the FPGA configuration – no new hardware\n🔹 XMC 2.0 single-width, P15/P16 connectors, PCIe Gen3 x16, ECC DDR4\n\n🔗 Read the full article: https://iwave-global.com/articles/fpga-based-xmc-card-for-radar-ew-and-avoincs/\n\n#iWaveGlobal #XMC #Radar #ElectronicWarfare #Avionics #ARINC818 #FPGA #Defence",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxg464viog7o4",
+   "date": "2026-12-30",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "🔬 Case Study: 24-Camera Microscopy & Medical Imaging with ZU11EG MPSoC SoM",
+   "type": "Case Study",
+   "topics": [
+    "AMD Zynq MPSoC",
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "🔬 Case Study: 24-Camera Microscopy & Medical Imaging with ZU11EG MPSoC SoM\n\nHow do you capture live, multi-angle imaging from 24 cameras at once and move it all to a host PC? iWave delivered a turnkey answer built on the iG-G35M ZU11EG MPSoC SoM and a custom carrier card.\n\n🔹 24 × 2K MIPI camera sensors (onsemi AR2020) for multi-angle live imaging\n🔹 PCIe Gen3 x8, FireFly and Thunderbolt links to the host PC\n🔹 Custom carrier card design, FPGA and software validation\n🔹 End-to-end hardware, software and FPGA support\n🔹 Taken all the way to production – 400 units delivered\n\n🔗 Read the case study: https://iwave-global.com/case-study/zu11eg-mpsoc-som-custom-carrier-card-for-microscopy-medical-imaging/\n\n#iWaveGlobal #MedicalImaging #Microscopy #ZynqUltraScale #MPSoC #MIPI #SystemOnModule #CaseStudy",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T12:38:10.000Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464viog7o4",
+   "title": "🔬 Case Study: 24-Camera Microscopy & Medical Imaging with ZU11EG MPSoC SoM",
+   "date": "2026-12-30",
+   "channel": "Social Media",
+   "id": "amxg464vi9",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464viprawj",
+   "title": "🎯 One XMC Card, Four Protocols: Bridging Radar, EW and Avionics",
+   "date": "2026-12-28",
+   "channel": "Social Media",
+   "id": "amxg464vi8",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vi3skyr",
+   "title": "🛡️ Rugged Compute for Defence: Zynq™ UltraScale+™ XQ MPSoC 19/11EG SoM – MIL Grade",
+   "date": "2026-12-23",
+   "channel": "Social Media",
+   "id": "amxg464vi7",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vi2x9ao",
+   "title": "📡 Multi-Channel sFPDP PCIe Card: High-Speed FPGA-Based Data Acquisition",
+   "date": "2026-12-22",
+   "channel": "Social Media",
+   "id": "amxg464vi6",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vip6yge",
+   "title": "✈️ Case Study: 3U VPX Avionics Signal & Video Generation Module",
+   "date": "2026-12-21",
+   "channel": "Social Media",
+   "id": "amxg464vi5",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vi188jg",
+   "title": "🛡️ MIL-Grade AI Inference: iWave Versal™ AI Edge XQ System on Module",
+   "date": "2026-12-18",
+   "channel": "Social Media",
+   "id": "amxg464vi4",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vir6421",
+   "title": "🩺 Robotic Surgery AI: Low-Latency Video Capture with HDMI 2.1 Frame Grabber",
+   "date": "2026-12-16",
+   "channel": "Social Media",
+   "id": "amxg464vi3",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vi9jrv1",
+   "title": "⚛️ Case Study: Versal™ RF System on Module for Quantum Computing",
+   "date": "2026-12-14",
+   "channel": "Social Media",
+   "id": "amxg464vi2",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464vii9bau",
+   "title": "🛰️ Space-Ready AI at the Edge: iWave Versal™ AI Edge XQR System on Module",
+   "date": "2026-12-11",
+   "channel": "Social Media",
+   "id": "amxg464vi1",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxg464viripzw",
+   "title": "🔐 LoRaWAN Security: Building Reliable and Secure IoT Sensor Networks",
+   "date": "2026-12-10",
+   "channel": "Social Media",
+   "id": "amxg464vi0",
+   "at": "2026-12-09T12:38:10.000Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
