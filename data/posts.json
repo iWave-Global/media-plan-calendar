@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:40:42.627Z",
+ "updatedAt": "2026-12-09T04:41:14.301Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6618,8 +6618,9 @@
     "Defense & Aerospace"
    ],
    "status": "published",
-   "link": "",
-   "notes": ""
+   "link": "https://youtu.be/hvgAmks7plI?si=MGexZxl2aEPXTg0z",
+   "notes": "",
+   "updatedAt": "2026-12-09T04:41:11.931Z"
   },
   {
    "id": "pdr8awyt39q",
@@ -6916,6 +6917,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "post link added"
+   ],
+   "postId": "p2bhkyh3rnlw",
+   "title": "Military Grade XQ RFSoC | ZU49DR SoM by iWave",
+   "date": "2026-11-10",
+   "channel": "Short Videos",
+   "id": "amxfn4sal0",
+   "at": "2026-12-09T04:41:14.301Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
