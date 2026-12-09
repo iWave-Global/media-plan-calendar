@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:41:14.301Z",
+ "updatedAt": "2026-12-09T04:41:55.994Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -5358,9 +5358,10 @@
    "topics": [
     "AMD Versal"
    ],
-   "status": "planned",
+   "status": "published",
    "link": "",
-   "notes": ""
+   "notes": "",
+   "updatedAt": "2026-12-09T04:41:53.284Z"
   },
   {
    "id": "pdjsi37h6rv",
@@ -6917,6 +6918,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published"
+   ],
+   "postId": "phuxzr6o5fu",
+   "title": "Versal Premium Gen2 SoM",
+   "date": "2026-07-28",
+   "channel": "Short Videos",
+   "id": "amxfn5ogp0",
+   "at": "2026-12-09T04:41:55.993Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
