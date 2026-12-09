@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:38:01.254Z",
+ "updatedAt": "2026-12-09T04:40:42.627Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6897,9 +6897,36 @@
    "notes": "",
    "month": "2026-12",
    "updatedAt": "2026-12-09T04:35:39.076Z"
+  },
+  {
+   "id": "pmxfn3br6gk39a",
+   "date": "2026-12-14",
+   "endDate": "2026-12-15",
+   "channel": "Short Videos",
+   "title": "RFSoC ZU49DR",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T04:40:40.612Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxfn3br6gk39a",
+   "title": "RFSoC ZU49DR",
+   "date": "2026-12-14",
+   "channel": "Short Videos",
+   "id": "amxfn43ur0",
+   "at": "2026-12-09T04:40:42.627Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
