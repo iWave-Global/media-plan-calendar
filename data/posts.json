@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T04:34:24.966Z",
+ "updatedAt": "2026-12-09T04:35:41.309Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6896,6 +6896,22 @@
    "updatedAt": "2026-12-09T04:25:14.467Z"
   },
   {
+   "id": "pmxfmwysy0m2v2",
+   "date": "2026-12-09",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "Aurora Capture Card",
+   "type": "Video",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-09T04:35:39.076Z"
+  },
+  {
    "id": "pmx91fee2zhj2i",
    "date": "2026-12-17",
    "endDate": "",
@@ -6913,6 +6929,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxfmwysy0m2v2",
+   "title": "Aurora Capture Card",
+   "date": "2026-12-09",
+   "channel": "Short Videos",
+   "id": "amxfmxnct0",
+   "at": "2026-12-09T04:35:41.309Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
