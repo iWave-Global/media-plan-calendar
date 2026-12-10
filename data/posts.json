@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:47:21.989Z",
+ "updatedAt": "2026-12-10T03:48:15.189Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7202,9 +7202,36 @@
    "notes": "",
    "month": "2027-01",
    "updatedAt": "2026-12-10T03:47:19.509Z"
+  },
+  {
+   "id": "pmxh0nft9vzgs8",
+   "date": "2027-01-25",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "ZU19/ZU17/ZU11 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2027-01",
+   "updatedAt": "2026-12-10T03:48:13.150Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0nft9vzgs8",
+   "title": "ZU19/ZU17/ZU11 SoM",
+   "date": "2027-01-25",
+   "channel": "Short Videos",
+   "id": "amxh0ohxx0",
+   "at": "2026-12-10T03:48:15.189Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
