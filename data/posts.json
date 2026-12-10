@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:50:12.204Z",
+ "updatedAt": "2026-12-10T03:51:22.438Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7139,6 +7139,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmxh0rht9jdw4c",
+   "date": "2026-12-29",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "Frame Grabber",
+   "type": "Video",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-10T03:51:19.878Z"
+  },
+  {
    "id": "pmxg464viog7o4",
    "date": "2026-12-30",
    "endDate": "",
@@ -7237,6 +7253,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0rht9jdw4c",
+   "title": "Frame Grabber",
+   "date": "2026-12-29",
+   "channel": "Short Videos",
+   "id": "amxh0sifa0",
+   "at": "2026-12-10T03:51:22.438Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
