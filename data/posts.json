@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:46:42.763Z",
+ "updatedAt": "2026-12-10T03:47:21.989Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7186,9 +7186,36 @@
    "notes": "",
    "month": "2027-01",
    "updatedAt": "2026-12-10T03:46:39.510Z"
+  },
+  {
+   "id": "pmxh0mkmdpwhn9",
+   "date": "2027-01-20",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "Agilex 9 SoM",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2027-01",
+   "updatedAt": "2026-12-10T03:47:19.509Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0mkmdpwhn9",
+   "title": "Agilex 9 SoM",
+   "date": "2027-01-20",
+   "channel": "Short Videos",
+   "id": "amxh0ncw50",
+   "at": "2026-12-10T03:47:21.989Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
