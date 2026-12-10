@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:45:52.484Z",
+ "updatedAt": "2026-12-10T03:46:01.993Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7159,7 +7159,7 @@
    "id": "pmxh0le2nwcruv",
    "date": "2027-01-14",
    "endDate": "",
-   "channel": "Social Media",
+   "channel": "Short Videos",
    "title": "i.MX 95 SoM",
    "type": "Post",
    "topics": [
@@ -7169,10 +7169,23 @@
    "link": "",
    "notes": "",
    "month": "2027-01",
-   "updatedAt": "2026-12-10T03:45:50.209Z"
+   "updatedAt": "2026-12-10T03:45:59.750Z"
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "channel: Social Media → Short Videos"
+   ],
+   "postId": "pmxh0le2nwcruv",
+   "title": "i.MX 95 SoM",
+   "date": "2027-01-14",
+   "channel": "Short Videos",
+   "id": "amxh0ln600",
+   "at": "2026-12-10T03:46:01.992Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
