@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T12:38:10.000Z",
+ "updatedAt": "2026-12-10T03:41:32.623Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -29,7 +29,8 @@
   "2026-09",
   "2026-10",
   "2026-11",
-  "2026-12"
+  "2026-12",
+  "2027-01"
  ],
  "posts": [
   {
@@ -7121,9 +7122,36 @@
    "notes": "🔬 Case Study: 24-Camera Microscopy & Medical Imaging with ZU11EG MPSoC SoM\n\nHow do you capture live, multi-angle imaging from 24 cameras at once and move it all to a host PC? iWave delivered a turnkey answer built on the iG-G35M ZU11EG MPSoC SoM and a custom carrier card.\n\n🔹 24 × 2K MIPI camera sensors (onsemi AR2020) for multi-angle live imaging\n🔹 PCIe Gen3 x8, FireFly and Thunderbolt links to the host PC\n🔹 Custom carrier card design, FPGA and software validation\n🔹 End-to-end hardware, software and FPGA support\n🔹 Taken all the way to production – 400 units delivered\n\n🔗 Read the case study: https://iwave-global.com/case-study/zu11eg-mpsoc-som-custom-carrier-card-for-microscopy-medical-imaging/\n\n#iWaveGlobal #MedicalImaging #Microscopy #ZynqUltraScale #MPSoC #MIPI #SystemOnModule #CaseStudy",
    "month": "2026-12",
    "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxh0f5adg8wj2",
+   "date": "2027-01-04",
+   "endDate": "2027-01-06",
+   "channel": "Short Videos",
+   "title": "RFSoC 3U VPX",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2027-01",
+   "updatedAt": "2026-12-10T03:41:30.134Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0f5adg8wj2",
+   "title": "RFSoC 3U VPX",
+   "date": "2027-01-04",
+   "channel": "Short Videos",
+   "id": "amxh0fvbi0",
+   "at": "2026-12-10T03:41:32.622Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
