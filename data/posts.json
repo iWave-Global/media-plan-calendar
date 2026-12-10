@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:46:08.550Z",
+ "updatedAt": "2026-12-10T03:46:42.763Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7170,9 +7170,36 @@
    "notes": "",
    "month": "2027-01",
    "updatedAt": "2026-12-10T03:46:06.389Z"
+  },
+  {
+   "id": "pmxh0lwmd1tm2g",
+   "date": "2027-01-18",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "Versal AI Edge Gen2 SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2027-01",
+   "updatedAt": "2026-12-10T03:46:39.510Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0lwmd1tm2g",
+   "title": "Versal AI Edge Gen2 SoM",
+   "date": "2027-01-18",
+   "channel": "Short Videos",
+   "id": "amxh0mimj0",
+   "at": "2026-12-10T03:46:42.763Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
