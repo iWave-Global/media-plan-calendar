@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:48:15.189Z",
+ "updatedAt": "2026-12-10T03:50:12.204Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7089,6 +7089,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmxh0ptklyur9f",
+   "date": "2026-12-22",
+   "endDate": "",
+   "channel": "Short Videos",
+   "title": "Artix™ UltraScale+™ oHFM SoM",
+   "type": "Video",
+   "topics": [
+    "AMD Zynq MPSoC"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-10T03:50:09.662Z"
+  },
+  {
    "id": "pmxg464vi3skyr",
    "date": "2026-12-23",
    "endDate": "",
@@ -7221,6 +7237,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0ptklyur9f",
+   "title": "Artix™ UltraScale+™ oHFM SoM",
+   "date": "2026-12-22",
+   "channel": "Short Videos",
+   "id": "amxh0r08b0",
+   "at": "2026-12-10T03:50:12.203Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
