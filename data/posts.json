@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:41:32.623Z",
+ "updatedAt": "2026-12-10T03:42:03.711Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7007,6 +7007,22 @@
    "updatedAt": "2026-12-09T04:40:40.612Z"
   },
   {
+   "id": "pmxh0fybpu068a",
+   "date": "2026-12-14",
+   "endDate": "2026-12-16",
+   "channel": "Short Videos",
+   "title": "ZU49 SoM",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-10T03:42:01.238Z"
+  },
+  {
    "id": "pmxg464vir6421",
    "date": "2026-12-16",
    "endDate": "",
@@ -7141,6 +7157,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0fybpu068a",
+   "title": "ZU49 SoM",
+   "date": "2026-12-14",
+   "channel": "Short Videos",
+   "id": "amxh0gjb20",
+   "at": "2026-12-10T03:42:03.710Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
