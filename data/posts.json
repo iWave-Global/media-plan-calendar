@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:46:01.993Z",
+ "updatedAt": "2026-12-10T03:46:08.550Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7161,7 +7161,7 @@
    "endDate": "",
    "channel": "Short Videos",
    "title": "i.MX 95 SoM",
-   "type": "Post",
+   "type": "Video",
    "topics": [
     "NXP i.MX"
    ],
@@ -7169,10 +7169,23 @@
    "link": "",
    "notes": "",
    "month": "2027-01",
-   "updatedAt": "2026-12-10T03:45:59.750Z"
+   "updatedAt": "2026-12-10T03:46:06.389Z"
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "type: Post → Video"
+   ],
+   "postId": "pmxh0le2nwcruv",
+   "title": "i.MX 95 SoM",
+   "date": "2027-01-14",
+   "channel": "Short Videos",
+   "id": "amxh0ls850",
+   "at": "2026-12-10T03:46:08.549Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "edited",
    "changes": [
