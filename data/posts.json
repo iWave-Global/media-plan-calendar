@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:42:03.711Z",
+ "updatedAt": "2026-12-10T03:45:52.484Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7154,9 +7154,36 @@
    "notes": "",
    "month": "2027-01",
    "updatedAt": "2026-12-10T03:41:30.134Z"
+  },
+  {
+   "id": "pmxh0le2nwcruv",
+   "date": "2027-01-14",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "i.MX 95 SoM",
+   "type": "Post",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2027-01",
+   "updatedAt": "2026-12-10T03:45:50.209Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxh0le2nwcruv",
+   "title": "i.MX 95 SoM",
+   "date": "2027-01-14",
+   "channel": "Social Media",
+   "id": "amxh0lftw0",
+   "at": "2026-12-10T03:45:52.484Z",
+   "by": "Mariraj R"
+  },
   {
    "action": "added",
    "changes": [],
