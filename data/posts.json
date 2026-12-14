@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:15:47.716Z",
+ "updatedAt": "2026-12-14T10:16:37.817Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6989,6 +6989,22 @@
    "updatedAt": "2026-12-14T10:14:39.353Z"
   },
   {
+   "id": "pmxn4ahm9gtu16",
+   "date": "2026-12-11",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "800G Ethernet Testing & Validation on Altera Agilex™ 7 FPGA | iWave",
+   "type": "Post",
+   "topics": [
+    "SmartNIC & Networking"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/C3PzqbNK3-w",
+   "notes": "Explore 800G Ethernet testing and validation using iWave’s G43-AFibre-400G platform, powered by Altera Agilex™ 7 FPGA.\n\nThis demonstration showcases an 800G Ethernet design using the F-Tile FHT interface, delivering an aggregate bandwidth of up to 800 Gbps through a single QSFP-DD port.\n\nWatch how two G43-AFibre-400G cards establish and validate high-speed board-to-board connectivity using the Quartus Prime Transceiver Toolkit.\n\nKey Highlights:\n• 800G Ethernet connectivity through a single QSFP-DD port\n• 106.25 Gbps per lane with PAM4 signaling\n• High-speed board-to-board connectivity\n• PRBS31Q generator and checker validation\n• Raw BER in the 10⁻⁶ range without FEC\n\nVideo Chapters:\n\n00:00 – Introduction\n00:28 – 800G F-Tile FHT Interface\n01:08 – Board-to-Board Demonstration\n01:34 – Transceiver Toolkit Test Results\n02:30 – Conclusion\n\nExplore More: https://iwave-global.com/\nProduct Link:- https://iwave-global.com/product/agilex-7-i-series-r-and-f-tiles-smartnic-400g-solution/\n\nSubscribe to iWave for the latest FPGA demonstrations, high-speed networking solutions, and embedded computing innovations.\n\n#800GEthernet #Altera #Agilex7 #FPGA #iWave #HighSpeedNetworking #PAM4",
+   "month": "2026-12",
+   "updatedAt": "2026-12-14T10:16:34.633Z"
+  },
+  {
    "id": "pmxg464vi9jrv1",
    "date": "2026-12-14",
    "endDate": "",
@@ -7269,6 +7285,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxn4ahm9gtu16",
+   "title": "800G Ethernet Testing & Validation on Altera Agilex™ 7 FPGA | iWave",
+   "date": "2026-12-11",
+   "channel": "Social Media",
+   "id": "amxn4bd150",
+   "at": "2026-12-14T10:16:37.817Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
