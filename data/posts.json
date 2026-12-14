@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:14:41.978Z",
+ "updatedAt": "2026-12-14T10:15:47.716Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6956,6 +6956,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmxn49rgyhk07g",
+   "date": "2026-12-10",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "AI in Space | iWave’s AMD Versal™ AI Edge XQR System on Module",
+   "type": "Video",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/sxSFfo0D14s",
+   "notes": "How is Edge AI transforming the future of space exploration?\nDiscover iWave’s Versal™ AI Edge XQR System on Module (SoM), designed to enable adaptive computing and onboard AI processing for satellite and lunar missions.\nCompatible with AMD Versal™ AI Edge XQRVE2302 devices, the module integrates Arm® processors, programmable logic and AI capabilities to support next-generation space applications.\n\nKey Highlights\n AMD Versal™ AI Edge XQRVE2302 compatibility\n Dual-core Arm Cortex-A72 and Cortex-R5F processors\n Up to 8 GB DDR4 memory\n FPGA-based adaptive computing\n Onboard AI and data processing\n\nFrom satellite imaging and Earth observation to lunar exploration, discover how iWave brings Edge AI to space.\n\n🔗 Explore the product\nhttps://iwave-global.com/product/versal-ai-edge-xqr-system-on-module/\n\n🌐 Visit our website\nhttps://iwave-global.com/\n\nSubscribe to iWave for the latest innovations in FPGA, Embedded Systems and Edge AI.\n\n#AMDVersal #SpaceTechnology #FPGA #EdgeAI #iWave\n\n0:00 Intro – Space-grade AI compute at the edge\n0:09 Versal AI Edge XQR SoM (iG-G57M-SP)\n0:20 XQRVE2302 & Programmable Logic (329K cells)\n0:37 Processing System & AI Engine-ML (A72 / R5F / 34 tiles)\n0:50 Memory & Storage\n1:02 Board-to-Board Connector Interfaces\n1:20 Radiation-Tolerant by Design (TID / SEL / SEU)\n1:30 −55°C to +125°C & MIL-STD-883E | Ready to Integrate",
+   "month": "2026-12",
+   "updatedAt": "2026-12-14T10:15:45.106Z"
+  },
+  {
    "id": "pmxg464vii9bau",
    "date": "2026-12-11",
    "endDate": "",
@@ -7253,6 +7269,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxn49rgyhk07g",
+   "title": "AI in Space | iWave’s AMD Versal™ AI Edge XQR System on Module",
+   "date": "2026-12-10",
+   "channel": "Long Videos",
+   "id": "amxn4aadg0",
+   "at": "2026-12-14T10:15:47.716Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
