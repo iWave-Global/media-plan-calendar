@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:16:37.817Z",
+ "updatedAt": "2026-12-14T10:17:03.894Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7023,6 +7023,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmxn4bjqxsf9si",
+   "date": "2026-12-14",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "Smart Lighting Made Intelligent | iWave Debian-Based DALI Gateway",
+   "type": "Video",
+   "topics": [
+    "NXP i.MX"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/Blz9MhKtH5U",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-14T10:17:00.106Z"
+  },
+  {
    "id": "pmxfn3br6gk39a",
    "date": "2026-12-14",
    "endDate": "2026-12-15",
@@ -7285,6 +7301,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxn4bjqxsf9si",
+   "title": "Smart Lighting Made Intelligent | iWave Debian-Based DALI Gateway",
+   "date": "2026-12-14",
+   "channel": "Long Videos",
+   "id": "amxn4bx5i0",
+   "at": "2026-12-14T10:17:03.894Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
