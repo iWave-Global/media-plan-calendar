@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T03:51:22.438Z",
+ "updatedAt": "2026-12-14T10:14:41.978Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6966,11 +6966,11 @@
     "AMD Versal",
     "Defense & Aerospace"
    ],
-   "status": "planned",
-   "link": "",
+   "status": "published",
+   "link": "https://lnkd.in/p/g3QQqnHX",
    "notes": "🛰️ Space-Ready AI at the Edge: iWave Versal™ AI Edge XQR System on Module\n\nSatellites and lunar missions need to process data on board – not wait for a downlink. iWave's Versal™ AI Edge XQR SoM brings radiation-tolerant AI compute to space in a compact, ready-to-integrate module.\n\n🔹 AMD Versal™ AI Edge XQRVE2302 (SSRA784 package)\n🔹 34 AIE-ML tiles + dual Arm® Cortex®-A72 and dual Cortex-R5F\n🔹 Up to 329K system logic cells\n🔹 Radiation tolerance: TID up to 120 krad (Si), SEL 80 MeV·cm²/mg, SEU 60 MeV·cm²/mg\n🔹 4GB DDR4 (up to 8GB), 32GB eMMC, 8 GTYP transceivers at 26.5625 Gbps\n🔹 −55 °C to +125 °C, MIL-STD-883E Group B, D & E compliant\n\nIdeal for on-board image processing, earth observation, autonomous navigation and payload data handling.\n\n🔗 Explore the SoM: https://iwave-global.com/product/versal-ai-edge-xqr-system-on-module/\n\n#iWaveGlobal #SpaceTech #Satellite #AMDVersal #SystemOnModule #EdgeAI #RadiationTolerant #NewSpace",
    "month": "2026-12",
-   "updatedAt": "2026-12-09T12:38:10.000Z"
+   "updatedAt": "2026-12-14T10:14:39.353Z"
   },
   {
    "id": "pmxg464vi9jrv1",
@@ -7253,6 +7253,20 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published",
+    "post link added"
+   ],
+   "postId": "pmxg464vii9bau",
+   "title": "🛰️ Space-Ready AI at the Edge: iWave Versal™ AI Edge XQR System on Module",
+   "date": "2026-12-11",
+   "channel": "Social Media",
+   "id": "amxn48vnb0",
+   "at": "2026-12-14T10:14:41.975Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
