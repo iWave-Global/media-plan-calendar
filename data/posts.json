@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:17:03.894Z",
+ "updatedAt": "2026-12-14T10:17:36.014Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6924,6 +6924,22 @@
    "updatedAt": "2026-12-09T12:29:08.798Z"
   },
   {
+   "id": "pmxn4c9p5btepr",
+   "date": "2026-12-09",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "iG-G83M® | iWave Versal™ AI Core SoM – VC1502 to VC1902 FPGA Module Features",
+   "type": "Post",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/r95D79G5KqY",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-14T10:17:32.213Z"
+  },
+  {
    "id": "pmxfmwysy0m2v2",
    "date": "2026-12-09",
    "endDate": "",
@@ -7301,6 +7317,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxn4c9p5btepr",
+   "title": "iG-G83M® | iWave Versal™ AI Core SoM – VC1502 to VC1902 FPGA Module Features",
+   "date": "2026-12-09",
+   "channel": "Social Media",
+   "id": "amxn4clxq0",
+   "at": "2026-12-14T10:17:36.014Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
