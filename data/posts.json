@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:17:36.014Z",
+ "updatedAt": "2026-12-17T04:17:24.530Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7252,6 +7252,22 @@
    "updatedAt": "2026-12-10T03:41:30.134Z"
   },
   {
+   "id": "pmxr1qnju5htxh",
+   "date": "2027-01-06",
+   "endDate": "2027-01-07",
+   "channel": "Email Campaign",
+   "title": "Versal Premium Gen2",
+   "type": "Email",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "Need to discuss with sir once",
+   "month": "2027-01",
+   "updatedAt": "2026-12-17T04:17:21.011Z"
+  },
+  {
    "id": "pmxh0le2nwcruv",
    "date": "2027-01-14",
    "endDate": "",
@@ -7317,6 +7333,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxr1qnju5htxh",
+   "title": "Versal Premium Gen2",
+   "date": "2027-01-06",
+   "channel": "Email Campaign",
+   "id": "amxr1syep0",
+   "at": "2026-12-17T04:17:24.529Z",
+   "by": "Devi Priya"
+  },
   {
    "action": "added",
    "changes": [],
