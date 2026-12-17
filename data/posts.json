@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:23:06.470Z",
+ "updatedAt": "2026-12-17T04:24:22.290Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7087,6 +7087,20 @@
    "updatedAt": "2026-12-10T03:42:01.238Z"
   },
   {
+   "id": "pmxr20uqc4gvp5",
+   "date": "2026-12-15",
+   "endDate": "2026-12-31",
+   "channel": "Email Campaign",
+   "title": "December - No Camapign (All customer will go to vacation)",
+   "type": "Email",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-17T04:24:19.015Z"
+  },
+  {
    "id": "pmxg464vir6421",
    "date": "2026-12-16",
    "endDate": "",
@@ -7379,6 +7393,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxr20uqc4gvp5",
+   "title": "December - No Camapign (All customer will go to vacation)",
+   "date": "2026-12-15",
+   "channel": "Email Campaign",
+   "id": "amxr21wr60",
+   "at": "2026-12-17T04:24:22.290Z",
+   "by": "Devi Priya"
+  },
   {
    "action": "added",
    "changes": [],
