@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:18:58.688Z",
+ "updatedAt": "2026-12-17T04:20:19.109Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7346,9 +7346,34 @@
    "notes": "",
    "month": "2027-01",
    "updatedAt": "2026-12-10T03:48:13.150Z"
+  },
+  {
+   "id": "pmxr1uycishj5s",
+   "date": "2027-01-27",
+   "endDate": "2027-01-28",
+   "channel": "Email Campaign",
+   "title": "EW- 2027",
+   "type": "Email",
+   "topics": [],
+   "status": "planned",
+   "link": "",
+   "notes": "Embedded World 2027 Beigns camapiagn",
+   "month": "2027-01",
+   "updatedAt": "2026-12-17T04:20:15.772Z"
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxr1uycishj5s",
+   "title": "EW- 2027",
+   "date": "2027-01-27",
+   "channel": "Email Campaign",
+   "id": "amxr1wp450",
+   "at": "2026-12-17T04:20:19.109Z",
+   "by": "Devi Priya"
+  },
   {
    "action": "added",
    "changes": [],
