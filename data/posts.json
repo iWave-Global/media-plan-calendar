@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:17:24.530Z",
+ "updatedAt": "2026-12-17T04:18:58.688Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7268,6 +7268,22 @@
    "updatedAt": "2026-12-17T04:17:21.011Z"
   },
   {
+   "id": "pmxr1tfluevb6p",
+   "date": "2027-01-14",
+   "endDate": "2027-01-15",
+   "channel": "Social Media",
+   "title": "Versal AI Core",
+   "type": "Post",
+   "topics": [
+    "AMD Versal"
+   ],
+   "status": "planned",
+   "link": "",
+   "notes": "Jan - Second Campaign",
+   "month": "2027-01",
+   "updatedAt": "2026-12-17T04:18:56.196Z"
+  },
+  {
    "id": "pmxh0le2nwcruv",
    "date": "2027-01-14",
    "endDate": "",
@@ -7333,6 +7349,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxr1tfluevb6p",
+   "title": "Versal AI Core",
+   "date": "2027-01-14",
+   "channel": "Social Media",
+   "id": "amxr1uz280",
+   "at": "2026-12-17T04:18:58.688Z",
+   "by": "Devi Priya"
+  },
   {
    "action": "added",
    "changes": [],
