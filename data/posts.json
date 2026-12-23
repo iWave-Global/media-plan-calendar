@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:46:56.882Z",
+ "updatedAt": "2026-12-23T03:47:12.453Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7165,22 +7165,6 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
-   "id": "pmxzlcjnb7va35",
-   "date": "2026-12-17",
-   "endDate": "",
-   "channel": "Long Videos",
-   "title": "3U VPX Featurte Video",
-   "type": "Video",
-   "topics": [
-    "RFSoC & SDR"
-   ],
-   "status": "pending",
-   "link": "",
-   "notes": "",
-   "month": "2026-12",
-   "updatedAt": "2026-12-23T03:46:54.265Z"
-  },
-  {
    "id": "pmxg464vi188jg",
    "date": "2026-12-18",
    "endDate": "",
@@ -7262,6 +7246,22 @@
    "notes": "🛡️ Rugged Compute for Defence: Zynq™ UltraScale+™ XQ MPSoC 19/11EG SoM – MIL Grade\n\nHigh-performance FPGA processing for systems that cannot fail. The iWave Zynq™ UltraScale+™ XQ MPSoC SoM is built for rugged defence and aerospace platforms.\n\n🔹 AMD XQ ZU19EG / ZU11EG (FFRC1760 package)\n🔹 Up to 1143K logic cells and 522K LUTs\n🔹 16 GTY (25.78 Gbps) + 32 GTH (12.5 Gbps) + 4 GTR transceivers, 174 IOs\n🔹 4GB DDR4 with ECC for PS + dual 4GB DDR4 for PL, 128GB eMMC\n🔹 Secure boot, TPM and watchdog; Linux, PYNQ, VxWorks and bare-metal\n🔹 −55 °C to +125 °C military temperature range\n\nIdeal for radar, EW, sensor fusion, mission computers and high-speed video processing.\n\n🔗 Explore the SoM: https://iwave-global.com/product/zynq-ultrascale-xq-mpsoc-19-11eg-system-on-module-mil-grade/\n\n#iWaveGlobal #ZynqUltraScale #MPSoC #MilitaryGrade #Defence #Aerospace #SystemOnModule #FPGA",
    "month": "2026-12",
    "updatedAt": "2026-12-09T12:38:10.000Z"
+  },
+  {
+   "id": "pmxzlcjnb7va35",
+   "date": "2026-12-23",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "3U VPX Featurte Video",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-23T03:47:10.213Z"
   },
   {
    "id": "pmxg464viprawj",
@@ -7457,6 +7457,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "date: Thu, 17 Dec 2026 → Wed, 23 Dec 2026"
+   ],
+   "postId": "pmxzlcjnb7va35",
+   "title": "3U VPX Featurte Video",
+   "date": "2026-12-23",
+   "channel": "Long Videos",
+   "id": "amxzld8790",
+   "at": "2026-12-23T03:47:12.453Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
