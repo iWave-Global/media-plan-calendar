@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:46:13.824Z",
+ "updatedAt": "2026-12-23T03:46:56.882Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7165,6 +7165,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmxzlcjnb7va35",
+   "date": "2026-12-17",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "3U VPX Featurte Video",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-23T03:46:54.265Z"
+  },
+  {
    "id": "pmxg464vi188jg",
    "date": "2026-12-18",
    "endDate": "",
@@ -7441,6 +7457,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxzlcjnb7va35",
+   "title": "3U VPX Featurte Video",
+   "date": "2026-12-17",
+   "channel": "Long Videos",
+   "id": "amxzlcw6q0",
+   "at": "2026-12-23T03:46:56.881Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
