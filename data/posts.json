@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:24:39.140Z",
+ "updatedAt": "2026-12-23T03:29:20.912Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7143,11 +7143,11 @@
    "topics": [
     "Defense & Aerospace"
    ],
-   "status": "planned",
-   "link": "",
+   "status": "published",
+   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7540762796402085888",
    "notes": "✈️ Case Study: 3U VPX Avionics Signal & Video Generation Module\n\niWave designed a dual 3U VPX Signal & Video Generation Module (SVGM) for mission-critical avionics – from hardware and FPGA to qualification and certification support.\n\n🔹 Dual 3U VPX: dedicated Main Processing and Graphics Processing modules\n🔹 AMD Artix™ UltraScale+™ FPGA, NXP T2 Series processor and AMD E9171 GPU\n🔹 2D/3D graphics, video scaling and symbology overlay\n🔹 ARINC 818, ARINC 429, AFDX, MIL-STD-1553B, Ethernet, RS232/RS422, LVDS\n🔹 VxWorks support, environmental qualification and long-term obsolescence support\n\nOne partner for the full journey: design, BSP and drivers, test setups, integration and certification documentation.\n\n🔗 Read the case study: https://iwave-global.com/case-study/3u-vpx-solution-for-avionics-signal-video-generation-module/\n\n#iWaveGlobal #Avionics #3UVPX #ARINC818 #MILSTD1553 #Aerospace #Defence #CaseStudy",
    "month": "2026-12",
-   "updatedAt": "2026-12-09T12:38:10.000Z"
+   "updatedAt": "2026-12-23T03:29:18.090Z"
   },
   {
    "id": "pmxg464vi2x9ao",
@@ -7393,6 +7393,20 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published",
+    "post link added"
+   ],
+   "postId": "pmxg464vip6yge",
+   "title": "✈️ Case Study: 3U VPX Avionics Signal & Video Generation Module",
+   "date": "2026-12-21",
+   "channel": "Social Media",
+   "id": "amxzkq9e70",
+   "at": "2026-12-23T03:29:20.911Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
