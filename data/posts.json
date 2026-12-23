@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:47:12.453Z",
+ "updatedAt": "2026-12-23T03:47:38.881Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7264,6 +7264,22 @@
    "updatedAt": "2026-12-23T03:47:10.213Z"
   },
   {
+   "id": "pmxzldg4gfgu4a",
+   "date": "2026-12-24",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "EDR Demo Video",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "pending",
+   "link": "",
+   "notes": "Video Done",
+   "month": "2026-12",
+   "updatedAt": "2026-12-23T03:47:35.737Z"
+  },
+  {
    "id": "pmxg464viprawj",
    "date": "2026-12-28",
    "endDate": "",
@@ -7457,6 +7473,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxzldg4gfgu4a",
+   "title": "EDR Demo Video",
+   "date": "2026-12-24",
+   "channel": "Social Media",
+   "id": "amxzldsld0",
+   "at": "2026-12-23T03:47:38.881Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
