@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:29:20.912Z",
+ "updatedAt": "2026-12-23T03:45:03.127Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7101,6 +7101,22 @@
    "updatedAt": "2026-12-17T04:24:36.832Z"
   },
   {
+   "id": "pmxzla0eoo97j3",
+   "date": "2026-12-15",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "Powering Next-Gen RF Systems | iWave Altera Agilex® 9 SoC FPGA SoM (iG-G67M)",
+   "type": "Video",
+   "topics": [
+    "Altera Agilex"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/4E7gbG_IqQU",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-23T03:45:01.153Z"
+  },
+  {
    "id": "pmxg464vir6421",
    "date": "2026-12-16",
    "endDate": "",
@@ -7393,6 +7409,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmxzla0eoo97j3",
+   "title": "Powering Next-Gen RF Systems | iWave Altera Agilex® 9 SoC FPGA SoM (iG-G67M)",
+   "date": "2026-12-15",
+   "channel": "Long Videos",
+   "id": "amxzlagev0",
+   "at": "2026-12-23T03:45:03.127Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
