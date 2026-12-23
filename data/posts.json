@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:45:41.741Z",
+ "updatedAt": "2026-12-23T03:45:50.002Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -6933,11 +6933,11 @@
    "topics": [
     "RFSoC & SDR"
    ],
-   "status": "planned",
+   "status": "published",
    "link": "https://youtu.be/tfnCrK2nofE",
    "notes": "",
    "month": "2026-12",
-   "updatedAt": "2026-12-23T03:45:39.328Z"
+   "updatedAt": "2026-12-23T03:45:46.752Z"
   },
   {
    "id": "pmxn4c9p5btepr",
@@ -7425,6 +7425,19 @@
   }
  ],
  "activity": [
+  {
+   "action": "edited",
+   "changes": [
+    "status: Planned → Published"
+   ],
+   "postId": "pmxzlaz3b2o8nq",
+   "title": "iWave SDR Analysis Tool | High-Speed RF Data Acquisition & Analysis",
+   "date": "2026-12-07",
+   "channel": "Long Videos",
+   "id": "amxzlbgky0",
+   "at": "2026-12-23T03:45:50.002Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
