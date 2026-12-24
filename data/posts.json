@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T03:37:06.823Z",
+ "updatedAt": "2026-12-24T03:35:50.890Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7248,6 +7248,22 @@
    "updatedAt": "2026-12-09T12:38:10.000Z"
   },
   {
+   "id": "pmy10de88thzmc",
+   "date": "2026-12-23",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "Enabling Lossless High-Speed Data Capture with Aurora",
+   "type": "Post",
+   "topics": [
+    "Video & Imaging"
+   ],
+   "status": "planned",
+   "link": "https://lnkd.in/p/eJKD5Ndn",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-24T03:35:47.601Z"
+  },
+  {
    "id": "pmxzlcjnb7va35",
    "date": "2026-12-23",
    "endDate": "",
@@ -7537,6 +7553,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmy10de88thzmc",
+   "title": "Enabling Lossless High-Speed Data Capture with Aurora",
+   "date": "2026-12-23",
+   "channel": "Social Media",
+   "id": "amy10egyy0",
+   "at": "2026-12-24T03:35:50.890Z",
+   "by": "DINOOP"
+  },
   {
    "action": "edited",
    "changes": [
