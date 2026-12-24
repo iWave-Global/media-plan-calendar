@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:49:10.388Z",
+ "updatedAt": "2026-12-24T03:34:40.458Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7264,6 +7264,22 @@
    "updatedAt": "2026-12-23T03:47:10.213Z"
   },
   {
+   "id": "pmy10brqxatv98",
+   "date": "2026-12-23",
+   "endDate": "",
+   "channel": "Long Videos",
+   "title": "iWave RFSoC ADC/DAC 3U VPX Module | High-Speed RF Signal Processing",
+   "type": "Video",
+   "topics": [
+    "RFSoC & SDR"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/MvinRu3Pjs8",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-24T03:34:38.469Z"
+  },
+  {
    "id": "pmxzldg4gfgu4a",
    "date": "2026-12-24",
    "endDate": "",
@@ -7505,6 +7521,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmy10brqxatv98",
+   "title": "iWave RFSoC ADC/DAC 3U VPX Module | High-Speed RF Signal Processing",
+   "date": "2026-12-23",
+   "channel": "Long Videos",
+   "id": "amy10cymi0",
+   "at": "2026-12-24T03:34:40.458Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
