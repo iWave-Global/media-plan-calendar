@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T03:34:40.458Z",
+ "updatedAt": "2026-12-24T03:35:02.041Z",
  "channels": [
   "Social Media",
   "Email Campaign",
@@ -7280,6 +7280,22 @@
    "updatedAt": "2026-12-24T03:34:38.469Z"
   },
   {
+   "id": "pmy10d12hcsy3a",
+   "date": "2026-12-24",
+   "endDate": "",
+   "channel": "Social Media",
+   "title": "Edge-to-Cloud Smart Battery Monitoring | Real-Time BMS Demo",
+   "type": "Video",
+   "topics": [
+    "Telematics & Automotive"
+   ],
+   "status": "published",
+   "link": "https://youtu.be/lvJCeftMfZ4",
+   "notes": "",
+   "month": "2026-12",
+   "updatedAt": "2026-12-24T03:34:59.241Z"
+  },
+  {
    "id": "pmxzldg4gfgu4a",
    "date": "2026-12-24",
    "endDate": "",
@@ -7521,6 +7537,17 @@
   }
  ],
  "activity": [
+  {
+   "action": "added",
+   "changes": [],
+   "postId": "pmy10d12hcsy3a",
+   "title": "Edge-to-Cloud Smart Battery Monitoring | Real-Time BMS Demo",
+   "date": "2026-12-24",
+   "channel": "Social Media",
+   "id": "amy10dfa10",
+   "at": "2026-12-24T03:35:02.041Z",
+   "by": "DINOOP"
+  },
   {
    "action": "added",
    "changes": [],
